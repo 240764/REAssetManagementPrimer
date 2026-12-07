@@ -1,0 +1,712 @@
+# Corporate Real Estate Asset Management and the Building Owner
+
+::: {.content-visible when-format="html"}
+![](../images/ch13/cover.png){.chapter-cover fig-alt="Cover page for Corporate Real Estate Asset Management and the Building Owner"}
+:::
+
+## Introduction: From Strategy to Portfolio Change
+
+Much of the discussion of corporate real estate (CRE) concentrates on how real estate should be aligned with corporate strategy. Yet a strategy that is never implemented changes nothing: the buildings, leases and commitments remain exactly as they were. This chapter is concerned with implementation, the point at which CRE strategy turns into transactions that change what an occupier holds, where and on what terms.
+
+Most changes to an occupied portfolio involve another party, and for leasehold property that is usually the investor who owns the building. Occupiers who understand what drives their landlord, and recognise that landlords are not a homogenous group, are far better placed to negotiate outcomes that work for both sides. This chapter therefore sets out the occupier's asset management options and then considers the investor's side of the equation. It then covers acquisition, disposal, sale and leasebacks and dilapidations, and closes with *dynamic alignment capability*: the attributes a portfolio needs if it is to be realigned easily.
+
+It is worth revisiting the terminology from 'Corporate Real Estate Asset Management in Context', shown in Table 1.
+
+**Table 1: Terminology**
+
+  ----------------------------------------------------------------------------------------------------------------
+  **Term**                           **Principal concern**
+  ---------------------------------- -----------------------------------------------------------------------------
+  **Corporate real estate (CRE)**    The real estate occupied by an organisation
+
+  **CRE management (CREM)**          Managing that real estate in support of the organisation
+
+  **CRE manager (CREM)**             The individual undertaking the management of the CRE
+
+  **CRE strategy**                   Deciding what real estate the organisation needs and why
+
+  **CRE asset management (CREAM)**   Optimising the portfolio and individual assets for the occupier
+
+  **Property management**            Managing contractual and operational property matters
+
+  **Facilities management**          Supporting the organisation through the operation of buildings and services
+
+  **Workplace management**           Managing how people use and experience workplaces
+
+  **Workplace strategy**             Designing the workplace response to organisational strategy
+  ----------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+Corporate real estate asset management is about optimising, and ideally enhancing, the performance of the portfolio, including its flexibility. The CREM will seek to optimise:
+
+-   value;
+
+-   cost;
+
+-   risk;
+
+-   flexibility;
+
+-   sustainability; and
+
+-   business support.
+
+It is important to recognise that the definition of each of these will differ between an investor and an occupier, and that different occupiers will have varying perspectives on each. An investor, for example, will view value in terms of rental value or capital value, or both. For an occupier, the valuation equation will primarily be driven by the value the property brings to the business. That can include its impact on productivity, staff retention and the like and, if the property is owned, may also relate to its capital value.
+
+CREAM is the process of evaluating and implementing interventions in an occupier's property portfolio to support business objectives, manage costs and risks, and preserve the ability to respond to change by means of a dynamic alignment capability. The focus is therefore on the process of implementing the CRE strategy to align the property portfolio with the corporate strategy (see Achieving Alignment Through Corporate Real Estate Asset Management 1).
+
+## 1. Implementing CRE Alignment
+
+### 1.1 The alignment flow chart and building blocks
+
+Before choosing a regear, surrender, acquisition or sale and leaseback, the occupier needs to establish:
+
+-   what business requirement has changed;
+
+-   whether the problem is temporary, cyclical or structural;
+
+-   how much space is required, where and for how long;
+
+-   the costs and risks of staying, moving, acquiring or disposing;
+
+-   the impact on employees, customers, operations and capital expenditure; and
+
+-   what decision rights, budget approvals and implementation resources are required.
+
+Pfnür et al. (2021) provide empirical evidence of how CREM contributes to corporate success beyond simply reducing property costs. Their study used survey data from CREMs in large German companies; its geographical emphasis should be noted, as should the propensity of German companies to own their CRE where they can.
+
+The CRE alignment flow chart (see Corporate Real Estate Asset Management in Context, Figure 3) summarises the influences on aligning CRE with corporate strategy. Drivers of change, arising from business strategy, the business environment, performance metrics and the workplace, create a need for CRE change. That need is translated into a CRE strategy, shaped by the C-suite, decision-making and alignment models, and implemented using a range of techniques. Only when the strategy is implemented is alignment achieved.
+
+![](../images/ch13/image2.png){width="5.90625in" height="3.0833333333333335in"}
+
+**Figure 1: CRE alignment flow chart**
+
+*Source: author.*
+
+These influences translate into the CRE alignment framework shown in Figure 2 (Cooke and Appel-Meulenbroek, 2024). Its four blocks move from understanding corporate strategy and CRE to formulating and then implementing CRE strategy, with feedback loops reflecting the iterative and emergent nature of the process. This chapter is concerned with the fourth block, and in particular asset management, acquisitions and disposal.
+
+![](../images/ch13/image3.png){width="6.104166666666667in" height="3.59375in"}
+
+**Figure 2: CRE alignment building blocks and components**
+
+*Source: adapted from Cooke and Appel-Meulenbroek (2024, 10).*
+
+*).*
+
+### 1.2 Three levers of portfolio change
+
+Kämpf-Dern and Pfnür (2014) identified three elements through which a portfolio can be changed:
+
+-   **Acquisition:** which might be replacement space, or additional space for new products, services or growth;
+
+-   **Disposal:** removing space that is no longer needed, whether it is held leasehold or freehold; and
+
+-   **Asset management:** dealing with what you already have and changing it physically, legally or occupationally.
+
+Between them, these actions change a portfolio and allow alignment to be achieved. Asset management is examined first because it most directly involves the investor.
+
+## 2. Working With What You Have
+
+### 2.1 Investor considerations and drivers
+
+When an occupier wants to change a lease, it has to deal with the investor, whose drivers may be explicit or implicit. For the occupier these are potential deal inhibitors: if they are not understood at the outset, a sensible proposal can stall for reasons unrelated to its merits. Table 2 summarises them.
+
+**Table 2: Investor considerations and drivers (potential deal inhibitors)**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Consideration**                  **What the occupier needs to understand**
+  ---------------------------------- ------------------------------------------------------------------------------------------------------------------------------
+  **Landlord's funding structure**   Is the landlord tied into a long-term funding arrangement? Will its lender allow the lease to be changed at all?
+
+  **Funder's drivers or inertia**    Even where consent is possible, will the funder prioritise this deal over other issues in its portfolio or its own business?
+
+  **Corporate structure**            Is the landlord a special purpose vehicle (SPV), a partnership or a company, and where is it domiciled?
+
+  **Shareholders**                   Who ultimately owns the landlord? They may not be visible if the property is held in a trust or similar vehicle.
+
+  **Tax situation**                  What are the tax consequences of the proposal for the landlord?
+
+  **Cash or capital focus**          Is the landlord driven by income or by capital value?
+
+  **Portfolio balance**              What are the consequences if the property forms a large part of the portfolio? This is not limited to smaller landlords.
+
+  **Improved building**              Does the proposal improve the landlord's asset?
+
+  **Reduced property management**    Does it make the landlord's life easier, and does the landlord have the skills to manage the outcome?
+
+  **Inclination**                    Frequently overlooked: simply put, can the landlord be bothered? Or does it need funds for something else entirely?
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+### 2.2 Trigger events
+
+Various events provide a natural starting point for a discussion between occupier and investor. Some are minor, such as an application to make simple alterations; others, such as a break or a lease expiry, can be materially significant for the landlord because they put its income at risk. The main trigger events are:
+
+-   rent review;
+
+-   application to alter or vary the lease;
+
+-   break clause;
+
+-   lease expiry; and
+
+-   vacancy.
+
+A distinction should be drawn between lease expiry and vacancy. Expiry creates an opportunity for renewal. Vacancy, by contrast, may arise from the end of a lease, from the operation of a break clause or from repossession when a tenant has failed, and it brings the landlord face to face with void costs and lost income.
+
+### 2.3 Data and the property lifecycle
+
+To ensure that trigger dates are flagged well in advance of the event, around two years ahead for breaks, reviews and expiries, the CREM needs accurate data and will rely upon:
+
+-   occupancy data;
+
+-   utilisation data;
+
+-   desk booking systems;
+
+-   sensors;
+
+-   computer-aided facilities management (CAFM) systems;
+
+-   integrated workplace management systems (IWMS); and
+
+-   lease databases.
+
+Increasingly, businesses and CREMs view the CRE portfolio through the prism of its lifecycle, the stages of which are acquisition, occupation, adaptation, repositioning and disposal. This economic emphasis needs to be linked to lease events and lease covenants so that the CRE team can bring in measures such as planned preventative maintenance (PPM) programmes, and address the impact of environmental, social and governance (ESG) factors such as Energy Performance Certificate (EPC) requirements, Minimum Energy Efficiency Standards (MEES) and net zero carbon pathways.
+
+## 3. Asset Management Options
+
+The options open to an occupier fall into two broad groups. The first is to **buy in the freehold**. This gives the occupier control of the property and offers the landlord a 'special purchaser', someone who may pay more than the open market because the building is worth more to them than to anyone else.
+
+The second group comprises **regears**, which cover a wide range of possibilities:
+
+-   **Extend the term:** where this is linked to a break or an expiry, negotiations need to start at least two years beforehand;
+
+-   **'Sell' the break:** the same timing applies, because to get value there has to be an implicit threat that the tenant will walk away;
+
+-   **Covenant change:** in practice the only change a landlord will welcome is from a poor covenant to a good one;
+
+-   **Trade up space:** for example, switching from an unrefurbished floor in a building to a refurbished one;
+
+-   **Landlord to refurbish space:** the occupier keeps the same space and lease but the landlord upgrades it;
+
+-   **Extend space in the building:** the occupier takes more space; and
+
+-   **Vary the lease:** for example, allowing group sharing of the premises or changing the user clause.
+
+Sale and leasebacks can also be regarded as an asset management option; because of their significance they are considered separately (see Section 9).
+
+## 4. Understanding the Investor
+
+To understand why a landlord might agree to any of these options, and what it will want in return, the occupier needs to understand the investor.
+
+### 4.1 How investor organisations are structured
+
+The investor is rarely a single person making a single decision. Figure 3 shows the typical layers within an investor organisation. These definitions are not fixed: each investor organisation will have its own structure, and some may merge roles depending on the nature of their portfolio.
+
+![](../images/ch13/image4.png){width="5.90625in" height="2.4583333333333335in"}
+
+**Figure 3: Investor organisational structure**
+
+*Source: author.*
+
+### 4.2 A long-standing view of landlords
+
+Leading economists of the eighteenth and nineteenth centuries took a dim view of landlords. Adam Smith (1776) considered that landlords had become idle because they enjoyed an easy and secure income. David Ricardo (1817) regarded them as parasites, and John Stuart Mill (1848) observed that landlords grow richer in their sleep without working. Underlying all three was the view that a landlord did nothing other than let a property and sit back.
+
+That attitude largely persisted into the twenty-first century, and for many landlords the term 'proactive management' passed them by. Other investors are more enlightened and understand the need to provide a service to their customers and to improve their properties continually. This matters to occupiers: a passive landlord is less likely to engage with a proposal, however sensible.
+
+### 4.3 Commercial real estate as an asset class
+
+Commercial real estate is real property occupied by organisations or individuals who are looking to generate revenue from their occupation. The definition now extends to certain residential uses such as student accommodation and senior housing. Real estate remains a significant asset class: Savills (2018) estimated the total value of all global real estate at US\$280.6 trillion at the end of 2017, of which commercial real estate accounted for US\$33.3 trillion, residential US\$220.6 trillion and agricultural and forestry land US\$27.1 trillion. By comparison, the global market capitalisation of traded equities was around US\$100 trillion in 2021.
+
+The composition of investment in the UK has changed markedly. Data from IPD, now MSCI, show that UK institutions reduced the proportion of their assets held in real estate from 20% in 1980 to 5% by 2014. Over the same period the sector mix shifted substantially, as Table 3 shows.
+
+**Table 3: Change in UK institutional real estate investment by sector, 1991 to 2021**
+
+  -----------------------------------------------------------------------
+  **Sector**              **1991**        **2021**        **Direction**
+  ----------------------- --------------- --------------- ---------------
+  **Retail**              37%             24%             Down
+
+  **Offices**             47%             27%             Down
+
+  **Industrial**          13%             27%             Up
+
+  **Other**               2%              23%             Up
+  -----------------------------------------------------------------------
+
+*Source: MSCI, cited in Baum (2023, 35, Table 2.2). Percentages may not total 100% owing to rounding.*
+
+The growth of industrial, particularly logistics, mirrors the decline of retail linked to changes such as online shopping. 'Other' comprises leisure and residential, with residential growing from 1% in 2001 to 9% in 2021: assets that need a very different skill set from an office let to a single FTSE 100 occupier. If so much has changed in 30 years, what will the next decade bring?
+
+### 4.4 Types of investors
+
+It is wrong to assume that investors are a homogenous group. They differ in their time horizons, their objectives, their governance and their knowledge, and each takes a different view on the elements that matter in a deal. Table 4 sets out the main types.
+
+**Table 4: Types of real estate investors**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Investor type**                         **Examples**                                                           **Characteristics**
+  ----------------------------------------- ---------------------------------------------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Traditional landowners**                Grosvenor Estate, Howard de Walden, Crown Estate, Duchy of Lancaster   Very long horizons. For the Duchy of Lancaster, whose portfolio began in 1265, short term means 50 years.
+
+  **Institutional investors**               Life and pension funds                                                 Take a longish view of property, typically a minimum of ten years.
+
+  **Funds**                                 Open-ended and closed-ended funds                                      Governed by fund structure, investor redemptions and fund life.
+
+  **REITs and listed property companies**   Hammerson, among others                                                Strategy heavily influenced by the individuals running the company; changes of direction and portfolio rebalancing can follow.
+
+  **Private investors**                     Individuals, partnerships, companies                                   Strong individual influence and, often, limited knowledge.
+
+  **Private pension funds**                 Self-administered and director pension schemes                         Individual influence and lack of knowledge are again common.
+
+  **Sovereign wealth funds**                State-owned investment funds                                           Long-term players.
+
+  **'Public sector'**                       Central and local government bodies                                    Objectives may extend beyond financial return.
+
+  **Occupiers**                             Company pension funds; high-end retailers                              Some occupiers act as investors, for example where a company pension fund is landlord to the company, or where very low yields lead occupiers to buy, as on Bond Street.
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+Occupiers are included deliberately because in certain cases they act as investors. Company pension funds were once commonly landlord to their own company, and still are among smaller firms; and where yields are very low, as on Bond Street, high-end retailers have moved to own their premises.
+
+### 4.5 Investment property categorisation
+
+Investors also categorise the properties they hold. Baum (2023) classifies investment property according to its risk, liquidity and return characteristics, as shown in Table 5.
+
+**Table 5: Investment property categorisation**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Category**        **Description**                                                                                      **Asset management scope**
+  ------------------- ---------------------------------------------------------------------------------------------------- -------------------------------------------------------------------------------------------------------------
+  **Core**            Credit-rated tenants on long-term leases in primary or secondary markets                             Can be regarded as 'dry' investments with generally limited opportunities for asset management.
+
+  **Core-plus**       Similar to core, but with opportunities to make money                                                Usually somewhat limited; requires a proactive approach and depth of knowledge to succeed.
+
+  **Value-add**       Bought at a discount for an asset management play, such as increasing occupancy or renewing leases   Where the real opportunities for asset management arise, with a more limited risk profile than development.
+
+  **Opportunistic**   Developments or extensive adaptation                                                                 Highest risk and highest potential return.
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Baum (2023).*
+
+An investor needs a strategy for each property and for the portfolio. Each property should be reappraised, arguably quarterly, to assess what has changed and look for opportunities: annual or half-yearly reviews are too infrequent given the pace of change, while monthly is too short to see a trend evolve. Individual strategies flow through to the portfolio strategy and its scenarios. Benchmarking can distort decisions here by focusing attention on the short term rather than on what is best overall.
+
+### 4.6 Pressures on real estate investors
+
+Each property is unique, so valuing and assessing it has to reflect that. Investors also face a range of wider pressures:
+
+-   **Environmental, social and governance factors:** these attract much comment, but investors need to be consistent and avoid the 'green-washing' label that comes from simply ticking boxes;
+
+-   **A mismatch between demand and supply:** the supply process is a twentieth-century one, while demand is very much twenty-first century;
+
+-   **Office supply outpacing demand:** growth in Central London office supply has not matched the decline in demand. For example, in 1980 the City of London workforce was 200,000 fewer than at its 1930s peak, and in 1992 there were 32 million sq ft of vacant offices in Central London following the late-1980s development boom. Retail is changing in response to the way people shop and an oversupply of space;
+
+-   **A fluid workforce:** including employed versus contract staff, the home--office--hybrid ratio and greater staff mobility (see The Changing Workplace and Corporate Real Estate Asset Management);
+
+-   **More private equity occupiers:** which may be less concerned about the consequences of winding up a company, and whose performance is less visible than that of a quoted company;
+
+-   **Changing public sector demand:** for example, central government's reduction of office space, especially in Central London;
+
+-   **Questioning of continual growth:** the assumption of continual GDP growth is being challenged in favour of a sustainable balance; and
+
+-   **A historical focus on the asset, not the occupier:** yet it is the occupier that provides the rental income and the covenant by which the property is valued.
+
+### 4.7 The impact of technology
+
+Technology has loosened the grip of landlords on occupiers, which is explored by Poleg (2020), see The Changing Workplace and Corporate Real Estate Asset Management (Table 5).
+
+### 4.8 The portfolio and the individual property
+
+Modern Portfolio Theory (Markowitz, 1952) is probably the best-known approach to managing a portfolio. In practice, investors use a wide range of approaches, from the complex and sophisticated to "rent times ten, plus or minus a bit". As a result, there is a very wide range of attitudes to, and understanding of, risk in particular. The key considerations are:
+
+-   **Risk:** the risk profile of property is changing, but it remains a real asset with benefits and disadvantages. Risk was previously transferred to the occupier but is increasingly left with the investor;
+
+-   **Return:** the comparison with other forms of investment, and the volatility of the income;
+
+-   **Realistic views on cost, value and market:** previous patterns are no longer a reliable guide, whatever some landlords may hope;
+
+-   **Market trend:** many landlords remain fixed on rental values simply increasing; and
+
+-   **Sunk costs:** the trap of focusing on "we have spent this amount" and continuing down a route that will only increase losses, see Decision-Making in Corporate Real Estate Asset Management.
+
+With this understanding of the investor in place, we can return to the asset management equation and consider what the investor gains from a deal.
+
+## 5. Asset Management: Investor Benefits
+
+### 5.1 What the investor is looking for
+
+The benefits an investor seeks from asset management are closely interlinked. Ultimately, they come back to the fundamentals of value: rent, covenant and lease length. The main benefits are:
+
+-   **Longer lease term:** and therefore a longer cash flow;
+
+-   **Improved covenant:** and therefore a more certain cash flow;
+
+-   **Improved lease terms:** from tidying up a cap on a service charge management fee to substantial changes, such as a user clause that improves a shopping centre's tenant mix;
+
+-   **Reduced risk:** of voids and costs, through a change of covenant or the addition of a guarantee;
+
+-   **Attaining market rent:** value can increase even if the rent is reduced to market level, because the investment becomes 'cleaner';
+
+-   **Improved disposability:** by removing defective lease terms;
+
+-   **Improved valuation;**
+
+-   **Improved worth:** which is different from value; and
+
+-   **An occupier:** if a building becomes obsolete, whether physically, functionally or locationally, or through a combination of all three, its value will decline while costs such as security and empty rates increase. Refurbishment and/or a change of use *should* therefore create value.
+
+### 5.2 When the numbers do not stack up
+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+| **From practice: why some projects never stack up**                                                                                                                                                                                                                                                                    |
+|                                                                                                                                                                                                                                                                                                                        |
+| There are circumstances in which it is hard to make a project 'stack up' financially. That can arise from a property being over-valued, or from a scheme that is inappropriate for the property. Often the starting point has to be the current value, and whether it reflects the real circumstances of the building. |
+|                                                                                                                                                                                                                                                                                                                        |
+| Failing to depreciate the value of an asset properly in the final years before a lease expiry creates a problem.                                                                                                                                                                                                       |
+|                                                                                                                                                                                                                                                                                                                        |
+| So does a lack of knowledge of what is actually owned: a long leasehold, for example, rather than the freehold.                                                                                                                                                                                                        |
++========================================================================================================================================================================================================================================================================================================================+
++------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------+
+
+## 6. Occupier Benefits
+
+What can the occupier hope to gain from a proactive asset management approach?
+
+Financials offer one of the largest opportunities for improvement because they underlie everything in an organisation, whether in the private, public or third (charity) sector. The starting and end point of assessing a property and the asset management options is the financials. Each organisation will have a framework for evaluating the total costs and benefits of occupation over the relevant decision period. It is important to recognise that *costs and benefits* do not just mean cash but also relate to other financial aspects, such as capital expenditure, depreciation and the financial accounting treatment (see, for example, IFRS Foundation, 2016). The categories that could be included are:
+
+-   rent, service charges, insurance and business rates, where applicable;
+
+-   fit-out, relocation, refurbishment and reinstatement costs;
+
+-   write-down of capital expenditure;
+
+-   rent-free periods, incentives, premiums and landlord contributions;
+
+-   lease liabilities, guarantees and residual obligations;
+
+-   energy, maintenance and operating costs;
+
+-   exit costs and the cost of surplus space;
+
+-   the value of flexibility and the risk of being committed to unsuitable premises; and
+
+-   dilapidations.
+
+Consideration needs to be given to whether these items are assessed in simple cash terms or whether a discounted cash flow is used to assess the net present value (NPV) of the financials. Each organisation will have a different approach.
+
+The principal benefits that might be achieved include:
+
+-   **Premium:** a capital payment from the landlord, which may have tax consequences;
+
+-   **Rent free:** or a reduced rent for a period, which may also have tax consequences;
+
+-   **New lease:** the question is always what this actually gives the occupier;
+
+-   **Longer lease:** ideal for the landlord's asset value, so it is a valuable bargaining chip;
+
+-   **Break inserted:** a challenge to achieve, depending on whether the lease term is also changing;
+
+-   **Break pushed back:** which can benefit both landlord and tenant, with timing being the key issue;
+
+-   **Capital expenditure on the property, but not by the occupier:** usually the landlord funding refurbishment or alterations; and
+
+-   **Sustainability, refurbishment and future obsolescence mitigation:** certain cases will require an assessment of whether to remain in a building and refurbish or to relocate to a more efficient building (see UK Green Building Council, 2022, for ways to connect sustainability and decisions).
+
+## 7. Acquisition
+
+Acquisition is the first of the three routes that Kämpf-Dern and Pfnür (2014) identified, and it can be the easiest of the three levers to operate. Finding new premises to support the CRE strategy can, however, be challenging when supply is limited. For example, Rolls-Royce plc, the aerospace and marine business, looking for a new manufacturing facility with a large land requirement and high costs, will find it much harder than a small technology company seeking new offices. Acquisition often coincides with lease expiries or breaks, and is an opportunity to improve the quality of the space and change the cost profile.
+
+The range of occupational options has grown considerably since 1990. What was once a choice between owning the freehold and taking a 25-year full repairing and insuring (FRI) lease now extends to a raft of options, as discussed in Corporate Real Estate Asset Management in Context (Section 5). These can be summarised as four broad options: freehold; leasehold; flexible space; and employee space. Each carries a different level of commitment, cost and control, and the choice between them should be driven by business need rather than habit. The freehold versus leasehold decision is examined further in Section 9.
+
+## 8. Disposal
+
+Disposal deals with surplus space and how to remove it. To be clear, surplus space does not have to be currently vacant: it is space that the business would ideally like to exit. There are various reasons why a firm may continue to occupy such space, in particular financial reporting considerations. Surplus space may be held freehold or leasehold, and the two present very different challenges.
+
+### 8.1 Freehold disposal
+
+Freehold disposal is, in the main, much simpler. The occupier can either develop the property or sell it, and the question is generally an economic one: how much will someone pay?
+
+A challenge for many corporates is that people within the business think they know property and try to become wheeler-dealers or even developers. An old site can consume money and management time on redevelopment schemes and planning applications that are not core to the business and are often done badly and slowly. The business can then miss the peak of the market or turn away the only deal in town. Discipline about the objective, with appropriate protective measures, avoids this.
+
+For leasehold property there are three routes:
+
+-   **Lease event:** lease expiry or lease break;
+
+-   **Third-party deal:** assignment or subletting; and
+
+-   **Landlord deal:** surrender.
+
+Research with experienced CRE decision-makers shows that occupiers prefer to avoid having to reach agreement with a landlord where they can (Cooke et al*.*, 2021a).
+
+### 8.2 Lease events
+
+**Lease expiry.** Lease expiry is generally the simplest route: the lease comes to an end and that is it. But that is not always the case. In Scotland, for certain sizes of property, a notice to terminate the lease has to be served. In England and Wales, a tenant should serve a section 27 notice if the lease is protected under the Landlord and Tenant Act 1954; if the lease is excluded from the Act, the tenant can simply walk away. Several elements need to be considered:
+
+-   the date is fixed;
+
+-   rights of renewal differ between leases inside and outside the 1954 Act, and between jurisdictions; and
+
+-   residual risks remain, notably dilapidations, where liability can run for up to 12 years beyond the lease expiry date.
+
+**Lease break.** Break clauses are more complex, certainly in the UK. Breaks may be fixed to specific dates or more flexible rolling breaks. They may be exercisable by the tenant, the landlord or both, so occupiers should not forget that a landlord may hold a mutual right to break. The key risk areas are:
+
+-   **rent payment and premium:** including rent, insurance and service charge, to what date and on what specific terms;
+
+-   **linkage to a rent review date:** and whether that changes the rent due;
+
+-   **service of notice:** where and how, particularly where the landlord has overseas offices; and
+
+-   **compliance with covenants:** including repair and vacant possession.
+
+### 8.3 Break clauses in practice
+
+Break clauses come in numerous forms and, despite extensive case law and a wide range of articles on the need for strict compliance with break conditions, they still cause problems. The leading illustration is *Osborne Assets Ltd v Britannia Life Ltd* (1977, Liverpool County Court, unreported), in which a break was lost because the tenant applied two coats of paint rather than the three coats the lease explicitly required. Cooke and Woodhead (2008) set out the pitfalls that can befall a corporate occupier and argue that successful implementation of a break requires a strategy to be put in place well in advance of the break date.
+
+It should not be assumed that these are problems of the past. Older leases containing such conditions are still running, leases have been renewed without the clause being changed, and new leases are still being entered into with strict-compliance conditions. The reasons for the latter two vary, but may centre on a lack of understanding or on a simple balance-of-probabilities calculation, by someone weighing the risk against the incentive package being offered.
+
+### 8.4 Third-party deals
+
+Third-party deals present the challenge of needing landlord consent, for assignment and subletting at least, as well as finding a suitable third party. There are many moving parts, which makes them very difficult to manage. The options are:
+
+-   **Assignment:** which can remove risk, but assignees can fail, as the collapses of Debenhams and House of Fraser showed, leaving the original tenant exposed;
+
+-   **Subletting:** which leaves the risk visible because the occupier is managing the subtenant, but means the occupier must continue to manage the property;
+
+-   **Leasehold liability transfer:** not an assignment or a 'virtual assignment', but an arrangement in which a specialist third party takes control of the surplus property and works out the problems;
+
+-   **Back-to-back deals;** and
+
+-   **Reversionary leases.**
+
+Two issues dominate. The first is **contingent risk**. Corporates do not like risk; they like risk they cannot measure even less, and they hate risk they do not really know about and cannot readily manage. Assignments carry this in bucketfuls; subletting less so, but it still has issues. The second is the continuing **management of space**.
+
+### 8.5 Landlord deals
+
+The options for a disposal deal with the landlord are:
+
+-   surrender;
+
+-   surrender of the existing lease and grant of a new lease to a third party;
+
+-   purchase of the property; and
+
+-   sale of the property to a third party.
+
+Each landlord is unique, and its circumstances change: a company may suddenly need cash, making a surrender possible. In one case the trigger was that the landlord, an individual, had decided to buy a Scottish island; he needed the cash, and after four years of saying no, a surrender was agreed. Landlords are generally conservative with a small 'c' and avoid too much risk. If they are presented with alternative options by the corporate, there is a greater chance of a deal.
+
+The great advantage of a surrender is that, provided the lawyers do not make a mistake, all liability is gone. In reality, a tenant who does not want to be in a building is not going to be a good tenant, so a surrender is often the better option for a landlord too. It gives the landlord the chance to:
+
+-   improve the building;
+
+-   let to a tenant on the terms it wants; and
+
+-   remove the risk element from the valuation.
+
+Landlords often focus on the immediate drop in rent rather than these benefits. Commercial real estate is not risk free, and doing nothing does not decrease risk; it increases it. Dilapidations are a key obstacle (see Section 10).
+
+## 9. Sale and Leasebacks
+
+### 9.1 Origins and examples
+
+A sale and leaseback occurs when "the owner of a property sells that property to a third party and simultaneously takes a lease on that property from the third party" (Adams and Clarke, 1996, 31). The original deals took place in the USA in the 1930s, and in the UK the technique was used on development schemes with institutions as an effective way of funding them. A raft of corporate schemes followed from the late 1970s, including:
+
+-   IBIS Hotels (£250m), Debenhams (£495m) and Boots (£298m) in 2004;
+
+-   Tesco (£366m in 2005 and £109m in 2007);
+
+-   HSBC's New York office (US\$330m in 2009); and
+
+-   the Philips campus in Eindhoven (€425m in 2015).
+
+Sale and leasebacks highlight some of the problems with benchmarking, and many have regarded them as a magic bullet. There is a distinction between short-term market reactions and long-term corporate performance. A jump in the share price in response to the announcement of a deal does not, by itself, establish that a sale and leaseback has improved the occupier's position, whether in terms of revenue, profit and loss or the share price over the long term. Longitudinal studies are needed.
+
+### 9.2 Claimed benefits and a critique
+
+The benefits commonly claimed for sale and leasebacks, together with a commentary on each, are as follows:
+
+-   **Improved balance sheet ratios:** ownership allows firms to benefit from increases in value, but selling CRE improves balance sheet ratios (Liow and Nappi-Choulet, 2008);
+
+-   **Higher share price:** research has found positive share price reactions to the announcement of sale and leasebacks (see the review in Brounen et al., 2008, 295). Such research considers only the immediate effect, which arises because an asset held at depreciated cost has been sold at market price. Taken to its logical conclusion, every freehold would be sold. But not owning reduces flexibility: some functional flexibility is lost to lease requirements and, more importantly, financial commitments are fixed;
+
+-   **Off-balance sheet funding:** which amounts to gaming the accounting regulations;
+
+-   **CRE decisions are subservient to the core business:** true, but that applies whether the property is owned or leased;
+
+-   **Property management is non-core and better left to specialists:** again, this applies whether the property is owned or leased, and the sentiment is debatable as a broad statement;
+
+-   **Removes the risk of under-valued property on the balance sheet:** there are other ways of dealing with that, such as stating market value in the accounts;
+
+-   **Funds can be invested in the core business:** capital tied up in property may be better applied elsewhere, and can skew analysts' perceptions;
+
+-   **Maximises shareholder value:** including through returning funds to shareholders or paying dividends. How valid is shareholder value as a concept (Stout, 2012b), and does a sale and leaseback actually deliver it?
+
+-   **Smaller CRE team:** reflecting a perception that CRE teams are not efficient.
+
+### 9.3 The freehold versus leasehold decision
+
+Haynes, Nunnington and Eccles (2017) set out the advantages and disadvantages of freehold and leasehold occupation, together with the strategic and financial aspects of CRE procurement; these are summarised in Table 6. A word of caution is needed: their analysis has something of a landlord focus and misses some of the nuances. In particular, change and its impact are missing. If the business model changes, what are the consequences under each option? More thought about the business issues is needed.
+
+**Table 6: Freehold and leasehold occupation compared**
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                           **Freehold**                                                                                                                                                                                                    **Leasehold**
+  ------------------------ --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Main advantages**      Control and security; ability to brand, manage and adapt; an asset that can support funding; potential capital growth and an inflation hedge; predictable costs                                                 Flexibility to adapt to business cycles through short leases and breaks; fewer fixed assets on the balance sheet; incentives such as rent free and fitting-out contributions; access to shared services and networks
+
+  **Main disadvantages**   Returns may fall short of those on capital invested in the business; exposure to obsolescence and locational risk; may depress key financial ratios; management burden and distraction from the core business   Rent is a significant and potentially volatile cost; limited control and onerous consent requirements; limited ability to tailor or brand the building; shared areas may bring security risks
+
+  **Strategic issues**     Room for expansion; built to own specification; signals permanence; suits long-life or immovable plant; disposal possible only in positive market conditions                                                    Less risk of being locked into an obsolete building; can test a location without major commitment; suits project and short-term working; access to serviced and flexible products
+
+  **Financial issues**     Insulation from rent review and service charge shocks; control of costs; may attract grants, capital allowances and pension fund opportunities                                                                  Releases capital for the business, where it may earn a higher return; limits non-liquid assets; greater freedom of choice of location and building
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: summarised from Haynes, Nunnington and Eccles (2017).*
+
+### 9.4 Liquidity, control and flexibility
+
+Golan (1999) argues that flexibility is a combination of liquidity and control, with liquidity the more important. He defines liquidity as "the degree to which a corporation can sell or lease its space quickly at a price equal to, or greater than, that which it has invested in the asset in economic terms" (Golan, 1999, 242). On leasing he observes:
+
+> "Leasing is therefore more flexible than ownership only if the need for the space can be matched very closely with the lease expiration... If the user wants to vacate the property prior to lease expiration, lease is generally less flexible than ownership, since it is very difficult to sublet properties with less than three years left in the lease." (Golan, 1999, 243)
+
+Golan hits the nail on the head on lease inflexibility. The point of disagreement is the three years. Subletting a unit of any size generally needs considerably more than three years unexpired, because of tenant fit-out issues and lease constraints. Moreover, subletting is not a total disposal; surrender is. In practice, a landlord deal generally becomes achievable at around 18 months before expiry.
+
+### 9.5 Further observations
+
+-   **A capital sum now, a commitment for years:** a sale and leaseback generates a capital sum, but a leaseback of ten years or more ties the firm to a long-term cash outflow. It is an ideal solution for a chief executive or finance director who is not staying long: a large inflow of funds, and no need to deal with the unwanted property some years later;
+
+-   **Does the firm know its strategy even five years ahead?** The consequences of paying rent through recessions are rarely considered. Why tie a peripheral property into a 10- or 15-year leaseback? Is the business driven by its core functions or by a property play?
+
+-   **Staffing:** does a leasehold portfolio need fewer people than a freehold one? Arguably it needs more, because of lease compliance and rent reviews; and
+
+-   **Operational flexibility:** lease obligations are frequently cited as a constraint, alterations in particular, although there are ways around this.
+
+The value of CRE to the firm is about what it does for the business, not as an investment asset (Kenley and Heywood, 2000), something that sale and leasebacks transactions are prone to lose sight of. Lizieri (2003, 1165) makes a further crucial point:
+
+> "Examination of the impact of occupational property on company performance at a strategic level requires concrete evidence of total occupational costs for different types of provision so that these can be linked to measurable (and less tangible) outcomes. This is a major Achilles heel for occupier and corporate real estate research as data are, typically, incomplete, inconsistent and inaccessible." (Lizieri, 2003, 1165)
+
+This is especially pertinent to sale and leasebacks. We do not know their consequences over the long term. How good a deal was the sale and leaseback for Tesco, for example? Its deals included buy-back options, and Tesco subsequently exercised them.
+
+## 10. Dilapidations
+
+Dilapidations are complex; Cooke and Woodhead (2007) devote two chapters to the subject. They are a stumbling block in many transactions, surrenders in particular, generally because of the gap between the landlord's expectations and what the tenant is prepared to pay. That gap exists because dilapidations are fundamentally misunderstood. All too often landlords expect tenants to fund the full cost of the works the landlord believes are needed, whether or not those works reflect the repairing and reinstatement obligations in the lease.
+
+In England and Wales the relevant legislation is section 18(1) of the Landlord and Tenant Act 1927 which, although approaching its hundredth anniversary, is still not well understood. It was introduced to address the injustice of landlords recovering the cost of works to a property that they then demolished, a recovery that did not reflect the actual impact of the disrepair on the property's value. The Act therefore caps damages at the lesser of two limbs:
+
+-   **Cost of works:** the damages for the breach, being the cost of putting the property into repair. This is repair, *not* improvement; and
+
+-   **Diminution in the value of the reversion:** damages shall not exceed the amount by which the value of the landlord's reversion is diminished, and no damages are recoverable if the premises are to be pulled down or altered in a way that renders the repairs valueless.
+
+Failure to understand this concept can kill transactions. Why is it important for a CREM to understand a subject that is frequently regarded as purely a building surveying issue? Because of its impact on transactions, and because it extends into lease renewals, acquisitions and breaks, and into setting the firm's financial budgets. Without a clear understanding, the CREM runs the risk of under-providing for, or overpaying to settle, dilapidations. Alongside the chapters in Cooke and Woodhead (2007), the RICS professional standard provides guidance on the subject (RICS, 2024).
+
+## 11. Dynamic Alignment Capability
+
+Dynamic alignment capability is the attribute an occupier's portfolio needs in order to implement realignment easily. Gibson (2000) defined flexibility in three dimensions; Cooke et al. (2019a) revised this to add a fourth, legal flexibility, as shown in Table 7.
+
+**Table 7: Dimensions of CRE flexibility**
+
+  --------------------------------------------------------------------------------------
+  **Dimension**                **Gibson (2000)**         **Cooke et al. (2019a)**
+  ---------------------------- ------------------------- -------------------------------
+  **Physical flexibility**     Design of the building    Design of the building
+
+  **Functional flexibility**   The way space is used     The way space is used
+
+  **Financial flexibility**    Costs                     Costs plus accounting for CRE
+
+  **Legal flexibility**        ---                       Constraints on CRE
+  --------------------------------------------------------------------------------------
+
+*Source: Gibson (2000); Cooke et al. (2019a).*
+
+Collectively, the four create dynamic alignment capability; a portfolio weak on any of them, legal flexibility in particular, will find realignment slow and costly.
+
+This brings us back to Figures 1 and 2. For investors to be effective asset managers and get value from a property, however value is defined, they need total clarity on these two models. They are not perfect, but they provide a starting point for assessing the fit with individual tenants. If the fit is poor, the tenant is likely to leave; equally, the models suggest options for improving a tenant's occupation, to the benefit of both parties.
+
+## Summary
+
+Implementing CRE strategy means changing the portfolio through asset management, acquisition and disposal. Each involves other parties, most importantly the investor, and success depends on understanding their drivers as well as the occupier's own.
+
+### Ten things to remember
+
+1.  **Alignment is achieved only when CRE strategy is implemented; Kämpf-Dern and Pfnür (2014) identify asset management, acquisition and disposal as the three levers.**
+
+2.  **Investor drivers, such as funding structure, tax, portfolio balance and simple inclination, act as deal inhibitors if they are not understood at the outset.**
+
+3.  **Trigger events such as rent reviews, breaks and lease expiries create natural opportunities to open discussions with the landlord.**
+
+4.  **Investors are not a homogenous group: traditional landowners, institutions, funds, REITs, private investors, sovereign wealth funds, the public sector and even occupiers all take different views.**
+
+5.  **Investment property is categorised as core, core-plus, value-add or opportunistic, and the scope for asset management differs accordingly.**
+
+6.  **Investors face growing pressure from ESG, changing demand, a fluid workforce and technology, which has loosened their grip on occupiers.**
+
+7.  **Investor benefits come back to the fundamentals of value: rent, covenant and lease length.**
+
+8.  **Occupiers prefer disposals that avoid needing landlord agreement, but a surrender is the only route that removes all liability.**
+
+9.  **Sale and leasebacks generate capital and lift share prices in the short term, but fix long-term commitments and reduce flexibility.**
+
+10. **Dynamic alignment capability depends on physical, functional, financial and legal flexibility.**
+
+## Bibliography
+
+Adams, A. and Clarke, R. (1996) 'Stock Market Reaction to Sale and Leaseback Announcements in the UK', *Journal of Property Research*, 13(1): 31--46.
+
+Baum, A. (2023) *Real Estate Investment: A Strategic Approach*. 4th edn. Abingdon: Routledge.
+
+Brounen, D., van Dijk, M. and Eichholtz, P. (2008) 'Corporate Real Estate and Corporate Takeovers: International Evidence', *Journal of Real Estate Research*, 30(3): 293--313.
+
+Cooke, H. and Appel-Meulenbroek, R. (2024) 'A Multi-Disciplinary View on a Corporate Real Estate Alignment Model', *Journal of Corporate Real Estate*, 26(1): 5--20.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019a) 'Adjustment of Corporate Real Estate During a Period of Significant Business Change', *International Journal of Strategic Property Management*, 23(3): 171--186.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2021a) 'Lifting the Lid on the Black Box of Corporate Real Estate Decision-Making; Dealing with Surplus Property', *Journal of European Real Estate Research*, 14(1): 100--119.
+
+Cooke, H., Fiorentino, S., Harris, R., Livingstone, N. and McAllister, P. (2022) 'Corporate Occupiers' Attitude to Flex Space in the Post-Covid Environment', *Journal of Property Investment & Finance*, 40(5): 493--507.
+
+Cooke, H. and Woodhead, S. (2007) *Corporate Occupiers' Handbook*. London: Estates Gazette.
+
+Cooke, H. and Woodhead, S. (2008) 'Break Strategy -- The Key to Breaking Out', *Journal of Corporate Real Estate*, 10(2): 110--120.
+
+Gibson, V. (2000) 'Property Portfolio Dynamics: The Flexible Management of Inflexible Assets', *Facilities*, 18(3/4): 150--154.
+
+Golan, M. (1999) 'The Own v Lease Decision -- Myth and Reality', *Journal of Corporate Real Estate*, 1(3): 241--253.
+
+Harris, R. (2013) *Office Property and Supply Trends: Workplace Trends*. Conference presentation, 24 October. Ramidus Consulting Ltd. Available at: www.ramidus.co.uk.
+
+Haynes, B., Nunnington, N. and Eccles, T. (2017) *Corporate Real Estate Asset Management: Strategy and Implementation*. 2nd edn. Abingdon: Routledge.
+
+IFRS Foundation (2016) *IFRS 16 Leases*. London: IFRS Foundation. Available at: https://www.ifrs.org/issued-standards/list-of-standards/ifrs-16-leases/ (Accessed: 17 November 2026).
+
+Kämpf-Dern, A. and Pfnür, A. (2014) 'Best Practice, Best Model, Best Fit: Strategies and Models for Corporate Real Estate', *Journal of Corporate Real Estate*, 16(2): 97--125.
+
+Kenley, R. and Heywood, C. (2000) 'Corporate Real Estate Management Practice: Contrasts Between Financial and Service Provision Priorities in Corporate and Government Organisations', in *Proceedings of the 16th Annual ARCOM Conference*, 6--8 September. Glasgow: Glasgow Caledonian University
+
+Liow, K.H. and Nappi-Choulet, I. (2008) 'A Combined Perspective of Corporate Real Estate', *Journal of Corporate Real Estate*, 10(1): 54--67.
+
+Lizieri, C. (2003) 'Occupier Requirements in Commercial Real Estate Markets', *Urban Studies*, 40(5--6): 1151--1169.
+
+Markowitz, H. (1952) 'Portfolio Selection', *Journal of Finance*, 7(1): 77--91.
+
+Mill, J.S. (1848) *Principles of Political Economy*. London: John W. Parker.
+
+Pfnür, A., Seger, J. and Appel-Meulenbroek, R. (2021) 'Corporate Real Estate Management and Companies' Success: Empirical Evidence for a Conceptual Framework', *Journal of Corporate Real Estate*, 23(4): 243--262.
+
+Poleg, D. (2020) *Rethinking Real Estate: A Roadmap to Technology's Impact on the World's Largest Asset Class*. Cham: Palgrave Macmillan.
+
+Ricardo, D. (1817) *On the Principles of Political Economy and Taxation*. London: John Murray.
+
+RICS (2024) *Dilapidations in England and Wales*. 7th edn. RICS professional standard. London: Royal Institution of Chartered Surveyors. Available at: https://www.rics.org/profession-standards/rics-standards-and-guidance/sector-standards/building-surveying-standards/dilapidations-in-england-and-wales (Accessed: 17 November 2026).
+
+Savills (2018) *8 Things You Need to Know About the Value of Global Real Estate*. London: Savills. Available at: https://impacts.savills.com/market-trends/8-things-you-need-to-know-about-the-value-of-global-real-estate.html (Accessed: 17 November 2026).
+
+Smith, A. (1776) *An Inquiry into the Nature and Causes of the Wealth of Nations*. London: W. Strahan and T. Cadell.
+
+Stout, L. (2012b) *The Shareholder Value Myth*. San Francisco: Berrett-Koehler.
+
+UK Green Building Council (2022) *Commercial Retrofit Resources*. London: UKGBC. Available at: https://ukgbc.org/our-work/topics/advancing-net-zero/commercial-retrofit/ (Accessed: 17 November 2026).

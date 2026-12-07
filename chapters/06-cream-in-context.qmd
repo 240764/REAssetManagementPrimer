@@ -1,0 +1,499 @@
+# Corporate Real Estate Asset Management in Context
+
+::: {.content-visible when-format="html"}
+![](../images/ch6/cover.png){.chapter-cover fig-alt="Cover page for Corporate Real Estate Asset Management in Context"}
+:::
+
+## Introduction: Why the Occupier's Perspective Matters
+
+Corporate real estate (CRE) is the land and buildings an organisation occupies in order to support its functions. This chapter introduces CRE and places it within the wider remit of the organisation. The central argument is simple but frequently forgotten: for an occupier, real estate matters because of what it does for the organisation, not because of what it is worth as an investment.
+
+The importance of CRE to the organisation is also reflected in the financial commitment it represents, both revenue and capital. That total commitment is frequently second only to the people costs of a firm. The revenue side includes rent, rates and facilities management (FM) costs, whilst the capital commitment can include the cost of purchasing the space and fitting it out. In both cases the commitments are relatively long term, certainly in the context of a firm's ability to reduce its other commitments.
+
+A central theme is the 'value' of CRE to an organisation. The concepts of 'value' and 'added value' are discussed in Achieving Alignment Through Corporate Real Estate Asset Management 2: A Critique (Section 4), but the key is whether CRE acts to enable performance or to constrain it. The defining challenge of CRE management is ensuring that there is alignment between the operational needs for property and the CRE portfolio itself. As a business is not static but continually evolving, the CRE portfolio must flex to meet changing needs. The central theme of this section of the primer is that an organisation's CRE must have a *dynamic alignment capability* (Cooke et al., 2019a; 2019b) if the organisation is to thrive.
+
+Most real estate education, and most of the property industry, looks at buildings through the eyes of the landlord and the investor. That lens is valuable, but it is only half the picture. Every let building has a tenant, and every owner-occupied building has a business inside it. Understanding what those occupiers need, how they decide, and why they so often find the property market unresponsive is essential for anyone who will work on either side of the landlord and tenant relationship.
+
+The chapter sets out the relationship between occupier and investor, examines how CRE has been defined, and explains the purposes that space serves for an organisation. It then considers how a portfolio can be categorised, traces how CRE management has evolved in the UK, and closes by looking at where CRE sits in organisational decision-making.
+
+## 1. What Is Corporate Real Estate?
+
+### 1.1 Three environments
+
+Real estate is held and used in three broad environments. The first, and in many ways the simplest, is that of the investor or landlord. The investor owns the property and lets it to one or more third parties in return for rent, aiming for rental and capital growth; which of the two matters more varies between landlords. The investor does not, in the main, occupy the building.
+
+The second is the corporate occupier. The term is a convenient label rather than a legal one: the occupier need not be a limited company, and the same logic applies to partnerships, charities and sole traders. What defines the corporate occupier is that it uses the real estate for purposes connected with what the organisation does. It may hold that space freehold, take it on a lease, or occupy it through some form of flexible arrangement such as a serviced office or a membership of co-working space.
+
+The third is the public sector. Many bodies popularly regarded as public, such as universities, are not formally part of it, but the category is still useful. Public bodies typically both occupy space to deliver services and own property let to third parties for income. They are therefore a blend of the other two environments, which is why the public sector is often treated as a special case in the asset management literature (Jones and White, 2012).
+
+This part of the primer is concerned primarily with the second environment, the occupier. That does not make the investor irrelevant. On the contrary, the two are bound together, and much of what follows only makes sense once that relationship is understood.
+
+### 1.2 Asset management for investors and for occupiers
+
+Real estate asset management can be described as a process that aims to achieve the effective ownership and occupation of buildings, and it can add value for both occupiers and investors. The two perspectives, however, emphasise different things. From the investor's side, Fuerst (2009, 10) describes the objective of real estate asset management as "identifying and exploiting the potential of each property following a coordinated strategy set by those undertaking portfolio management analyses at the aggregated portfolio level". The focus is the individual property as an investment within a wider portfolio.
+
+From the occupier's side, Jones and White (2012, 12) define strategic property asset management as "the process which aligns business and property asset strategies, ensuring the optimisation of an organisation's property assets in a way which best supports its key business goals and objectives". Here the reference point is the business, not the property. The principal role of the property asset manager is therefore to ensure that the right accommodation is provided in line with business needs, efficiently in terms of both space and cost. Both definitions can in fact be read from either perspective, but the emphasis of each is telling.
+
+The phrase 'adding value' deserves early caution, because it is widely used and loosely defined. For an investor it might mean an increase in capital value. But is any increase added value, or only an increase over and above what the market delivered, achieved through a positive action by the asset manager? The latter is the more defensible view. For the occupier the question is harder still, because the assessment is not of the property at all but of its impact on the business.
+
+### 1.3 Who is real estate for?
+
+Harris (2022) poses the tension neatly by contrasting two statements. In the first, "real estate is created for investors, in order to yield long-term secure income streams and capital growth. To achieve this, they demand uniformity of product and a dominant grip over the supply chain process." In the second, "real estate is created for customers, to help them meet their aspirations for their own organisations. And like all customers, they should have choice and influence over the real estate they occupy." Which of these better describes the market you know is a question worth returning to as you read this primer.
+
+The investor's own logic points towards the second. As Baum (2023, 171) puts it, "the value of a real estate investment is ultimately determined by the level, duration and quality of rental income paid by the building's tenants". In its simplest form, capital value is the rent multiplied by a multiplier, the Years' Purchase (YP):
+
+*Value = YP × Rent*
+
+If the building is not let, the rent is zero and so is the product. An empty building still has a value, but it rests on assumptions about a future letting rather than on an actual income stream, and in the meantime the owner bears a negative cash flow in the form of empty rates, insurance and security. The tenant, in other words, brings real and tangible value to a property. This is invariably overlooked in a strong market and rediscovered in a weak one.
+
+Historically, occupiers took what landlords offered, and many landlords still behave as though granting a lease is a favour to the tenant. Yet the balance between landlord and tenant has shifted continually since the early 1990s; many investors have not recognised that shift, and many tenants have failed to exploit it. Investors also tend to focus on the performance of the asset rather than of the occupier, even though the tenant's covenant is central to valuation. The wave of retail administrations and company voluntary arrangements between 2018 and 2020, from House of Fraser and Debenhams to Toys R Us and Laura Ashley, showed the cost: lost income, vacant holding costs, re-letting expenditure and falling values. Many of those failures also reflected a misalignment between the retailer's real estate and its business.
+
+### 1.4 Differing perspectives
+
+The investor's logic runs property → rent/income → capital value → return, whereas for the occupier it runs business strategy → activities → accommodation requirements → business outcomes. Consequently, for the investor it is investment worth that counts, whereas CRE is about what the property does for the business. This is the organising principle of this chapter. The occupier's question is not *"What is this building worth?"* but rather *"What does this building enable us to do, and what does it prevent us from doing?"* This distinction needs to be explicitly understood to provide context for what follows.
+
+### 1.5 Terminology
+
+Terms in this field are often used loosely. A simple terminology map is set out in Table 1.
+
+**Table 1: Terminology**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Term**                           **Principal concern**
+  ---------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Corporate real estate (CRE)**    The real estate occupied by an organisation
+
+  **CRE management (CREM)**          Managing that real estate in support of the organisation (Note CREM is defined by Lindholm et al. (2006) as CRE management but is frequently used for CRE manager)
+
+  **CRE manager (CREM)**             The individual undertaking the management of the CRE
+
+  **CRE strategy**                   Deciding what real estate the organisation needs and why
+
+  **CRE asset management (CREAM)**   Optimising the portfolio and individual assets for the occupier
+
+  **Property management**            Managing contractual and operational property matters
+
+  **Facilities management**          Supporting the organisation through the operation of buildings and services
+
+  **Workplace management**           Managing how people use and experience workplaces
+
+  **Workplace strategy**             Designing the workplace response to organisational strategy
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+These are not formal definitions. Usage varies between organisations and the terms overlap, but they are not interchangeable; Table 1 sets out how each is used in this primer.
+
+## 2. Why Does Real Estate Matter to an Organisation?
+
+### 2.1 Perspectives from the literature
+
+There is no single agreed definition of CRE, and terminology across the property industry is fluid: the same term can mean different things to different people (Fuerst, 2009). Rather than impose one definition at the outset, it is more useful to look at how several authors have approached the subject, because each emphasises a different facet.
+
+At its most basic, CRE comprises real estate "that house(s) the productive or business activities of an organisation" (CoreNet Global, 2015, 1). CoreNet Global is the US-based international professional body for CRE, and its definition is deliberately broad. It says what CRE is, but not what it is for.
+
+Carn et al. (1999, 283) go further, describing CRE's role as being to "facilitate the core business and embrace corporate objectives to advance the mission of the company". This moves beyond accommodation: CRE is expected to help the organisation achieve its purpose. Kenley and Heywood (2000, 157) make the same point from a different angle, arguing that "its primary value to the organisation is not the investment value, but rather the contribution to the business operations". This is the single most important idea in this chapter.
+
+Other authors emphasise how CRE is managed. Duckworth (1993, 495) observed that "from a managerial standpoint it (CRE) is one of the most neglected of all corporate assets and, as such, is typically managed with far less innovation methods than other assets of comparable magnitude". More than thirty years on, that criticism still largely holds. Park and Glascock (2010, 5) highlight its complexity: "CRE is inherently multi-dimensional and cross-functional in supporting core business activities." CRE does many things at once, for many parts of the organisation, which is precisely what makes it both difficult and rewarding.
+
+Finally, Krumm, Dewulf and de Jonge (1998) define CRE management as "the management of a corporation's real estate portfolio by aligning the portfolio and services to the needs of the core business (processes), in order to obtain maximum added value for the businesses and to contribute optimally to the overall performance of the corporation". The emphasis on *alignment* is welcome, and it anticipates a theme developed throughout this primer. The word 'added' is more contestable. CRE brings value to the firm, but that value may not be visible as a financial sum and is not necessarily additional to anything; it may simply be the value of enabling the business to operate at all.
+
+### 2.2 A working definition
+
+Drawing these strands together, this primer adopts the following definition (Cooke, with recognition to Park and Glascock, 2010, and Heywood and Arkesteijn, 2017):
+
+> *CRE is real estate occupied by an organisation for its own operational use with the primary function of advancing the organisation's core purpose. It can be owned, leased, or occupied by a service contract.*
+>
+> *CRE is inherently multi-dimensional and cross-functional and sits within a complex and pluralistic decision-making framework, which traditionally has been inflexible and capital intensive.*
+
+Three features of this definition deserve comment. First, CRE is about occupation and use for the organisation's own purposes. Space let to third parties for income is not CRE in this sense, even if the landlord is a company. Second, the definition is neutral as to tenure: a freehold factory, a leased office and a desk in a serviced centre are all CRE. Third, it deliberately says 'corporate' rather than 'commercial' real estate. The two abbreviations are often confused, but commercial real estate describes a class of investment asset, whereas corporate real estate describes a relationship between a building and the organisation using it.
+
+The definition also stresses the decision-making context. CRE decisions are rarely taken by one person applying one set of criteria. They involve boards, finance, human resources, operations and property teams, each with its own priorities, and they commit the organisation to assets that are expensive to acquire and slow to change (see Section 5).
+
+### 2.3 Cost and value
+
+CRE is generally a significant cost to the business. In total it can be the second highest cost for a business after people costs, and it extends to rent, rates, utilities, FM, maintenance, capital expenditure (including the cost of purchase), fit-out, depreciation, insurance, technology and workplace services. Yet, as Duckworth noted, it has rarely been managed with the flair or innovation applied to other resources of comparable size.
+
+Value can be distinguished between:
+
+-   **Property value** -- what the real estate is worth in the market;
+
+-   **Use value** -- what the property is worth to the organisation using it;
+
+-   **Business value** -- the contribution that the accommodation makes to business performance; and
+
+-   **Strategic value** -- the contribution of the real estate configuration to achieving future strategic objectives.
+
+These are not necessarily the same. An individual property might have a low investment value relative to its cost, a high use value, a high symbolic value, and therefore business value, but a questionable strategic value.
+
+### 2.4 Challenging preconceptions
+
+Much of the CRE literature quietly assumes that CRE means offices. It does not. You need to be aware of that bias when reading, because concepts developed for office occupiers do not always transfer to other uses. Even offices are not homogeneous: the towers of Canary Wharf, the Petronas Towers in Kuala Lumpur, BMW's design facility in Leipzig and Red Bull's playful office in Santa Monica are all offices, but they are very different buildings serving very different purposes.
+
+The same is true of other sectors. Retail CRE ranges from a medieval shop front in central France to Milan's Galleria Vittorio Emanuele II, an out-of-town retail park and a designer outlet village. Manufacturing ranges from a working blacksmith's forge to a semiconductor fabrication plant, or a Rolls-Royce aerospace facility that must be tall enough to stand engines on end and lift their cowls off.
+
+Beyond these familiar sectors, the definition captures a much wider range of property. A football stadium such as Old Trafford houses the productive activities of a football club. A coastguard station does exactly what its name suggests. A timber radar tower in north-west England identifies aircraft arriving from North America as part of the national air traffic infrastructure. None of these looks like the typical image of corporate property, yet each is CRE by the definition above.
+
+Some examples push the boundaries further. Over more than 950 years the Tower of London has been a castle, a royal residence, a prison, a place of execution, a zoo, a storehouse for the Crown Jewels, living quarters for the Yeoman Warders and a visitor attraction, all within a UNESCO World Heritage Site. Stonehenge is both a visitor attraction and a place of worship. It has no roof, but neither do container depots or the pitch at Old Trafford; a roof is not a condition of being CRE.
+
+CRE is also subject to change, sometimes sudden. A disused volcanic refuge on Mount Etna shows how a building's function can become obsolete. A site used for nearly a century to build boats, aircraft and joinery may carry a costly legacy of contamination. The Buncefield oil depot explosion at Hemel Hempstead in December 2005 transformed the risk profile of an entire business park overnight. Occupiers must manage these risks as part of managing their real estate.
+
+## 3. What Does a Corporate Real Estate Portfolio Look Like?
+
+### 3.1 What space does for an organisation
+
+An occupier does not put real estate at the centre of its thinking. Its attention is on its products, its customers and its people. Yet space plays a significant role in the organisation, and what it is used for is multi-layered. Its purposes can be grouped under three headings, and most buildings serve several at once. See The Changing Workplace and Corporate Real Estate Asset Management.
+
+**Direct operational purposes**
+
+-   **Production** -- space is where things are made, and often where they are designed. Rolls-Royce's aerospace plants are the obvious example. Some firms separate design from production, as in the relationship between Apple and its contract manufacturers; others, such as Zara within the Inditex group, keep design, production and distribution in one integrated process. The choice has direct consequences for the real estate required, and the quality of the space matters as much as its location;
+
+-   **Distribution** -- this can range from large automated high-bay facilities to much smaller 'last mile' units. For food retailers a store can also be part of the online delivery service and, as such, the 'last mile' hub;
+
+-   **Service delivery** -- at one extreme this can be as modest as the shed in which the author Roald Dahl wrote; at the other, it could be a call centre or a lecture theatre; and
+
+-   **Customer access** -- space is where the organisation meets its customers, such as a shop or an architect's studio. In a coffee shop or at the Tower of London, the space is part of the product, because the customer buys an experience.
+
+**Enabling purposes**
+
+-   **Collaboration** -- space brings people together, formally in meeting rooms and informally at the proverbial water cooler;
+
+-   **Innovation** -- some firms try to engineer encounters, for example by managing the speed of food service in staff restaurants so that people who would not normally meet are brought together. That can be a catalyst for discussion of projects or ideas. Space also supports networking with clients and external parties, from which much learning and business flows;
+
+-   **Employee attraction and retention** -- real estate is where the organisation invests capital, such as office fit-outs, but most importantly, in its people. The workplace is where an organisation invests in the productivity, development and wellbeing of its staff, even though this is not always recognised as a real estate matter;
+
+-   **Organisational culture** -- within the workplace the firm can express and develop its culture. One of the concerns that arose during the Covid-19 lockdowns was the on-boarding of new staff and the dissemination of organisational culture; online meeting platforms did not offer the same experience; and
+
+-   **Resilience** -- a work environment that fosters interaction and engagement builds culture and, with it, the ability of the firm to be resilient in the face of problems. Firms with a strong collaborative identity will cope with disruption such as the Covid-19 pandemic better than a fragmented firm.
+
+**Symbolic and strategic purposes**
+
+-   **Corporate identity** -- technology firms have used their buildings to make a statement about how they operate. Apple, Google and Facebook have all considered what their headquarters say about the company, which in Apple's case extends to its retail network;
+
+-   **Brand** -- buildings themselves can be a brand statement. The NatWest Tower in the City of London and the Rockefeller Center in New York are obvious examples;
+
+-   **Status** -- buildings communicate. Headquarters towers have long been used to say 'look how substantial we are', and the Royal Bank of Scotland's Gogarburn headquarters outside Edinburgh was a statement of financial standing. A small, flexible, semi-serviced office conveys a different but equally deliberate message about cost-consciousness and agility; and
+
+-   **Market positioning** -- from a retail perspective, the nature and location of a unit can say a lot about the market a firm operates in. The same can be said of offices in certain instances, the City of London being a leading example: different parts of the financial services sector cluster in particular postcodes, with insurance centred on EC3.
+
+The same building can perform several functions simultaneously. A bank branch, for example, might at once be a place of service delivery, a customer acquisition channel, a brand statement, a staff workplace and a physical presence in a market. Nor are these purposes fixed. The Covid-19 pandemic accelerated existing changes: many small meetings moved online, reducing time spent in the office, while the office's value as a place for collaboration and culture arguably increased.
+
+### 3.2 The concept of derived demand
+
+CRE is essentially *derived demand*: organisations do not normally demand buildings for their own sake. They demand accommodation because they need to undertake business activities. The concept provides a bridge between business strategy and CRE, as the chain of demand shows:
+
+*Demand for products/services → Business activities/processes → People, technology and organisational requirements → Real estate requirements*
+
+### 3.3 Different CRE needs
+
+The portfolio an organisation requires follows from what it does and from what it chooses to do in-house or outsource. A single organisation may need many of the types of space shown in Table 2.
+
+**Table 2: Types of CRE an organisation may require**
+
+  --------------------------------------------------------------------------------------------------------------
+  **Type of space**               **Typical role and current issues**
+  ------------------------------- ------------------------------------------------------------------------------
+  **Headquarters**                Senior management, often expanding to include back-office functions
+
+  **Network offices**             Smaller regional or overseas offices serving local markets
+
+  **Call centre**                 Customer service; readily moved to home working where connectivity allows
+
+  **Data centre**                 Increasingly replaced by cloud services rather than owned facilities
+
+  **Disaster recovery**           Stand-by accommodation to maintain operations after an incident
+
+  **Storage and archives**        Often outsourced to specialist operators
+
+  **Retail presence**             High street, shopping centre, edge of centre, specific locations, and online
+
+  **Design office**               Research, development and design, sometimes separated from production
+
+  **Manufacturing**               Production space with specialist technical requirements
+
+  **Logistics and warehousing**   Linked to manufacturing choices and online sales
+
+  **Servicing**                   Maintenance and after-sales facilities
+  --------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+Retail illustrates how location follows the customer. High street banks once avoided shopping centres so that customers had 24-hour access to cash machines, until banking, and so bank branches, changed. Some retailers seek proximity to a specific activity, such as a gift shop at a visitor attraction. In manufacturing, car makers assemble vehicles largely from components made elsewhere, so decisions about what to make and what to buy determine how much, and what kind of, space they need.
+
+### 3.4 A secondary function
+
+For the occupier, CRE is a secondary function. Its purpose is to support the primary activities of the business, and it is valued for that support, not for its property characteristics or its market value. When CRE is aligned with business needs it enables the organisation. When it is not, it becomes an impediment: the wrong space, in the wrong location, on the wrong terms, or wrong in any number of other ways. The notion of alignment introduced here is developed in later chapters, but it rests on this basic point: everything about CRE is judged by the question 'what does it do for the firm?' To be clear, secondary does not mean unimportant. It means that CRE is derived from the organisation's primary purpose rather than being the purpose of the organisation itself.
+
+## 4. From Property Cost to Strategic Resource
+
+If CRE exists to support the business, the next question is how an organisation should draw on a wide range of occupational options and how should it decide which to use for which space structure its portfolio to get the right blend of space. Several models attempt to answer it. These models are not simply ways of classifying property rather each offers a lens rather than a rulebook, and each is worth assessing critically. They help the CREM differentiate assets according to operational importance, flexibility, risk and the management response required.
+
+### 4.1 Core and periphery
+
+Gibson and Lizieri (1999) adapted the idea of the flexible firm, with its core and peripheral workforce, to the corporate property portfolio. They proposed three layers, each providing a different kind of flexibility, as set out in Table 3.
+
+**Table 3: The core and periphery model of the CRE portfolio**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Portfolio**       **Type of flexibility**   **Characteristics**                                                   **Typical tenure**
+  ------------------- ------------------------- --------------------------------------------------------------------- -----------------------------------------------------
+  **Core**            Functional flexibility    Control of all aspects; ability to change use                         Freehold or long leasehold
+
+  **1st Periphery**   Numerical flexibility     Ability to exit; some services expected                               Lease of up to about five years, or licence
+
+  **2nd Periphery**   Short-term flexibility    'Pay as you use'; required at short notice; may be specialist space   Lease of under about three years, or serviced space
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Gibson and Lizieri (1999).*
+
+The model is intuitive and widely used, but it has an important gap: it says nothing about surplus space. In practice, as anyone who has managed a corporate portfolio knows, a significant part of the portfolio can be property the organisation no longer needs but cannot yet dispose of. The principal value of the model is that it encourages the CREM to differentiate between properties according to their operational importance and the flexibility required. It avoids treating the entire portfolio as though every property has the same strategic significance or requires the same occupational commitment.
+
+### 4.2 Operational and non-operational portfolios
+
+Dabson and McAllister (2014) offer a more developed view, shown in Figure 1. They divide the portfolio into an operational and a non-operational part and associate each segment with a distinctive risk. The core portfolio of critical assets faces the risk of functional obsolescence. The peripheral, non-core portfolio faces risks of inflexibility and low utilisation. A 'third' or virtual portfolio of serviced space, which might also include space used by employees at home, faces the risk of a lack of cohesion. On the non-operational side, the alienated portfolio of space sublet or assigned to third parties faces the risk of tenant default, while the vacant portfolio of unused space faces the risk of lengthy voids. Moving around the model from the third and alienated portfolios to the peripheral and vacant ones also moves from low to high CRE costs.
+
+The management priority for each category is: core -- maintain operational suitability; peripheral -- manage utilisation and flexibility; third/virtual -- maintain service quality and organisational cohesion; alienated -- manage subletting/assignment and tenant-default risk; vacant -- minimise holding costs and void periods. The rise in cost around the model is a feature of this framework rather than a universal rule.
+
+![](../images/ch6/image2.png){width="5.114583333333333in" height="3.6354166666666665in"}
+
+**Figure 1: Operational and non-operational CRE portfolios**
+
+*Source: Dabson and McAllister (2014).*
+
+### 4.3 A segmental view of the whole portfolio
+
+Building on these models, and extending the discussion beyond offices to any use, the author proposes a simple segmental view in Figure 2. The practical value of this classification is that it encourages the CREM to consider the whole portfolio, rather than concentrating exclusively on operational accommodation. Operational space needs to be aligned with business requirements; exiting and surplus space need to be managed to minimise liabilities and holding costs; and expansion space needs to be justified by a credible operational or strategic requirement. The size and order of the segments are not significant, since the model is not geared to any particular firm; what matters is that every part of the portfolio is recognised and managed. There are four broad categories:
+
+-   **Operational space**, comprising the core, first periphery and second periphery portfolios, as in Gibson and Lizieri (1999).
+
+-   **Exiting space**: property vacated just prior to a break or lease expiry, or about to be sold or to become a surplus leasehold.
+
+-   **Surplus space**: property that is vacant and currently unwanted, sublet to a third-party occupier, or assigned. Assigned space is not technically part of the portfolio, but depending on the jurisdiction there is a risk of liability reverting to the company.
+
+-   **Expansion space**: in the short term, space that may be in the process of being fitted out; in the long term, sites held for future development, such as land for a manufacturing plant. Space held for long-term expansion can be difficult to justify because of its holding costs, although it may be appropriate where a credible operational or strategic rationale exists.
+
+![](../images/ch6/image3.png){width="5.90625in" height="3.7604166666666665in"}
+
+**Figure 2: A segmental view of the CRE portfolio**
+
+*Source: author. Note: illustrative, not to scale.*
+
+Recognising the exiting and surplus segments matters because they absorb management time and cost while contributing nothing to operations. Harris and Cooke (2014, 277) make the point vividly: decisions made at the end of the 1980s were still unravelling 25 years later.
+
+### 4.4 Cost or strategy?
+
+All of these models invite a further question: should corporate real estate be regarded primarily as a cost to be minimised or as a strategic resource to be managed? CRE is still widely seen as a cost to be minimised (Stadlhofer, 2010), and Harris and Cooke (2014, 279) note that for many decision-makers in occupier organisations it "remains as a cost, not an asset". Porter (1996) argues that operational effectiveness is not the same as strategy, while Harris and Cooke (2014, 281) observe that "cost-cutting has limited strategic value; it is necessary but not sufficient". The alternative is to seek strategic fit, treating real estate as a corporate resource that should be included in corporate strategy (Weatherhead, 1997).
+
+There is a clear link between the occupational options and performance metrics (see Performance Measurement in Corporate Real Estate Asset Management), which looks at various elements of financial cost and recognises that simple measures can produce conflicting outputs; maximising desk utilisation, for example, may reduce costs but undermine collaboration or employee experience.
+
+For the CREM, this means looking beyond the amount of space occupied and its cost per square foot. A portfolio must also be assessed in terms of how effectively it supports the organisation's activities. A workplace that costs less but makes collaboration more difficult, reduces employee satisfaction or constrains business operations may represent a false economy. The challenge is therefore to balance financial efficiency with operational effectiveness. The appropriate portfolio is not necessarily the smallest or cheapest, but the one that provides the most effective support for the organisation's strategic and operational requirements. Sitting with that is the degree of flexibility that is pertinent to the organisation.
+
+### 4.5 Flexibility
+
+Flexibility can mean different things but include financial (lease breaks/options), physical (adaptability), geographic (ability to relocate), operational (ability to change use or capacity) and portfolio (ability to add, release or redistribute space). Gibson (2000) identified physical, functional and financial flexibility, which has been extended to:
+
+**Table 4: Forms of CRE flexibility**
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+  **Form**          **What it means**                                        **Examples**
+  ----------------- -------------------------------------------------------- ---------------------------------------------------------------------
+  **Physical**      Capacity of the building to be reconfigured or adapted   Regular floor plates; services that allow layout change
+
+  **Functional**    How space is used by people and processes                Shared desks; hybrid working; multi-use space
+
+  **Financial**     Size and duration of the cost commitment                 Total rent commitment; owned versus leased
+
+  **Legal**         Freedom from contractual and regulatory constraint       Breaks; short terms; wide user and alienation clauses; planning use
+
+  **Locational**    Ability to relocate                                      Avoiding heavy site-specific investment
+
+  **Operational**   Ability to change use or capacity                        Adaptable industrial space; expansion land
+
+  **Portfolio**     Ability to add, release or redistribute space            Core and periphery structure; serviced space for projects
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: developed by author from Gibson (2000; 2001) with legal flexibility added by Cooke et al. (2019a).*
+
+Flexibility is discussed further in Achieving Alignment Through Corporate Real Estate Asset Management 1, together with the dynamic alignment capability of CRE (Cooke, Appel-Meulenbroek and Arentze, 2019a; 2019b).
+
+## 5. Who Manages Corporate Real Estate?
+
+### 5.1 Who manages CRE?
+
+There is no fixed definition of a CREM. The title, and the functions it covers, vary from one organisation to the next, and what matters is the function rather than the label. In broad terms, CRE activity within an occupier operates at four levels:
+
+1.  **Portfolio strategy** -- setting the strategy for the portfolio in liaison with the business on corporate strategy.
+
+2.  **Strategy implementation** -- taking a wide perspective on acquisitions and disposals, refurbishment and redevelopment.
+
+3.  **Building management** -- managing individual properties, including rent payment, lease management and challenging service charges.
+
+4.  **Physical management** -- reactive tasks, health and safety and the day-to-day operation of buildings.
+
+The structure mirrors that of an investor organisation. The lower levels are no less important than the higher ones: few things are worse for an occupier than a leaking roof or a broken toilet upsetting the chief executive.
+
+CREMs are frequently not surveyors but engineers, accountants or operations specialists. The C-suite executives they report to are even more rarely property people, which makes communication a recurring challenge. For the C-suite the priorities are, in effect, 'business, business, business'. CRE is rarely the driving force for decisions, is still regarded as a cost to be minimised, and organisations increasingly question whether they need it at all.
+
+### 5.2 Enablers, not decision-makers
+
+The literature frequently assumes that the CREM is the decision-maker. Interviews with senior CRE practitioners conducted as part of the author's research suggest otherwise. A CREM at a UK retailer described the requirement as follows:
+
+> *"You have to understand the business. Have to understand the business now. Have to understand what the business is doing in the future ... Actually, you need to bring the real estate expertise and deliverability to the business plan."*
+
+A CREM at a US corporate was blunter:
+
+> *"Corporate real estate teams and people who operate in that space, they are not decision makers they are enablers ... You can execute, but you do not make the decisions. You influence decisions at best."*
+
+The point is important. CREMs make tactical decisions, such as the terms of a particular lease, and contribute evidence and advice to strategic decisions. But the CRE strategy itself is decided by the board or senior executives. Even where the head of CRE sits on the main board, which is rare, the strategy remains a board decision. Being technically good as a surveyor is therefore not enough. The CREM needs a broad understanding of the business and of where it is heading, and the ability to communicate with people whose expertise lies elsewhere. Apgar (2009) makes a similar case from the other direction, arguing that business leaders themselves need a working understanding of real estate.
+
+### 5.3 The role of the individual
+
+Because CRE decisions are taken by people, they are shaped by those people's preferences and ambitions as well as by formal analysis. Buildings have long served as status symbols for organisations and their leaders: Trump Tower, the Chrysler Building, the former National Provincial Bank in Bishopsgate and the Royal Bank of Scotland's Gogarburn headquarters all reflect a desire to be seen and remembered. Nor is this new. The Temple of Augustus and Roma in Ankara, erected around 25 BCE, celebrated the first Roman emperor, one of many such buildings across his empire.
+
+The definition adopted in Section 2.2 describes CRE as sitting within "a complex and pluralistic decision-making framework". Several parties with different objectives contribute to each decision, and each brings its own assumptions and potential biases. How organisations make CRE decisions, and how those decisions can be distorted, is examined in detail in Decision-Making in Corporate Real Estate Asset Management. For now, it is enough to recognise that CRE outcomes cannot be explained by rational analysis of property alone.
+
+### 5.4 Towards alignment
+
+The thread that connects the rest of this primer is *CRE alignment*: providing a portfolio that matches the needs of the organisation. Alignment is difficult because neither side stands still. Leases expire and buildings become obsolete, while business needs change as strategy and the business environment change. Occupiers' requirements have shifted towards flexibility and service, landlords have been slow to respond, and the legacy of the 25-year lease means that a rebalancing between the parties is still taking place. Figure 3 sets out the framework that structures the following chapters.
+
+**Figure 3: The structure of the CRE chapters**
+
+![](../images/ch6/image4.png){width="6.102362204724409in" height="3.1831233595800525in"}
+
+*Source: author.*
+
+Business strategy, the business environment, performance metrics and the workplace interact with one another and together generate the drivers of change. Those drivers create a need for change in CRE. The C-suite, informed by alignment models and shaped by the organisation's decision-making processes, formulates a CRE strategy. That strategy is then implemented using the techniques of CRE asset management, again through decision-making, with the aim of achieving alignment. Each element of this framework is the subject of a subsequent chapter.
+
+## 6. How Did CRE Management Develop?
+
+### 6.1 Emergence in the UK
+
+CRE emerged as a distinct area of professional activity in the UK in the early 1990s (Harris and Cooke, 2014). Recession had left large amounts of unlet space from the late 1980s boom, added to by space that downsizing occupiers no longer needed. Into this market came two US organisations, IDRC and NACORE, which merged in 2002 to form CoreNet Global. Their focus on operational property contrasted with the traditional European asset management approach, and encouraged occupiers to stop seeing property as "a necessary evil" and to treat it as one of the three most important business resources, alongside people and technology.
+
+Globalisation and the growth of information technology meant that occupiers' needs changed more frequently. Many businesses emerged from recession burdened with unwanted space on inflexible 25-year leases, and "flexibility of occupation" slowly became a key requirement. Landlords resisted, seeking to retain the 25-year full repairing and insuring (FRI) lease and to frustrate tenants' use of break clauses.
+
+The literature developed in parallel. An early Reading study concluded that "property was not accorded the managerial attention that its value and importance warrants" (Avis et al., 1989, cited in Harris and Cooke, 2014, 278). Joroff et al. (1993) described real estate as the "fifth resource", alongside capital, people, technology and information, and Weatherhead (1997) argued that it should be included in corporate strategy. Varcoe and O'Mara (2011) later described CRE as the "function within an enterprise that manages its physical work, production and customer engagement environments".
+
+### 6.2 Commoditisation and the new workplace
+
+To understand the role of CRE it is necessary to recognise how demand for real estate has changed. Over the past four decades the UK has shifted from a manufacturing to a service economy. In the old model many companies owned their real estate because it was integral to their business process. Service businesses, by contrast, rely on ideas, knowledge and the skills of their employees, and their relationship with property is far less tangible. Rolls-Royce illustrates the shift: it has moved from making engines to providing power as an integrated service, and its customers buy power rather than engines. In the same way, Harris and Cooke (2014, 280) argue, "occupiers buy workspace, not real estate".
+
+Real estate is therefore increasingly treated as a corporate resource, controlled by treasury or procurement and managed like other back-office services. The workplace has also been transformed: it is becoming an enabler of organisational success rather than an inflexible consequence of work, collaboration space has become critical, and home and flexible working have spread (Harris and Cooke, 2014). Workplaces are managed less as static backdrops and more as 'hotel' facilities, where users expect a high level of service.
+
+Property costs will keep the pressure on efficiency, but "cost-cutting has limited strategic value; it is necessary but not sufficient" (Harris and Cooke, 2014, 281). The authors argue for shifting the focus of CRE from service delivery to a value-adding role, supporting organisational goals by making people more effective.
+
+### 6.3 An industry slow to change
+
+If occupiers' needs have changed rapidly, the property supply industry has not kept pace. Harris and Cooke (2014) show how the range of options open to occupiers has widened since 1990, from a choice between freehold and a 25-year FRI lease to shorter leases, serviced and managed space, co-working and pay-by-the-hour space. Typical lease lengths have fallen and five-yearly breaks have become more common. Yet many occupiers remain locked into long leases that restrict their agility, and the approach of many landlords still reflects an earlier era. The Landlord and Tenant Act 1954 remains the bedrock of the market, and the professional bodies that represent the industry remain dominated by landlord, investor and developer interests.
+
+### 6.4 New challenges (ESG and technology)
+
+Change is now a central theme of the boardroom agenda, possibly more so than at any time in the last 50 years. The acronym STEEPLE (social, technological, economic, environmental, political, legal and ethical) provides a useful framework for looking at change and its individual drivers (see Table 4 in Performance Measurement in Corporate Real Estate Asset Management, Section 3.1). Two factors, ESG and technology, are driving much of the change. For CRE, net zero strategies, embodied carbon, climate risk, social value and energy performance regulation are high on the list of considerations. Buildings are major generators of carbon, both in construction and in operation; not only is regulatory pressure increasing, but there is also concern about climate resilience. The workplace has become part of social sustainability and affects the attraction of talent. Equally, investors are focusing on the ESG obligations that occupiers take on in their leases as a means of improving their own credentials.
+
+Allied to this is the way technology is shaping decisions and the operation of buildings, through smart buildings, workplace analytics, sensor technologies, AI-enabled workplace planning and integrated workplace management systems (IWMS). Consequently, technology is changing how space is managed, how occupancy is monitored and how workplace decisions are made.
+
+CRE is a source of business risk, including location risk, climate risk, lease risk, operational disruption, obsolescence, health and safety, and covenant concentration. However, CRE can also mitigate risk under these headings, such as climate risk or obsolescence risk. It is important to recognise that the portfolio with the lowest cost profile is not necessarily the portfolio with the lowest risk profile. That is why 'cost minimisation' is an inadequate CRE strategy.
+
+### 6.5 Is CRE at a crossroads?
+
+Against this background, Harris and Cooke (2014) ask *whither CRE*: will it evolve into a recognised profession, be subsumed within the property supply industry, or become part of a new discipline of corporate resource management? They set out four scenarios (Table 5), which are not mutually exclusive and do not form an inevitable path.
+
+**Table 5: Scenarios for the future of CRE management**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Scenario**                  **Model**                                 **Function and role**                                        **Skills and capability**
+  ----------------------------- ----------------------------------------- ------------------------------------------------------------ -------------------------------------------------
+  **Business as usual**         In-house property team                    Traditional property role; reactive; cost management focus   Traditional palette of RICS skills
+
+  **Modest change**             Business-aligned CRE                      Workplace focus to support corporate objectives              Client-facing; operationally based CRE planning
+
+  **Significant change**        Intelligent client unit                   Mostly outsourced; focus on business relationships           Broadly based business management skills
+
+  **Transformational change**   Integrated business resource management   ICT, HR and CRE managed centrally                            New discipline of corporate resource management
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Harris and Cooke (2014, 285).*
+
+Business as usual remains the reality for many in-house teams. Its weakness is that it treats property much as procurement treats envelopes and computer peripherals. The other three scenarios move progressively towards engaging with the business at a senior level, managing integrated outsourced providers through a small intelligent client unit, and finally integrating CRE with HR, ICT, finance and procurement in a single business resource management function.
+
+The range of workplace offerings available to occupiers has continued to develop since. Cooke et al. (2022) discuss the list of occupational options available (see The Changing Workplace and Corporate Real Estate Asset Management, Figure 1, Section 5.3). The authors conclude that CRE must break away from the "cul de sac confines of the traditional property supply industry" and move towards an integrating, value-adding and collaborative future (Harris and Cooke, 2014, 288). Consider, as you read the rest of this primer, how far that has happened in the decade since, particularly after the disruption of the pandemic.
+
+## Summary
+
+CRE is real estate occupied by an organisation for its own operational use, with the primary function of advancing the organisation's core purpose. Its value to the occupier lies in its contribution to the business, not in its investment value. That single idea separates the occupier's perspective from the investor's, and it explains much of the friction between them.
+
+CRE is far more diverse than the office buildings that dominate the literature. A single building may serve several purposes at once, from production and service delivery to social interaction and making a statement about the business. Portfolios can be categorised in several ways, from the core and periphery model to a segmental view that recognises exiting, surplus and expansion space, but in every case the portfolio is dynamic.
+
+CRE management emerged as a distinct discipline in the UK in the early 1990s. Since then, occupiers' needs have changed rapidly while the property supply industry has changed slowly. Within organisations, CRE is typically seen as a cost, the CREM enables rather than makes strategic decisions, and those decisions are shaped by people as much as by analysis. The challenge for the chapters that follow is how CRE can be aligned with the business it serves.
+
+### Six things to remember
+
+1.  **CRE is a secondary function that supports the business.**
+
+2.  **Tenants bring real value to property.**
+
+3.  **CRE is multi-dimensional, cross-functional and not limited to offices.**
+
+4.  **Space serves multiple purposes, and those purposes change over time.**
+
+5.  **CRE decisions are usually made by the C-suite, not the CREM.**
+
+6.  **Alignment between CRE and the business is the central challenge.**
+
+## Bibliography
+
+Apgar, M. (2009) 'What Every Leader Should Know About Real Estate', *Harvard Business Review*, 81(11): 100--107.
+
+Avis, M., Gibson, V. and Watt, J. (1989) *Managing Operational Property Assets*, Reading: University of Reading.
+
+Baum, A. (2023) *Real Estate Investment: A Strategic Approach*, 4th edn. Abingdon: Routledge.
+
+Carn, N.G., Black, R.T. and Rabianski, J.S. (1999) 'Operational and Organizational Issues Facing Corporate Real Estate Executives and Managers', *Journal of Real Estate Research*, 17(3): 281--299.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019a) 'Adjustment of Corporate Real Estate During a Period of Significant Business Change', *International Journal of Strategic Property Management*, 23(3): 171--186.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019b) 'Is the Much-Discussed Agility of Corporate Real Estate Visible in Practice? An Empirical Study of the Relationship Between Business Metrics and Surplus Property', *International Journal of Strategic Property Management*, 23(4): 227--243.
+
+Cooke, H., Fiorentino, S., Harris, R., Livingstone, N. and McAllister, P. (2022) 'Corporate Occupiers' Attitude to Flex Space in the Post-Covid Environment', *Journal of Property Investment & Finance*, 40(5): 493--507.
+
+CoreNet Global (2015) *The Essential Guide to Corporate Real Estate*. Atlanta: CoreNet Global Inc.
+
+Dabson, A. and McAllister, P. (n.d.) *Flexible Real Estate: Perception vs. Reality (Summary)*, Reading: School of Real Estate & Planning, University of Reading.
+
+Duckworth, S.L. (1993) 'Realizing the Strategic Dimension of Corporate Real Property Through Improved Planning and Control Systems', *Journal of Real Estate Research*, 8(4): 495--510.
+
+Fuerst, F. (2009) *Managing Real Estate Investments*, Working Paper, Henley-on-Thames: Henley Business School.
+
+Gibson, V. (2001) 'In Search of Flexibility in Corporate Real Estate Portfolios', *Journal of Corporate Real Estate*, 3(1): 38--45
+
+Gibson, V. (2001) 'In Search of Flexibility in Corporate Real Estate Portfolios', *Journal of Corporate Real Estate*, 3(1): 38--45.
+
+Gibson, V. and Lizieri, C. (1999) 'New Business Practices and the Corporate Property Portfolio: How Responsive is the UK Property Market?', *Journal of Property Research*, 16(3): 201--218.
+
+Harris, R. (2013) *Office Property and Supply Trends: Workplace Trends*, conference presentation, 24 October, Ramidus Consulting Ltd, available at: www.ramidus.co.uk.
+
+Harris, R. (2022) *Ramidus Perspectives 10: Gordian Knots, Real Estate and Social Relevance*, 22 June, Ramidus Consulting Ltd, available at: www.ramidus.co.uk.
+
+Harris, R. and Cooke, H. (2014) 'Is Corporate Real Estate at a Crossroads?', *Journal of Corporate Real Estate*, 16(4): 275--289.
+
+Heywood, C. and Arkesteijn, M. (2017) 'Alignment and Theory in Corporate Real Estate Alignment Models', *International Journal of Strategic Property Management*, 21(2): 144--158.
+
+Jones, K. and White, A.D. (2012) *RICS Public Sector Property Asset Management Guidelines*, 2nd edn, London: RICS.
+
+Joroff, M., Louargand, M., Lambert, S. and Becker, F. (1993) *Strategic Management of the Fifth Resource: Corporate Real Estate*, USA: Industrial Development Research Foundation.
+
+Kenley, R. and Heywood, C. (2000) 'Corporate Real Estate Management Practice: Contrasts Between Financial and Service Provision Priorities in Corporate and Government Organisations', in *Proceedings of the 16th Annual ARCOM Conference*, 6--8 September, Glasgow: Glasgow Caledonian University.
+
+Krumm, P.J.M.M., Dewulf, G. and de Jonge, H. (1998) 'Managing Key Resources and Capabilities: Pinpointing the Added Value of Corporate Real Estate Management', *Facilities*, 16(12/13): 372--379.
+
+Lindholm, A.-L., Gibler, K.M. and Leväinen, K.I. (2006) 'Modeling the Value-Adding Attributes of Real Estate to the Wealth Maximization of the Firm', *Journal of Real Estate Research*, 28(4): 445--475.
+
+Park, A. and Glascock, J.L. (2010) 'Corporate Real Estate and Sustainable Competitive Advantage', *Journal of Real Estate Literature*, 18(1): 1--19.
+
+Porter, M.E. (1996) 'What is Strategy?', *Harvard Business Review*, 74(6): 61--78.
+
+Stadlhofer, G. (2010) 'Corporate Real Estate Performance: Contribution to Core Business Competitiveness at Global Pharmaceutical Enterprises', *Journal of Corporate Real Estate*, 12(2): 96--116.
+
+Varcoe, B. and O'Mara, M. (2011) *Corporate Real Estate Impact on Enterprise Success*. London: Regus.
+
+Weatherhead, M. (1997) *Real Estate in Corporate Strategy*. Basingstoke: Macmillan.

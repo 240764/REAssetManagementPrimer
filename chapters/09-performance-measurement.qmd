@@ -1,0 +1,631 @@
+# Performance Measurement in Corporate Real Estate Asset Management
+
+::: {.content-visible when-format="html"}
+![](../images/ch9/cover.png){.chapter-cover fig-alt="Cover page for Performance Measurement in Corporate Real Estate Asset Management"}
+:::
+
+## Introduction: Why Performance Measurement Matters in CRE Asset Management
+
+Every organisation that occupies property is, whether it recognises it or not, making a continuous series of judgements about how well that property is serving the business. Is there enough space, or too much? Is it in the right place? Does it cost more than it should? Does it help or hinder the people working in it? Is the portfolio able to change when the business changes? Performance measurement is the discipline of turning those questions into evidence that managers can act on.
+
+For managers of corporate real estate (CRE), performance measurement has a double purpose. It is a management tool, helping the CRE team understand and improve the portfolio. It is also a means of communication, because the CRE manager (CREM) has to explain CRE to a board that thinks in terms of profit, cash, risk and growth rather than square metres and lease events. A CRE team that cannot show how its decisions affect the performance of the business will struggle to be heard when strategy is set.
+
+As a starting point we need to define what CRE performance measurement is. A good description is that provided by Lindholm (2008, 344): "Ideally, corporate real estate management performance is measured and monitored so as to ensure the match between a company's business and real estate and facilities strategies. Performance measures used in CREM should be identified based on the company's core business goals instead of using traditional accounting measures focusing mainly on cost reductions or capital minimization". This provides a view of what it is and what it should not solely be. A common theme through CRE literature is how business has focused on the cost of CRE to the business (e.g. Stadlhofer, 2010), not what it adds to the business.
+
+The alignment of CRE to the organisation is discussed in Achieving Alignment Through Corporate Real Estate Asset Management 1. That alignment is a core aspect of CRE Asset Management (CREAM) and linking to that is understanding the business needs and how they translate into CRE objectives. That requires the ability to assess options and make comparisons, which in turn requires the ability to measure performance. Such performance measurement is only useful when it links directly to the business and its objectives. The sequence from objectives to evidence-based measures, which then allow evaluation, decisions and implementation, is the core of this chapter.
+
+This chapter takes the occupier's perspective throughout. It will cover:
+
+-   Why measurement matters for CRE and for the wider business
+
+-   Designing a performance measurement system
+
+-   Four analytical techniques that are frequently used in business and property settings
+
+-   The main criticisms of measurement in business
+
+-   CRE measurement and benchmarking
+
+-   Examples of CRE metrics
+
+-   Issues with CRE metrics
+
+A recurring theme is that measurement is a means to an end; it is not an end in itself. The value lies not in the numbers themselves, but in what is done with the information they provide. Measurement provides indicators that can then be used in management to steer decisions.
+
+## 1. From Business Strategy to CRE Performance
+
+### 1.1 CRE is a significant and long-lived resource
+
+CRE is usually one of the largest costs a business carries after its people, and it is one of the least flexible. Leases commit the occupier to payments for many years, sometimes decades, whilst owned property ties up capital that can arguably be used to obtain better returns by investing in business processes. The commitments are made at one point in time but play out over a much longer period, during which the business may change direction several times. A building that initially appears to be efficient may in a short period of time be poorly aligned with the business requirements, a consequence of changes to workforce needs, location attributes or operational requirements. That can change an efficient building defined by cost criteria only into a long-term liability and a drain on the resources of the business. Without measurement, the CREM has no reliable way of knowing whether the portfolio is still fit for purpose, nor of demonstrating to the business where action is required.
+
+The scale of the commitment is easily underestimated. When CRE is viewed only as an annual cost, it can look modest when set against the total operating costs of the business. When the total fixed commitment is viewed, a quite different picture emerges (Cooke, 2003). Businesses frequently "do not understand the true cost of property decisions" and need to understand the 'lifetime cost' of an acquisition at the point they take space, not when they come to dispose of it (Cooke, 2003, 169). Measurement that captures the whole life of a commitment, rather than a single year, and with it the future liability, is essential.
+
+### 1.2 Measurement connects CRE to the business
+
+The second reason measurement matters is that it provides the link between CRE and business performance. CREMs need to be able to "relate consequences of real estate decisions to corporate performance" because "a better understanding is needed of the impact of real estate on a corporations wellbeing" (Krumm and De Vries, 2003, 62). Business works by providing clear outcomes to assess the effect of an input, and CRE is judged by the same logic. If the CRE function cannot evidence its contribution, it will be treated as a cost to be minimised rather than a resource to be managed.
+
+Lindholm (2008) argues that CRE performance needs to be measured and monitored to ensure there is a match between business and CRE strategies. That match is not a one-off achievement. Business strategy cycles are short, often less than two years, while lease lengths may be around ten years and CRE investment write-down periods more than twenty (Cooke et al., 2019b, 230). Measurement is the means by which the CREM can see the gap between the portfolio the business has and the portfolio it needs, and track whether that gap is closing or widening.
+
+It is important to recognise that there is a hierarchy of measures and to distinguish between the output from CRE and the business outcome (see Table 1).
+
+**Table 1: The hierarchy of CRE measures**
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Level**      **Question**                                   **CRE example**
+  -------------- ---------------------------------------------- ----------------------------------------------------------------------------------------------------------
+  **Input**      Floor space, workstations and occupancy cost   Shortage of workstations at peak times for staff
+
+  **Activity**   Options to deal with shortage                  Additional workstations in the same area by changing floor layout
+
+  **Output**     More desks without changing base CRE costs     Improved access and speed for employees accessing workstations
+
+  **Outcome**    Business impact                                Reduced time spent by employees searching for a workstation potentially leading to improved productivity
+
+  **Impact**     On business performance                        Improved service delivery, staff retention, organisational resilience and productivity.
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+Note these relationships are not automatic and there is the risk that the impact will be negative rather than positive. The CREM needs clear evidence that a workplace change caused an improvement in business performance.
+
+### 1.3 Measurement depends on the attitude of senior management
+
+Veale (1989) found that the effective and efficient management of CRE depended more on the attitude of top management than on the nature, size, value or function of the properties themselves. Although dated, the observation remains relevant. It is the C-suite that decides whether resources are made available to facilitate collection, monitoring and analysis of property data. Without that support, performance measurement cannot really help the firm. The CREM therefore must demonstrate that the information produced is worth the cost of producing it, which in turn requires the right measures to have been chosen in the first place. A CREM must understand which decisions the management team need to make and design the reporting system around those decisions, but also around the strengths and weaknesses of that team.
+
+### 1.4 'Unless you measure it you cannot manage it'
+
+The phrase "unless you measure it you cannot manage it" is frequently quoted in business and is often attributed to either W. Edwards Deming or Peter Drucker, although the attribution to either is doubtful. Its appeal is intuitive. How does anyone know they are getting better at something unless they are measuring themselves? Managers seek information to help them increase performance, to allocate resources and to hold people accountable.
+
+Performance measurement of business is well covered in academia. For example, Neely and Bourne (2000), Neely (2005) and Tangen (2005) all emphasise that business performance measurement is essential for managing resources. Tangen (2005) found that performance systems need to be defined, explained and related to their intention, while measurement provides a feedback loop for decision-making. Both points apply equally to CRE. Performance measurement can improve the management of the business and of CRE, but measuring something does not mean that an organisation understands a subject or that it will make a good decision.
+
+## 2. Designing a Performance Management System
+
+### 2.1 Measurement supports, but does not make, decisions
+
+Measurement also has a role in competitive strategy. Firms seeking above-normal returns need better foresight than their rivals (Kunc and Morecroft, 2010), and well-designed measurement is one of the tools, though only one, that can provide it. Performance information supports decision-making; it does not generate decisions (Riratanaphong and Van der Voordt, 2015). The danger is that managers come to treat the measure as the decision.
+
+There is also a persistent need among managers to use numbers to back up decisions (Tovstiga, 2015). Numbers give an appearance of objectivity and rigour and are easily communicated. The difficulty is that they are often used irrespective of their provenance or their pertinence to the question being asked. A remark widely attributed to Drucker captures the risk: the most serious mistakes are made not by giving the wrong answer but by asking the wrong question. Undertaking performance measurement without understanding its purpose is a clear case of asking the wrong question. For example, when considering how to improve workplace effectiveness, defaulting to a simple financial metric (e.g. cost per m²) provides one measure. However, it says nothing about what the changes might do to productivity per workstation.
+
+This is a useful point at which to introduce the distinction between measures that are easy to collect and ones that are relevant to the decision-making process. Building on Park and Glascock (2010) and Heywood and Arkesteijn (2017), CRE can be characterised as inherently multi-dimensional and cross-functional, sitting within a complex and pluralistic decision-making framework that has traditionally been inflexible and capital intensive, and measures need to reflect this.
+
+### 2.2 Measurement over time
+
+Wrong decisions can arise from treating issues and problems as if they occur at a discrete moment in time, rather than as part of a process over time (Garvin and Roberto, 2001). Decisions and their implementation take place over a time period, and within that period circumstances change. Measurement that captures a single snapshot will miss the trajectory. As a general point, CRE tends to deal with time simply by ignoring it; this applies in research and in practice, for example in assuming that CRE alignment with business strategy is a one-off event rather than a continual, dynamic process (Cooke et al., 2019b, 230). Good measurement, for both business and CRE, should be designed to reveal trends and change, not just position.
+
+A distinction can be made between:
+
+-   *Lagging indicators*: these show what has happened. This includes the likes of annual occupancy cost or reported employee satisfaction.
+
+-   *Leading indicators*: these help anticipate what may happen. Examples include forecast headcount, lease expiry and break profiles and planned projects.
+
+Care needs to be taken with *leading indicators*: they are forecasts only and there is no guarantee that they will reflect what happens. Ideally a comparison should be made between the forecast and the actual outcomes.
+
+### 2.3 Linking business performance criteria to CRE
+
+Van Ree (2002, 357) proposed that "the profitability or performance of an organisation depends to a great extent on meeting the generic performance criteria". These criteria are *effectiveness*, *efficiency*, *productivity*, and *flexibility*. Table 2 provides definitions and simple CRE examples; the measures provide a bridge between business performance and CRE's contribution to it.
+
+**Table 2: Van Ree's generic performance criteria applied to CRE**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Criterion**       **Definition**                                                                        **CRE example**
+  ------------------- ------------------------------------------------------------------------------------- ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Effectiveness**   The actual result achieved against the result aimed for                               Does the workplace support the activities the business needs to carry out?
+
+  **Efficiency**      The resource use aimed for against the resource actually used                         Occupancy cost per workstation or per square metre against budget
+
+  **Productivity**    Actual output relative to input                                                       Output per employee per workspace, or revenue per retail square metre. The latter is a relatively simple measure, whereas output for office workers is very difficult to assess.
+
+  **Flexibility**     "The ability to recognise and adapt to changing circumstances" (Van Ree, 2002, 359)   Proportion of the portfolio that can be exited or expanded within two years
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Van Ree (2002, 357--359).*
+
+It is important to recognise that some criteria are relatively simple to calculate but others are problematic. Arguably the harder it is to measure the more valuable the output (see Section 7.2).
+
+The key element in Van Ree's framework is the inclusion of flexibility as a measure in its own right. Profitability is directly linked to CRE flexibility, because a portfolio that can adjust allows the business to respond to change and seek out opportunities. Well-structured business and CRE metrics should therefore highlight the *dynamic alignment capability* of CRE (Cooke et al., 2019b) and its effect on profitability. Subsequent research to that of Van Ree has suggested adding sustainability (Riratanaphong and Van der Voordt, 2015) and information technology (Stegerean and Gavrea, 2009) to the list.
+
+### 2.4 Designing CRE measures
+
+An important consideration is to recognise that each organisation is different, even when operating in the same sector. Consequently, standardised measures pose problems and risks for organisations if they simply copy what others use. Adaptation is an option, but the criteria that are used need to be questioned and fully understood. Table 3 suggests some criteria to consider when creating measures.
+
+**Table 3: Suggested design criteria for CRE measures**
+
+  -------------------------------------------------------------------------------------------------------------------------------
+       **Design criteria question**        **What the CREM should specify**
+  ---- ----------------------------------- --------------------------------------------------------------------------------------
+  1    What decision is being made?        The actual choice or action the evidence must support
+
+  2    Which business objectives matter?   The organisational result the CRE intervention is intended to support
+
+  3    What exactly is measured?           A clearly defined indicator(s), including numerator and denominator, for measurement
+
+  4    What is included?                   The measurement boundary, such as sites, costs, area or employee groups
+
+  5    Over what period?                   Frequency, reporting period and treatment of seasonal variation
+
+  6    Where does the data come from?      Source system, collection method, limitations and risks
+
+  7    Who is responsible?                 Named data owner(s) and person accountable for review
+
+  8    What comparison is appropriate?     Baseline, internal comparison, external benchmark or statutory requirement
+
+  9    What counts as good performance?    Target or threshold, including any necessary qualifications
+
+  10   What might go wrong?                Potential gaming, perverse incentives, privacy issues or unintended consequences
+  -------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+An example could be a proposal to reduce office space by 20%. The KPI set might simply be cost per m² and m² per FTE, but working through the questions in Table 3 will change this. A decision might centre on whether to exit one floor at the next break, whilst achieving the business objective of reducing cost without harming service delivery. Peak-day occupancy (not average), meeting-room demand, and team adjacency will need to be measured alongside cost. Only the office concerned will need to be assessed over a 12-month period to capture seasonal peaks, using sensor data owned by the FM team. Comparison will be with the pre-change baseline rather than an external benchmark, and good performance could be defined as peak occupancy below 85%. A potential risk to monitor is staff avoiding the office on peak days, which would flatter the utilisation figures.
+
+Not every indicator needs an elaborate specification, but indicators must be sufficiently clear to be interpreted consistently and used responsibly.
+
+## 3. Techniques of Analysis
+
+A wide range of analytical techniques is available to managers. Four that are frequently used, and which have clear applications in CRE, are reviewed here. STEEPLE and SWOT are primarily tools for analysing the context in which decisions are made. The Deming cycle and the Balanced Scorecard are more directly concerned with measurement and improvement. Each technique has an extensive history in management theory, which is beyond the scope of this section; the purpose here is to give insight into what the tools can and cannot do.
+
+### 3.1 STEEPLE
+
+STEEPLE is an acronym (see Table 4) that forms a framework for scanning the external environment and derives from the work of Aguilar (1967) and the original acronym PEST. Its purpose is to make sure that decision-making is not isolated from the forces acting on the business. Table 4 gives examples of how each factor can affect CRE.
+
+**Table 4: STEEPLE factors and their CRE implications**
+
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Factor**        | **Description**                                                                                          | **Example of CRE implication**                                                                                                              |
++===================+==========================================================================================================+=============================================================================================================================================+
+| **Social**        | Demographics; population growth; culture; etc.                                                           | Profile of a town or city will directly influence how retailers view it as a location. Many retailers use real-time demographic data.       |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Technological** | Growth; innovation; automation; research; etc.                                                           | New production techniques require new equipment and possibly a new facility                                                                 |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Economic**      | Growth; inflation; currency exchange rates; unemployment levels; investment opportunities; etc.          | Regional economic growth may influence where a business chooses to locate, including inward investment grants.                              |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Environmental** | Weather; impact of climate change; environmental policy; etc.                                            | Climate change policy may lead to the onshoring of a manufacturing facility, or to the exit of buildings that cannot meet energy standards. |
+|                   |                                                                                                          |                                                                                                                                             |
+|                   | Broader perspective of the business environment.                                                         | Is the environment for the location one that supports businesses that are symbiotic and therefore beneficial?                               |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Political**     | Government policy; taxation; political stability; trade restrictions; etc.                               | Government influence on a location through planning policy and grants                                                                       |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Legal**         | Court system; laws relating to employment, discrimination, property, anti-trust; health and safety; etc. | Health and safety legislation that protects employees. A well-established property legal system that does not create risks                  |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+| **Ethical**       | Bribery; business ethics; corruption index rating; reputation                                            | A business may choose to avoid locating in certain countries.                                                                               |
++-------------------+----------------------------------------------------------------------------------------------------------+---------------------------------------------------------------------------------------------------------------------------------------------+
+
+*Source: author.*
+
+To be clear, external factors can affect CRE choices and performance, and a change in one aspect may have a significant impact. Indicators should follow the actual risk or decision. For the CREM, the value of STEEPLE is that it widens the field of vision. Many CRE problems, such as stranded assets or unsuitable locations, arise not from poor management of the property, but from external changes that were not anticipated.
+
+The weakness of the framework is that it produces lists rather than priorities: it identifies factors but does not say which matter most, or how they interact.
+
+### 3.2 SWOT analysis
+
+SWOT analysis considers the strengths, weaknesses, opportunities and threats relating to a business or a proposition. It is not a performance measurement system; rather, it is a strategic diagnostic tool that can identify issues that deserve investigation. Strengths and weaknesses are internal; opportunities and threats are external. It is generally used to appraise a business or a business proposal. However, Haynes and Nunnington (2010) apply it to the appraisal of a property asset. A similar approach can be used to compare a shortlist of potential premises, and some practitioners combine SWOT with STEEPLE so that the external factors are examined more systematically.
+
+SWOT is simple, quick and easily understood by non-specialists, which is why it is so widely used. It has also attracted sustained criticism. Hill and Westbrook (1997) examined its use, finding that the lists produced were typically long, general, unprioritised and rarely verified, whilst outputs were seldom used subsequently for strategy work. For the CREM, SWOT analysis provides a starting point for discussion, not a conclusion. Its value is as a diagnostic tool and then whether the points are tested and followed through into decision-making.
+
+### 3.3 The Deming cycle
+
+The Deming cycle, originally known as Plan-Do-Check-Act (PDCA) or the Deming wheel, is associated with W. Edwards Deming, who promoted it from the 1950s. Deming was particularly influential in Japan, where companies such as Toyota adopted his ideas on quality alongside approaches such as just-in-time delivery (Deming, 1986). Deming later preferred the term Plan-Do-Study-Act, emphasising learning rather than simply checking, which links through to double-loop learning (Argyris, 1976).
+
+Deming's aim was to find out what caused products to fail to meet customers' expectations. His solution was to develop hypotheses about what needed to change and then to test them in a continuous feedback loop, shown in Figure 1. It can be used as a decision-making method, but it is frequently discussed under performance measurement because of its emphasis on doing and studying as part of the process of improvement.
+
+![](../images/ch9/image2.png){width="3.9583333333333335in" height="3.2916666666666665in"}
+
+**Figure 1: The Deming (Plan-Do-Study-Act) cycle**
+
+*Source: author, after Deming (1986).*
+
+In CRE, the PDSA cycle lends itself to the management of the workplace. A number of factors influence employees' perception of their workplace and with it probably their productivity. A simple example of the use of PDSA is adjusting desk-sharing ratios:
+
+1.  Plan a change to desk-sharing ratios.
+
+2.  Define the expected benefits and potential harms.
+
+3.  Collect baseline data on utilisation, employee experience and operational constraints.
+
+4.  Trial the change in a suitable area.
+
+5.  Compare results with the baseline and consider other explanations.
+
+6.  Adjust, expand or abandon the proposal.
+
+It is important to recognise that running a pilot can test some assumptions on the operation of the workplace but not provide certainty. The strength of PDSA is that it treats measurement as part of a continuing process rather than a one-off audit. It has limitations, especially for CRE, in that changes can be slow to show their effects and difficult to reverse.
+
+### 3.4 The Balanced Scorecard
+
+The Balanced Scorecard was developed by Kaplan and Norton in the 1990s and extended in a series of books and articles (Kaplan and Norton, 1996). It seeks to combine financial measures with three non-financial perspectives: the customer, internal business processes, and learning and growth. Bringing financial and non-financial measures together was not new, but it had usually been done at a tactical level. Kaplan and Norton sought to make it a tool for translating strategy into action, with each perspective linked to the organisation's vision and strategy.
+
+The Balanced Scorecard has been adopted, after a fashion, by CRE advisers in the form of the property 'dashboard'. Its relevance to CRE lies in its insistence that cost is only one dimension of performance. Cooke et al. (2019b, 230) suggest that the financial perspective should include surplus property provisions arising from strategy changes, so that the long-term consequences of CRE decisions appear alongside the annual costs. Underpinning the technique is long-term strategic learning, with feedback from the outputs used to improve both business performance and the scorecard itself. A balanced set of measures helps prevent decisions being dominated by one perspective, frequently that being cost. Therefore, CRE performance should link corporate strategy to financial, customer, internal business process and learning and growth perspectives. The approach to the Balanced Scorecard should not be prescriptive but adapted as appropriate, an example of an occupier-specific adaptation is in Table 5 that has five perspectives.
+
+**Table 5: A CRE approach to the Balanced Scorecard**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Perspective**                **Illustrative CRE questions**
+  ------------------------------ ----------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Financial**                  What is the cost of the portfolio? What liabilities and future costs does it carry? Is it affordable based on future revenue/profit projections?
+
+  **People and users**           Does the workplace meet user needs and support the activities required? How can the workplace environment be improved?
+
+  **Operational**                Is space available, functional, compliant and appropriately utilised? Will it meet changes to the operational process over the life of the lease?
+
+  **Strategic**                  Can the portfolio accommodate growth, contraction or relocation? What will be the annual cost and capital expenditure required to future-proof the portfolio?
+
+  **Environmental and social**   What are the energy, carbon, accessibility and wellbeing costs and implications? What are the anticipated changes to legislation and costs over the next five years?
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+These are illustrative only. Every organisation must adopt its own perspectives that reflect its strategy, risks and decision needs.
+
+The Balanced Scorecard has its critics. Nørreklit (2000) questions the assumption of clear cause-and-effect relationships between the four perspectives, arguing that many of the links are logical rather than empirical, and that the time lags between them are poorly addressed. Those criticisms are especially pertinent to CRE, where the effects of property decisions on productivity or customer experience are diffuse and slow to emerge.
+
+## 4. Critique of Measuring in Business
+
+### 4.1 The limits of numbers
+
+The case for measurement is strong, but it is not unqualified. Tovstiga (2015, 17) is blunt: "business environments are complex and ambiguous, invariably non-quantifiable and continually changing. Therefore, only in a relatively few cases are numbers of even marginal significance". A well-known line, commonly attributed to Albert Einstein but originating with the sociologist William Bruce Cameron (1963), makes the same point: "not everything that can be counted counts, and not everything that counts can be counted". For CRE, certain elements can be relatively easy to quantify, such as rent, floor area, and desks, and consequently it is easy to produce some simple, relatively robust metrics. The difficulty is that the elements that matter most to the business -- the contribution of space to productivity, flexibility or retention -- are the hardest to quantify.
+
+Performance measurement is, in part, a legacy of scientific management (Taylor, 1911), with its assumption that work can be broken down, timed and optimised. That assumption fits a production line better than it fits knowledge work, and much of what CRE now supports is knowledge work.
+
+Questions that are important to consider:
+
+-   Is the proposed measure apposite for the issue being investigated?
+
+-   Does the metric capture the important dimensions of performance?
+
+-   What contextual or qualitative evidence is needed to interpret it?
+
+-   Does numerical precision equal decision usefulness? It does not necessarily do so.
+
+### 4.2 Common reasons for failure
+
+The literature on business performance measurement identifies a number of recurring problems, summarised below.
+
+-   **Unclear objectives and cause and effect linkage.** Measurement initiatives frequently fail because there is no clear understanding of cause and effect to allow the right measures to be identified (Neely and Bourne, 2000). For example, putting more desks into a space may improve the space efficiency figures, but it may also reduce productivity and only work for a limited period.
+
+-   **Focus on the system rather than the result.** Attention needs to be on the end result, not the measurement system itself (Neely, 2005). It is easy to become absorbed in the accuracy of the measurement rather than what it reveals. Results need to be interpreted and responsibility for action assigned.
+
+-   **Misaligned measures.** Performance measures need to be aligned with one another and with strategy (McAdam and Bailie, 2002). If one measure rewards reducing space while another rewards staff satisfaction, the organisation is pulling in two directions. This is particularly important when looking at CRE metrics against business strategy.
+
+-   **Static systems in dynamic organisations.** Organisations are dynamic, so measurement systems must be dynamic too (Neely, 2005). A workstation standard that worked ten years ago may have little relevance in a post-Covid world of hybrid working.
+
+-   **Backward-looking measurement.** Measurement often lacks a systematic process and is almost always looking backwards at historic data (Kennerley and Neely, 2003). Historic results provide a view of where the firm was, not of where it is going.
+
+-   **Weak or incomplete data and/or knowledge.** Decisions are necessarily made with incomplete knowledge (Argyris, 1976). Managers need to recognise that they are always missing information, and that the numbers in front of them are only part of the picture.
+
+### 4.3 When measures become targets
+
+A further problem arises when a measure is turned into a target. Ridgway (1956) identified the dysfunctional consequences of performance measurement over half a century ago: people adjust their behaviour to improve the measure, even when doing so undermines the purpose the measure was meant to serve. Strathern (1997, 308) summarised the idea, usually known as Goodhart's law, as "when a measure becomes a target, it ceases to be a good measure". Muller (2018) describes the result as a 'tyranny of metrics', in which the effort to measure displaces the effort to perform.
+
+In CRE, the risk is easy to see. A target to reduce cost per square metre may encourage the selection of cheaper, poorer-quality buildings. A target for space per person may be met by cramming more people into an area, at the expense of the quantity and quality of the work being done. This is how a sensible measure can lead to harmful behaviour; a narrow target distorts behaviour. To be clear, these are plausible risks, not inevitable outcomes. A target can alter behaviour, so CREMs need to be cognisant of the risks and monitor outcomes.
+
+**Table 6: Measures, behaviour and unintended consequences**
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Measure used as a target**          **Possible behaviour**                                  **Potential unintended consequence**
+  ------------------------------------- ------------------------------------------------------- ------------------------------------------------------------
+  **Reduce occupancy cost per m²**      Move to cheaper, lower-quality space                    Poorer user experience or unsuitable facilities
+
+  **Reduce m² per employee**            Increase desk sharing without assessing work patterns   Congestion on peak days or reduced work effectiveness
+
+  **Maximise desk utilisation**         Encourage presence to improve the reported figure       Unnecessary attendance or distorted reporting
+
+  **Reduce the number of properties**   Close or dispose of sites to meet a target              Reduced geographic coverage or less operational resilience
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+A word of warning from Peter Drucker, who observed "there is nothing quite so useless as doing with great efficiency something that should not be done at all" (Drucker in Handy, 2015, 129).
+
+## 5. CRE Measurement and Benchmarking
+
+### 5.1 The persistence of cost
+
+Despite the arguments for a broader view, CRE measurement has remained stubbornly focused on cost. Stadlhofer (2010, 97) observed that CRE "has almost exclusively been seen as a cost factor, decisions regarding CRE have been driven by cost considerations only", and that its "perception by management does not seem to have changed radically when comparing current developments with US papers published 20 years ago". Price (2007) similarly found that CRE measures remained fixated on cost efficiency, typically expressed as cost per unit of area and cost per person employed.
+
+Cost dominates metrics throughout organisations, not just within CRE. Senior management are familiar with financial figures and reporting. Generally, figures can readily be extracted from reporting systems and can be compared over time. It provides a 'common language' across all parts of a business. Cost is important but needs to be considered alongside qualitative data. For CRE that can include the value of flexibility, user experience or improved collaboration, all of which are harder to quantify. Nonetheless, the purpose and consequences of occupying the space are important for efficiency and performance of the business. Why does the cost focus persist? Part of the answer is that it is readily understood by property and non-property managers alike (Cooke et al., 2019b, 230). Part may lie in business and finance education, which often gives CRE little coverage. And part is practical: researchers have found it difficult to obtain CRE data from occupiers, who are reluctant to share information they regard as a source of competitive advantage.
+
+Krumm and De Vries (2003, 66) warned that "traditional belt tightening tools, such as cost benchmarking or process re-engineering typically do not recognise the value created by resources but focus instead on the costs incurred", presenting a one-off snapshot that can overlook seismic shifts in business. The focus on the minutiae of cost means that the evolution of the business itself can be missed. Cost reduction addresses efficiency only, the lowest input for a given output (Riratanaphong and Van der Voordt, 2015), and ignores effectiveness (De Vries et al., 2008), lifetime commitment and risk.
+
+### 5.2 What benchmarking is
+
+Haynes and Nunnington (2010, 107) describe performance measurement as "usually the observation or measurement of performance within the organisation". Benchmarking extends this outwards. It has been defined as "the process of identifying, sharing and using knowledge and best practices" (Maire, 2002, cited in Haynes and Nunnington, 2010) and as a management tool for enhancing an organisation's performance and competitiveness (Johnson and Scholes, 1999). The word missing from that second definition is 'potentially'. Benchmarking can enhance performance, but using the wrong techniques, or the wrong comparators, can harm it.
+
+Although benchmarking is often treated as a separate activity, it is better understood as an extension of performance measurement: it is not possible to benchmark without first measuring. The main types of benchmarking are set out in Table 7.
+
+**Table 7: Types of benchmarking**
+
+  ------------------------------------------------------------------------------------------------------------------------
+  **Type**                         **Description**
+  -------------------------------- ---------------------------------------------------------------------------------------
+  **Strategic**                    Overall performance compared with organisations regarded as 'best practice'
+
+  **Competitive or performance**   Performance characteristics compared with others in the same sector
+
+  **Process**                      Comparison of key processes, such as how leases are acquired or how moves are managed
+
+  **Functional or generic**        Comparison with companies in different business sectors
+
+  **Internal**                     Comparison between business units in different locations within the same organisation
+
+  **External**                     Learning from 'high-end performers' outside the organisation
+
+  **International**                Comparison with organisations or units outside the home country
+  ------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Haynes and Nunnington (2010).*
+
+These categories focus on the process of benchmarking rather than on the benefits of the information it generates. For the occupier, the practical question is what is being compared, with whom, and for what purpose. Internal benchmarking is often the most useful starting point, because the data is under the organisation's control and is collected on a consistent basis. It is important to distinguish between three concepts:
+
+-   **Benchmark:** a comparison point derived from another property, organisation, period or standard.
+
+-   **Target:** the level of performance the organisation intends to achieve.
+
+-   **Threshold:** a level at which intervention or investigation is required.
+
+These terms are not interchangeable. It is important to recognise that a benchmark describes a comparison; it does not, by itself, establish what the organisation should do.
+
+### 5.3 Occupier and investor perspectives
+
+The contrast between occupiers and investors is marked. Investors have well-established benchmarks for returns, provided by MSCI (formerly the Investment Property Databank, IPD), the major agents such as CBRE, JLL, Cushman and Wakefield and Savills, data providers such as Bloomberg and Reuters, and bodies such as the Investment Property Forum. Investment performance is measured by income return, capital growth and total return, compared against indices of the wider market and risk. Sharing data is part of how that market functions.
+
+An occupier will evaluate a property primarily on the support it gives to the business operations, people, strategy and the financial commitments entailed. Occupiers are very reluctant to share property data, because they regard it as part of their overall dataset and consequently as part of their competitive advantage. As a result, occupier benchmarks are thinner, less consistent and more dependent on surveys and consultants' databases. An occupier may retain a property even though it is expensive, because it is operationally important, and conversely exit a property that is an attractive investment because it no longer fits operational requirements.
+
+It should be noted that investor and occupier measures can point in opposite directions. The long, upward-only lease that gives an investor a secure income is precisely the commitment that constrains an occupier when its business changes (Cooke, 2003).
+
+One occupier that does publish data on its CRE portfolio is the UK Government. The annual State of the Estate report provides an overview of changes to the estate and illustrates examples of occupier performance measurement. In 2023--24 the estate comprised around 159.5 million square metres of floor space, 83.2% freehold by floor area, with a freehold value of £191.5bn and annual running costs of £25.6bn. The target set for the office estate is 6 m² per FTE by 2030, down from 8.9 m² per FTE in 2020 and 6.8 m² per FTE in 2023--24 (Cabinet Office, 2025). The measures in the report are overwhelmingly about space and money.
+
+Reports of this type raise questions about what is missing and how certain measures have been calculated. How is productivity assessed? Has the decentralisation of civil servants around the country improved government performance? How does the space per FTE compare to the private sector? What is the peak time profile on usage? How does that impact the experience of the employee?
+
+## 6. Examples of Metrics
+
+This section gives examples of metrics that occupiers use, and what the CREM may or may not learn from them.
+
+### 6.1 What occupiers measure
+
+Surveys of CRE practitioners consistently show that the most widely used measures are cost, space utilisation and vacant space. Only a minority of commonly used measures, such as workplace productivity, could be said to look at the bigger picture of how CRE contributes to the business. Table 8 groups examples of metrics in use by occupiers.
+
+**Table 8: Examples of occupier CRE metrics**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Category**               **Example metrics**                                                                                                          **Comment**
+  -------------------------- ---------------------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------
+  **Cost**                   Total occupancy cost; cost per square metre; cost per workstation; cost per FTE; occupancy cost as a percentage of revenue   Supports affordability and resource-allocation decisions. Easy to calculate and compare, but says nothing about value
+
+  **Space**                  Square metres per FTE; square metres per workstation; workstations per FTE (sharing ratio)                                   Helps assess capacity and portfolio requirements. Depends on the measurement basis used and on how staff are counted
+
+  **Utilisation**            Desk occupancy across the working day; meeting room use; peak and average occupancy                                          Provides an assessment of how and when space is used. Increasingly collected by sensors; raises privacy questions
+
+  **Portfolio**              Vacant or surplus space; lease expiry profile; proportion of portfolio with breaks within five years; owned versus leased    Indicates future commitments and flexibility together with risk as well as cost
+
+  **Financial reporting**    Lease liabilities and right-of-use assets under IFRS 16; surplus property provisions                                         Shows the long-term commitment that annual cost hides
+
+  **Workplace and people**   Employee satisfaction; perceived productivity; absenteeism; staff retention                                                  Harder to measure and attribute to specific changes as it reflects user experience and operational suitability.
+
+  **Sustainability**         Energy use per square metre; carbon emissions; EPC ratings                                                                   Increasingly required by regulation and investors. Indicates resource use, carbon and related risks.
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+### 6.2 Space standards and density
+
+Space standards are the classic CRE metric because they are simple to calculate and easy to communicate. A comparison of UK space standards shows a wide range, from around 10.9 to 20 square metres per person (Haynes et al., 2017, 273). The British Council for Offices (BCO, 2013) occupier density study, comparing 2008 and 2013, found an even wider range of densities, from 5 to 38 square metres per workplace, with the upper end likely to reflect specific occupiers. Legal firms are a classic example. As one CREM of a global law firm observed during the author's research, "we're traditional users of space, our benchmarks against any sector look terrible" (CREM, global law firm, interview with author). Two reasons were stated as to why law firms are different. Firstly, even though the area per FTE is circa four times that of other organisations, the cost per workplace is low when viewed in the context of the productivity per 'employee', that is on fees charged. Secondly, the largest space users in the law firm are the partners and, in most cases, it is the partners who own the firm and it is up to them how monies are distributed.
+
+Averages conceal this variation, and that is an important lesson. A density figure tells the CREM how much space there is per workstation or per FTE, but nothing about what happens in that space. Comparing density figures across sectors, or across buildings measured on different bases, can be seriously misleading.
+
+### 6.3 Time at the desk
+
+The space taken by a workstation is only part of the equation; what is actually done at the desk matters more. Utilisation studies have traditionally been carried out by observers walking the floors at set times with a clipboard, latterly a tablet. That approach has flaws: observations are taken at predetermined times, and the alternative of asking individuals to self-assess risks inaccurate data. Smart access cards can track movement through a building and are useful for layout design, while pressure sensors on chairs can record how long desks are occupied. None of these tells you what the desk is being used for, and more intrusive monitoring raises obvious privacy issues.
+
+An important aspect to flag is context. Traditional observation studies have looked at the working day, possibly 08.00 to 18.00 or maybe 07.00 to 19.00. However, that is at best only half a day. When utilisation is viewed over the full 24-hour day, the picture changes. A typical office desk may be in use for perhaps 60% of a normal working day, which itself is about a third of the 24 hours for which the space is paid. Utilisation is therefore probably in the order of 25%, and once weekends, bank holidays, annual leave and sickness are factored in, across the year the actual use may be closer to 15% for allocated desks. Flexible desking will increase that and call centres running shifts will have far higher levels. This is the logic behind desk sharing, but it runs up against the fact that most people want to be in the office at the same times of day. These percentages will vary considerably across organisations and do not reflect any form of benchmark.
+
+Three concepts are consistently mentioned on the subject:
+
+-   **Occupancy:** whether people or workstations are occupied at a particular time, depending on the defined measure.
+
+-   **Utilisation:** the extent to which space or a resource is used over a defined period relative to a stated capacity or availability.
+
+-   **Effectiveness:** whether the space supports the activities and outcomes required.
+
+As with real estate generally, and CRE in particular, these terms can be defined differently between firms. It is essential to explicitly state the chosen definitions and denominators. A desk being occupied does not prove that it is being used effectively, and low average utilisation does not necessarily mean the space can be reduced without consequence.
+
+### 6.4 Projections and portfolio strategy
+
+Measurement also feeds forward into planning. A large firm will typically have a template for its workplace requirements, covering the mix of open-plan desks, offices and meeting rooms, and a corporate plan will indicate the future trajectory of the workforce. The difficulty is that headcount grows continuously, while space is acquired in lumps: it is not possible to take on 18 square metres at a time. There are also lead times for finding space and fitting it out. The result is a continual cycle of pressure on space as the business grows, followed by easing as new space comes on stream, and then pressure again.
+
+The danger comes when growth falters. Because of lead times, especially for new buildings, a pipeline of space continues to arrive even as headcount declines, and surplus space emerges. Figure 2 illustrates the pattern.
+
+![](../images/ch9/image3.png){width="5.833333333333333in" height="3.3020833333333335in"}
+
+**Figure 2: Illustrative relationship between workforce growth and lumpy space supply**
+
+*Source: author.*
+
+An example that was publicised in property journals is Cisco Systems. Around 2000 it found itself with approximately 550,000 sq ft (around 51,000 m^2^) of surplus space at Green Park, Reading (CoStar, 2012). The space had been planned to accommodate expected growth, but that growth disappeared as the business model changed, and the space was never occupied (see Achieving Alignment Through Corporate Real Estate Asset Management 2: A Critique, Section 1.2). A projection that looks robust when the business is growing can become a long-term liability when circumstances change.
+
+This does not mean that planning should not take place. The concept of scenario analysis is very important and allows the comparison of plausible headcount projections and workplace-demand scenarios with lease events and commitments, fit-out lead times and potential exit costs. The key aspect of scenario planning for CRE is to ensure that the portfolio has a dynamic alignment capability (Cooke et al., 2019b)*.* A forecast is not a prediction that will necessarily come true; its purpose is to make assumptions visible and decisions more robust. Understanding what the information is showing with all the assumptions and risks is crucial.
+
+### 6.5 Surplus property as a measure of flexibility
+
+The aim of this section is not to invent one universal flexibility KPI. It is to show how CREMs can identify and measure the specific constraints relevant to a decision.
+
+One metric rarely discussed in CRE benchmarking is surplus property itself. Under accounting rules, leases that have become onerous because the space is no longer needed require a provision to be made in the accounts (Cooke, 2004). The surplus property provision (SPP) therefore shows, in the company's own financial reports, the cost of a portfolio that has not been able to adjust to a change of strategy. For FTSE 350 companies, SPP rose from circa £1.6bn in 2007 to circa £4bn in 2014 (Cooke et al., 2019b, 228). Research found an inverse relationship between SPP and profits but a positive relationship with turnover and employment, suggesting that declining profits trigger the reshaping of CRE, and that CRE agility had yet to become visible in companies' financial reports (Cooke et al., 2019b). SPP is, in effect, a measure of the lack of flexibility that Van Ree's (2002) framework asks us to consider.
+
+Various types of flexibility have been identified (see Introduction, Section 4.5) that matter to occupiers. These all need to be considered in planning and managing a portfolio.
+
+## 7. Issues with CRE Measurement
+
+### 7.1 A critique of CRE benchmarking
+
+CoreNet Global (2015, 89) argues that "corporate real estate professionals need a comprehensive performance management program in order to demonstrate that corporate real estate is a top-tier function in their organisation". There is a good deal of truth in that, but the way CRE is measured and benchmarked in practice raises several problems, summarised in Table 9.
+
+**Table 9: Problems with CRE benchmarking**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Issue**                       **Explanation**
+  ------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Comparison**                  Different building types are measured on different bases (for example, gross internal area for industrial and net internal area for offices), and different countries have different conventions. International standards help, but it is still necessary to know who measured, and on what basis. Freehold, leasehold and serviced arrangements are also hard to compare
+
+  **Retrospective**               Benchmarking looks backwards. Projections and trends based on historic data create risks when circumstances change
+
+  **'Best practice'**             Defining best practice and understanding why an organisation has been classed as such, is subjective. Is it sustainable or a flash in the pan?
+
+  **Innovation**                  Benchmarking encourages copying rather than innovation, and leads to a conservative approach
+
+  **Qualitative issues**          It is easier to measure simple quantities and miss the softer issues that often matter more
+
+  **Organisational difference**   Organisations have different needs, histories and skillsets. Standard measures may not apply across all of them
+
+  **Time**                        Time is frequently ignored as a variable
+
+  **Aggregation**                 Senior managers want summary figures. Aggregation works for profit, cost and revenue, but for CRE it creates inconsistencies and hides the detail
+
+  **Purpose**                     Benchmarking should be less about costs and more about adding to knowledge (Wrennall, 1999, cited in Haynes, 2007)
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+Key questions should include:
+
+-   Are the properties and activities genuinely comparable?
+
+-   Are the definitions, units, boundaries and time periods consistent?
+
+-   Are differences in operating model and workplace use understood?
+
+-   Does the benchmark support the decision being considered?
+
+-   Is the comparison descriptive, prescriptive or simply indicative?
+
+The work of Jensen and van der Voordt (2017) is particularly relevant to this discussion because it examines measurement and benchmarking in the context of workplace performance and value-adding CRE and FM. The authors consider how the process of benchmarking can improve the quality of service delivered. It should be noted that CRE and FM are often seen as a continuum, not separate subjects, something that is especially true in Europe.
+
+### 7.2 The problem of productivity
+
+The difficulty is one of attribution. The link between a CRE intervention and a business outcome is a chain: CRE intervention → workplace conditions → employee behaviour and experience → work activities → organisational output → business outcome. At each link other factors intervene -- technology, management, skills, demand, processes and workforce composition. Showing that an outcome changed after a property intervention is therefore not the same as showing that the intervention caused it. Where causal attribution is not feasible, the CREM can still evidence contribution by combining operational data, user feedback and before-and-after comparisons with a reasoned account of other influences. A systematic review of office productivity measurement found no single agreed KPI for knowledge-worker productivity and argued for a multidimensional approach (Bortoluzzi et al., 2018).
+
+Improving productivity is the holy grail of workplace research. The question is simple to pose: how can the office be improved so that the people in it work better? It is far harder to answer, because so many factors are involved. These include lighting, both natural and artificial; temperature and draughts; fresh air; noise from ventilation, people and machines; layout; differences between people, such as age, gender and personality; daily and seasonal variations; and individual factors such as energy, sleep and exercise. Isolating the effect of any one of these on output and proving that a change to the workplace caused a change in productivity is extremely difficult. This is why simple dashboards rarely provide enough detail. It cannot be assumed that pulling a couple of levers will increase productivity.
+
+### 7.3 The cost of measuring
+
+Measurement is not free. Doing the right thing correctly and continually requires sustained investment in data collection, systems and people. This is true of performance management: it cannot readily be dipped in and out of; it needs to run continuously, and that comes at a cost. The CREM must therefore be able to show that the information is worth more than it costs to produce.
+
+As part of the systems for measuring, it is important to consider whether the information is worth collecting. How important are the outputs that depend on each piece of data? Some information will be readily available, such as headcount, but other aspects might be difficult. A clear example is floor areas and having a standard approach across the portfolio, but different countries have had different calculation conventions. Even determining which standard to adopt may lead to an extensive re-measuring exercise. Proportionate measurement should be considered so that the cost and complexity of measurement reflect the significance of the decision and the risks involved. A major portfolio restructuring may justify detailed analysis; a routine operational decision may need a simpler indicator.
+
+Alongside this are data quality and governance. Accuracy, completeness, consistency, timeliness, definition, ownership and provenance are cornerstones of performance measurement. Inconsistent data can make even a sophisticated dashboard misleading and potentially create significant problems for a business.
+
+### 7.4 Unintended consequences
+
+Finally, measurement can produce unintended consequences if cause-and-effect linkages are not understood before action is taken. A simple example is the sale and leaseback. If a measurement exercise concludes that certain properties are 'non-core' and they are sold and leased back on fifteen-year terms, the business gains cash and improves some financial ratios. But if the assessment of what is core and what is peripheral turns out to be wrong, or the business later wants to redevelop or close a facility, it will have sacrificed the flexibility that ownership brought and may be severely constrained. Research on the lease versus own question has tended to look at returns over relatively short periods. What needs to be examined is the longitudinal impact, in particular the effect on the ability of the firm to realign its CRE and with it a true assessment of the long-term costs of the sale and leaseback.
+
+## Summary
+
+Performance measurement is essential to CREAM because CRE is a large, long-lived and inflexible resource whose contribution to the business must be demonstrated, not assumed. Measurement links CRE to business performance, supports decisions and allows strategy to be tested over time. Techniques such as STEEPLE, SWOT, the Deming cycle and the Balanced Scorecard each have a place, provided their limitations are understood. Yet CRE measurement remains dominated by cost and space ratios that capture efficiency but say little about effectiveness, productivity or flexibility. Benchmarking can help, but only when comparisons are like for like and the purpose is clear. The key is to understand what you are trying to achieve, and then select the measures and techniques that serve that purpose.
+
+### Seven things to remember
+
+1.  **Measurement is a means, not an end: its value lies in what is done with the information.**
+
+2.  **Ask the right question first about the business decision; the wrong measure, precisely calculated, leads to the wrong decision. Data flows from the question.**
+
+3.  **View CRE as a lifetime commitment, not just an annual cost, that needs to link to organisational objectives.**
+
+4.  **Van Ree's criteria of effectiveness, efficiency, productivity and flexibility give a broader view than cost alone, and flexibility deserves to be measured in its own right.**
+
+5.  **Analytical techniques such as SWOT and the Balanced Scorecard are starting points for discussion, not conclusions.**
+
+6.  **Benchmarking only works when like is compared with like, on a consistent basis, for a clear purpose, combining quantitative and qualitative evidence.**
+
+7.  **Understand cause and effect before acting on a measure or risk unintended consequences such as a loss of flexibility.**
+
+CRE performance is about the contribution of property to the organisation. It is much more than merely the cost or quantity of space. Other parts of the organisation have their own performance measurement issues but CRE 'stands out' because of the size, length and complexity of the commitment that is made. In addition, the biases of decision-makers create a further tier of difficulty., (see Decision-Making in Corporate Real Estate Asset Management)
+
+## Bibliography
+
+Aguilar, F.J. (1967) *Scanning the Business Environment*. New York: Macmillan.
+
+Argyris, C. (1976) 'Single-Loop and Double-Loop Models in Research on Decision Making', *Administrative Science Quarterly*, 21(3): 363--375.
+
+BCO (2013) *Occupier Density Study 2013*. London: British Council for Offices.
+
+Bortoluzzi, B., Carey, D., McArthur, J.J. and Menassa, C. (2018) 'Measurements of Workplace Productivity in the Office Context: A Systematic Review and Current Industry Insights', *Journal of Corporate Real Estate*, 20(4): 281--301.
+
+Cabinet Office (2025) *State of the Estate 2023--24*. London: Cabinet Office.
+
+Cameron, W.B. (1963) *Informal Sociology: A Casual Introduction to Sociological Thinking*. New York: Random House.
+
+Cooke, H. (2003) 'Mitigating Corporate Real Estate Liabilities by Managing Both Sides of the Landlord and Tenant Equation: The Reluctant Landlord® Scenario', *Journal of Corporate Real Estate*, 5(2): 165--172.
+
+Cooke, H. (2004) 'FRS 12: Guidance on Implementation for Corporate Real Estate Managers', *Journal of Corporate Real Estate*, 6(4): 309--324.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019b) 'Is the Much-Discussed Agility of Corporate Real Estate Visible in Practice? An Empirical Study of the Relationship Between Business Metrics and Surplus Property', *International Journal of Strategic Property Management*, 23(4): 227--243.
+
+CoreNet Global (2015) *The Essential Guide to Corporate Real Estate*. Atlanta: CoreNet Global.
+
+CoStar (2012) 'Oxford Agrees Cisco Green Park Surrender', *CoStar News*, July. Available at: <http://www.costar.co.uk/en/assets/news/2012/July/Oxford-agrees-Cisco-Green-Park-surrender/>
+
+De Vries, J.C., De Jonge, H. and Van der Voordt, T.J.M. (2008) 'Impact of Real Estate Interventions on Organisational Performance', *Journal of Corporate Real Estate*, 10(3): 208--233.
+
+Deming, W.E. (1986) *Out of the Crisis*. Cambridge, MA: MIT Center for Advanced Engineering Study.
+
+Garvin, D.A. and Roberto, M.A. (2001) 'What You Don't Know About Making Decisions', *Harvard Business Review*, 79(8): 108--116.
+
+Gibson, V. (2000) 'Property Portfolio Dynamics: The Flexible Management of Inflexible Assets', *Facilities*, 18(3/4): 150--154.
+
+Handy, C. (2015) *The Second Curve: Thoughts on Reinventing Society*. London: Random House.
+
+Haynes, B.P. (2007) 'Office Productivity: A Theoretical Framework', *Journal of Corporate Real Estate*, 9(2): 97--110.
+
+Haynes, B. and Nunnington, N. (2010) *Corporate Real Estate Asset Management: Strategy and Implementation*. Oxford: EG Books.
+
+Haynes, B., Nunnington, N. and Eccles, T. (2017) *Corporate Real Estate Asset Management: Strategy and Implementation*. 2nd edn. Abingdon: Routledge.
+
+Heywood, C. and Arkesteijn, M. (2017) 'Alignment and Theory in Corporate Real Estate Alignment Models', *International Journal of Strategic Property Management*, 21(2): 144--158.
+
+Hill, T. and Westbrook, R. (1997) 'SWOT Analysis: It's Time for a Product Recall', *Long Range Planning*, 30(1): 46--52.
+
+Jensen, P.A. and Van der Voordt, T. (eds) (2017) *Facilities Management and Corporate Real Estate Management as Value Drivers: How to Manage and Measure Adding Value*. Abingdon: Routledge.
+
+Johnson, G. and Scholes, K. (1999) *Exploring Corporate Strategy*. 5th edn. Hemel Hempstead: Prentice Hall.
+
+Kaplan, R.S. and Norton, D.P. (1996) *The Balanced Scorecard: Translating Strategy into Action*. Boston: Harvard Business School Press.
+
+Kennerley, M. and Neely, A. (2003) 'Measuring Performance in a Changing Business Environment', *International Journal of Operations & Production Management*, 23(2): 213--229.
+
+Krumm, P.J.M.M. and De Vries, J. (2003) 'Value Creation Through the Management of Corporate Real Estate', *Journal of Property Investment & Finance*, 21(1): 61--72.
+
+Kunc, M.H. and Morecroft, J.D.W. (2010) 'Managerial Decision Making and Firm Performance Under a Resource-Based Paradigm', *Strategic Management Journal*, 31(11): 1164--1182.
+
+Lindholm, A-L. (2008) 'A Constructive Study in Creating Core Business Relevant CREM Strategy and Performance Measures', *Facilities*, 26(7/8): 343--358.
+
+McAdam, R. and Bailie, B. (2002) 'Business Performance Measures and Alignment Impact on Strategy: The Role of Business Improvement Models', *International Journal of Operations & Production Management*, 22(9): 972--996.
+
+Muller, J.Z. (2018) *The Tyranny of Metrics*. Princeton: Princeton University Press.
+
+Neely, A. (2005) 'The Evolution of Performance Measurement Research', *International Journal of Operations & Production Management*, 25(12): 1264--1277.
+
+Neely, A. and Bourne, M. (2000) 'Why Measurement Initiatives Fail', *Measuring Business Excellence*, 4(4): 3--7.
+
+Nørreklit, H. (2000) 'The Balance on the Balanced Scorecard: A Critical Analysis of Some of its Assumptions', *Management Accounting Research*, 11(1): 65--88.
+
+Park, A. and Glascock, J. (2010) 'Corporate Real Estate and Sustainable Competitive Advantage', *Journal of Real Estate Literature*, 18(1): 1--19.
+
+Price, I. (2007) 'Lean Assets: New Language for New Workplaces', *California Management Review*, 49(2): 102--118.
+
+Ridgway, V.F. (1956) 'Dysfunctional Consequences of Performance Measurements', *Administrative Science Quarterly*, 1(2): 240--247.
+
+Riratanaphong, C. and Van der Voordt, T. (2015) 'Measuring the Added Value of Workplace Change: Performance Measurement in Theory and Practice', *Facilities*, 33(11/12): 773--792.
+
+Stadlhofer, G. (2010) 'Corporate Real Estate Performance: Contribution to Core Business Competitiveness at Global Pharmaceutical Enterprises', *Journal of Corporate Real Estate*, 12(2): 96--116.
+
+Stegerean, R. and Gavrea, C. (2009) 'The Past and Present of Performance Measurement', in *Managerial Challenges of the Contemporary Society: Proceedings*. Cluj-Napoca: Babeș-Bolyai University, 274--278.
+
+Strathern, M. (1997) '"Improving Ratings": Audit in the British University System', *European Review*, 5(3): 305--321.
+
+Tangen, S. (2005) 'Demystifying Productivity and Performance', *International Journal of Productivity and Performance Management*, 54(1/2): 34--46.
+
+Taylor, F.W. (1911) *The Principles of Scientific Management*. New York: Harper & Brothers.
+
+Tovstiga, G. (2015) *Strategy in Practice: A Practitioner's Guide to Strategic Thinking*. 3rd edn. Chichester: Wiley.
+
+Van Ree, H.J. (2002) 'The Added Value of Office Accommodation to Organisational Performance', *Work Study*, 51(7): 357--363.
+
+Veale, P.R. (1989) 'Managing Corporate Real Estate Assets: Current Executive Attitudes and Prospects for an Emergent Management Discipline', *Journal of Real Estate Research*, 4(3): 1--22.

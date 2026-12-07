@@ -1,0 +1,475 @@
+# The Changing Workplace and Corporate Real Estate Asset Management
+
+::: {.content-visible when-format="html"}
+![](../images/ch10/cover.png){.chapter-cover fig-alt="Cover page for The Changing Workplace and Corporate Real Estate Asset Management"}
+:::
+
+## Introduction: From the Weaver's House to the Hybrid Office
+
+Every corporate real estate (CRE) decision about the workplace is, in the end, a decision about how people work. How much space an organisation needs, where it should be, what it should look like and on what terms it should be held all follow from that more basic question. For most of the last century the answer seemed settled: people travelled to a central office, sat at an allocated desk from nine to five and were supervised by managers who could see them. That model has been eroded steadily by technology, by changes in the nature of work and by changing attitudes to employment, and it was then shaken abruptly by the Covid-19 pandemic. Students entering the profession now face a workplace whose purpose is being openly questioned by employers, employees, landlords and investors alike.
+
+For the CRE manager (CREM), this creates a fundamental challenge. The task is not simply to provide accommodation, but to understand the activities that an organisation undertakes and the environments in which its people can perform most effectively. This requires an understanding of the relationship between people, work and place, and of how that relationship translates into decisions about the size, location, configuration and occupation of the property portfolio.
+
+This chapter steps back before it looks forward. As the remark commonly attributed to Winston Churchill puts it, "The further back you can look, the further forward you can see." This is not a history lesson for its own sake. Change in the workplace has been a continuum, and it is likely to remain one; what we generally see is evolution rather than revolution. To be clear, that evolution has been neither smooth nor slow, especially when linked to major external events, for example Covid-19. Understanding how the office came to be the way it is helps us judge which of today's changes are genuinely new and which are old ideas returning in new clothes.
+
+Sections 1 and 2 trace the workplace from before industrialisation to the industrial office. Section 3 uses the STEEPLE framework to assess the forces shaping it today, and Section 4 asks what the workplace is actually for. Sections 5 and 6 turn to the occupational options available and to models for categorising a CRE portfolio, and Section 7 considers the issues CREMs face now.
+
+Although this chapter concentrates primarily on office-based work, the principles apply more widely. Retail, manufacturing, logistics and other operational activities are also influenced by changes in technology, working practices and organisational structure. The workplace should therefore be understood as the physical environment in which an organisation's activities take place, rather than simply as an office. For a broader view of the workplace look at Donkin (2001; 2010), and for a history of offices in London consider Harris (2021).
+
+## 1. Looking Backwards: Work Before the Office
+
+### 1.1 Living where you worked
+
+For much of history, particularly in craft production and small-scale enterprise, home and workplace were closely connected and often occupied the same building. The medieval weavers' houses that survive in Suffolk villages such as Kersey are a good illustration: the loom sat in the house, and the weaver moved from one room to another, or stayed in the same room, to go from domestic life to productive work. A traditional Swiss farmhouse went further, keeping animals on the ground floor in winter, where they were secure and helped to heat the dwelling above.
+
+In both cases there was no commute. People lived where they worked, and the boundary between work and home life was set by the task and the season rather than by the clock. It is worth holding on to this picture, because the idea of working from home, which many treated as a radical innovation in 2020, is in historical terms the norm. It is the separation of home and work that is the more recent development.
+
+### 1.2 The first office workers
+
+In the medieval period it was the Church and government that were the principal users of written records, although merchants and other bodies, generally trading organisations, also maintained records. Consequently, the demand for office space was limited. The monk's cell in which manuscripts were copied was, in effect, an efficient office cubicle: a single worker, a fixed workstation, the tools of the trade within reach and few distractions. Its main shortcoming was poor light. The demand for office space would gradually emerge with the expansion of commerce and then industrialisation.
+
+By Victorian times the need for records had grown considerably with the expansion of trade and the British Empire. Clerks were needed to record transactions, keep accounts and copy correspondence. The popular image of Bob Cratchit at his high desk in Ebenezer Scrooge's counting house, from Dickens's *A Christmas Carol*, is not far removed from the monk's cell: one person, one desk, one task -- nor, for that matter, from the cellular layouts of the 1970s and 1980s. Yet the Victorian office also had its informal spaces. Sherlock Holmes and Dr Watson discussing a case by the fire at 221B Baker Street are using what we would now call break-out space, and the comparison with the soft seating and kitchen areas in the offices of today's technology firms is closer than we might expect. Much of what is presented as new workplace design has a long ancestry.
+
+## 2. Drivers of Change and the Industrial Office
+
+### 2.1 Technology, attitudes and time
+
+We tend to think of technology as a modern driver of change, but it has a long history of reshaping work. Johannes Gutenberg's printing press, developed around 1440--1450, transformed literacy and had far-reaching effects on religion and politics. It also had a direct effect on office work: the need for monks to copy manuscripts by hand began to disappear, displacing what were, in effect, the office workers of the day.
+
+Attitudes to work have been just as important. Max Weber's *The Protestant Ethic and the Spirit of Capitalism* (Weber, 1930) argued for a causal link between Protestantism and the virtue of hard, disciplined work. The idea that diligent work is a moral good changed how work was viewed and organised.
+
+The third driver was time. Lewis Mumford (1934) argued that it was the clock, rather than the steam engine, that was the key machine of the industrial age. Time became a means of controlling workers, through fixed hours and clocking in and out. Time itself was standardised: railway companies in Britain adopted a common 'railway time' in late 1847, following the lead of the Great Western Railway in November 1840. Greenwich Mean Time did not become the legal standard until 2 August 1880, and Greenwich was adopted as the prime meridian at the International Meridian Conference on 13 October 1884. Once time could be measured and standardised, so could the working day.
+
+### 2.2 Scientific management and industrialisation
+
+Industrialisation brought the idea that performance could be improved by breaking jobs down into their individual elements and having workers specialise. Frederick Winslow Taylor's 'scientific management' (Taylor, 1911) took this to its logical conclusion. His time and motion studies at the Bethlehem Steel Works in 1899, examining how labourers could most efficiently load pig-iron ingots, treated the individual worker essentially as a component of a machine.
+
+Henry Ford developed the moving production line from Taylor's ideas, and with it the extreme specialisation of workers. The effect was to de-skill much manual work, but the impact on output and cost was enormous. The price of a Ford Model T fell from \$950 in 1909 to \$490 in 1914 and \$360 in 1916, and between 1914 and 1916 production doubled while the number of workers fell.
+
+Mass production changed the scale of the office as well as the factory. What had previously run in a domestic-scale building gave way to large corporations whose output had to be tracked. The surge in the production of goods created a matching surge in demand for office workers to track materials, men and money, and those workers in turn needed managing. The corporate headquarters was born. Offices increasingly became dedicated workplaces, bringing together large numbers of employees undertaking related activities under central management. The office was becoming a production environment, albeit one in which the principal output was information rather than manufactured goods. It is important to note that the demand for small office space on a domestic scale did not disappear but has continued. At various times London, for example, has struggled to see the 'right balance' of supply sizes, as developers have had a propensity to favour creating large office buildings for letting to large organisations.
+
+### 2.3 The office as a paper factory
+
+The Larkin Administration Building in Buffalo, New York, designed by Frank Lloyd Wright and completed in 1906, arguably shows how Taylor's thinking moved from the factory floor into the office. Clerks sat in rows in a large open hall, output was measured by the paper moved across each desk, and managers were positioned to look out over the workers and see whether anyone was slacking. The approach was, in essence, the same as that used for moving pig iron at Bethlehem Steel.
+
+Harris and Cooke (2014, 279) note that the scientific management model "flowed through to the office environment and dominated attitudes to managing people for most of the century", with building layouts reflecting Taylor's views on productivity and a corresponding tendency to micro-manage. Over the following century there has been a tendency for office layouts to swing from open plan, through the cellular office and the cubicle, and back to open plan again. Table 1 summarises how the function of the desk has changed along the way.
+
+**Table 1: The changing function of the office desk**
+
++------------------------+---------------------------------------------------------+-----------------------------------------------------+-------------------------------------------+--------------------------------------------------------+
+| **Period**             | **Typical layout**                                      | **Main function of the desk**                       | **Communication**                         | > **Management emphasis**                              |
++========================+=========================================================+=====================================================+===========================================+========================================================+
+| **Early 20th century** | Open hall, rows of clerks, supervisors overlooking      | Storing and processing paper                        | Written memo; messenger                   | > Supervision and control of output                    |
++------------------------+---------------------------------------------------------+-----------------------------------------------------+-------------------------------------------+--------------------------------------------------------+
+| **Mid 20th century**   | Open plan typing pools; cellular offices for managers   | Surface for the typewriter                          | Desk telephone                            | > Specialisation and administrative efficiency         |
++------------------------+---------------------------------------------------------+-----------------------------------------------------+-------------------------------------------+--------------------------------------------------------+
+| **1980s--1990s**       | Cubicles and cellular offices                           | Desktop personal computer                           | Desk phone, fax, email                    | > Individual computer-based productivity               |
++------------------------+---------------------------------------------------------+-----------------------------------------------------+-------------------------------------------+--------------------------------------------------------+
+| **2000s--2010s**       | Open plan; early hot-desking and activity-based working | Laptop docking point                                | Email, mobile phone                       | > Flexibility and space efficiency                     |
++------------------------+---------------------------------------------------------+-----------------------------------------------------+-------------------------------------------+--------------------------------------------------------+
+| **Today**              | Hybrid; collaboration and activity-based settings       | Laptop and tablet; desk often shared or unallocated | Mobile and video; desk phone largely gone | > Collaboration, experience and activity-based working |
++------------------------+---------------------------------------------------------+-----------------------------------------------------+-------------------------------------------+--------------------------------------------------------+
+
+*Source: author.*
+
+## 3. Influences on the Workplace: The STEEPLE Framework
+
+If history shows that the workplace has been shaped by a combination of technology, economics and attitudes, how can a CREM assess the forces that will shape it in future? One useful tool is STEEPLE analysis (also discussed in Performance Measurement in Corporate Real Estate Asset Management), which considers Social, Technological, Economic, Environmental, Political, Legal and Ethical factors. STEEPLE is an analytical framework rather than a checklist in which every factor has equal importance (see Table 4 in Performance Measurement in Corporate Real Estate Asset Management, Section 3.1). The relevance of each factor depends on the organisation, its sector, its geography and the property decision being considered. The rest of this section discusses a selection of those most relevant to the workplace.
+
+### 3.1 Social: demographics and generations
+
+Businesses operate in a global economy, so global demographic factors matter. As Table 3 shows, population growth in developed economies is slow and, in some cases, negative, in sharp contrast to young, fast-growing countries such as the Republic of the Congo and Egypt. As a consequence, developed economies are ageing.
+
+**Table 3: Population growth in selected countries (2024)**
+
+  -------------------------------------------------------------------------------------------------
+  **Country**                 **Annual population growth**   **Population under 14 (% of total)**
+  --------------------------- ------------------------------ --------------------------------------
+  **Germany**                 0.0%                           14%
+
+  **Italy**                   --0.1%                         12%
+
+  **Japan**                   --0.5%                         11%
+
+  **UK**                      0.3%                           17%
+
+  **USA**                     0.5%                           17%
+
+  **Republic of the Congo**   2.4%                           40%
+
+  **Egypt**                   1.6%                           32%
+  -------------------------------------------------------------------------------------------------
+
+*Source: World Bank (2026).*
+
+What is the potential impact of this on the workplace? In the West, an ageing population changes the demand for goods: older people purchase less frequently and buy different products. It also changes the economics of working life. A model in which people worked from 20 to 60 and were then supported by others until they died was sustainable when retirement might have lasted five years. The dynamics change and become unsustainable when retirements last thirty years. Various factors, including working conditions and health care, are increasing the working life of individuals and it is therefore probable that more people will continue to work into their seventies and beyond. Consequently, the workplace will have to accommodate a wider age range than ever before and with it a diversity of workplace needs.
+
+This leads to the question of how different generations approach work and the workplace. Table 4 takes a traditional approach to generational characteristics in the workforce.
+
+**Table 4: Multi-generational characteristics in the workplace**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+                             **Veterans (1922--1945)**        **Baby Boomers (1946--1964)**   **Generation X (1965--1980)**                     **Generation Y (1981--2000)**
+  -------------------------- -------------------------------- ------------------------------- ------------------------------------------------- -------------------------------------
+  **Work is ...**            An obligation                    An exciting adventure           A difficult challenge; a contract                 A means to an end; fulfilment
+
+  **Leadership style**       Directive; command and control   Consensual; collegial           Everyone is the same; challenge others; ask why   To be determined
+
+  **Interactive style**      Individual                       Team players; loves meetings    Entrepreneur                                      Participative
+
+  **Communications**         Formal memo                      In person                       Direct; immediate                                 Email; voicemail
+
+  **Feedback and rewards**   No news is good news             Money; title recognition        Freedom is the best reward                        Whenever I want it; meaningful work
+
+  **Work and family life**   Ne'er the twain shall meet       No balance; work to live        Balance                                           Balance
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Haynes and Nunnington (2010).*
+
+Such tables are useful prompts, but they should be treated with caution. They need extending to Generation Z (born from around 2001), and they risk stereotyping. It is often assumed, for example, that Baby Boomers are less mobile and less flexible, and need the certainty of their own desk. Yet this is the generation that has lived through the most complete change in how the office runs: from typewriters, through desktop computers, to laptops and smartphones, and from fixed desks to highly mobile working. Flexibility has, to an extent, been forced upon them. It may be more useful to differentiate between the nature of individuals -- whether they are introverts or extroverts, for example -- than between age groups when deciding how an office should be organised.
+
+### 3.2 Technological: connectivity and its limits
+
+Technology is the most obvious driver of workplace change, but its effects are not new. The description of how "The inhabitant of London could order by telephone, sipping his morning tea in bed, the various products of the whole earth ... he could at the same time and by the same means adventure his wealth in the natural resources and new enterprises" of the world could as readily describe using a smartphone today, yet it was written by John Maynard Keynes more than a century ago (Keynes, 1919, 11).
+
+From an occupier's perspective, five technological issues stand out:
+
+-   **Connectivity.** Communication has become cheaper, quicker, geographically more extensive and mobile. Information technology has, in effect, become a utility.
+
+-   **Power.** Power remains a limiting factor. Battery life is improving but is not yet sufficient to free the mobile worker entirely from the plug socket.
+
+-   **Security.** Reliance on technology changes an organisation's risk profile, from cyber-attack to terrorism in all its forms.
+
+-   **Automation and artificial intelligence.** Automation of routine tasks along with the growing use of AI has the potential to change workforce composition, the nature of office-based work and the type of environment required.
+
+-   **Face-to-face contact remains essential.** Technology has reduced the need for physical proximity in many activities, but it has not eliminated the value of face-to-face interaction. Research has shown that collaboration, innovation, business development, learning and the development of organisational culture may all benefit from people working together.
+
+Dror Poleg (2020), an economic historian and former technology and private equity executive, has examined how technology is changing real estate more broadly. His main arguments are summarised in Table 5, with commentary on what each means for occupiers.
+
+**Table 5: The impact of technology on real estate**
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Poleg's argument**                                                        **Commentary**
+  --------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Location is becoming less important**                                     Connectivity, both digital (fibre quality) and physical (transport), matters more than address alone
+
+  **The visibility of buildings is changing**                                 52% of firms in the City of London occupy less than 5,000 sq ft, yet development is still geared to large occupiers; supply risks producing too many of the wrong buildings
+
+  **Accessibility is being redefined**                                        The questions are when and how space can be used, not simply where it is
+
+  **Assets are losing their fungibility**                                     Buildings are becoming less interchangeable with one another as occupiers demand specific services and experiences
+
+  **Customers are more demanding**                                            Smaller, flexible firms do not want to build support departments to manage their offices, cabling and services
+
+  **Landlord income is less predictable**                                     Shorter leases and higher rates of tenant failure require more active property management
+
+  **Property performance will be more correlated with other asset classes**   Real estate loses part of its appeal as a diversifier
+
+  **Capital comes from different sources**                                    New investors bring new expectations of the asset class
+
+  **Information is readily accessible, not proprietary**                      Data are easier to obtain, but are not yet held centrally in a way that would speed transactions and improve liquidity
+
+  **Planning will struggle to keep up**                                       Uses evolve faster than planning systems recognise them
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Poleg (2020).*
+
+The implication is that landlords will need to become more nimble and more customer-focused, and to deliver services rather than simply claim to. Harris and Cooke (2014, 276) made a similar point before the pandemic, observing that landlords "struggle to accept that meeting occupiers' requirements is a service for the supply of real estate". For corporate occupiers, this potentially creates a wider choice of accommodation products and services, but also makes the assessment of service quality, reliability and value for money increasingly important (see Figure 1, Section 5.3).
+
+### 3.3 Economic: productivity and the knowledge worker
+
+Economic policy has long focused on growth in gross domestic product and, by extension, on continual increases in productivity. Raworth (2017) argues that this is not sustainable and that economics needs to embrace dynamic complexity and emphasise regeneration. Productivity is nonetheless a key issue in the UK, whose productivity growth has lagged that of competitors in Europe and the USA. For CRE the question is how the workplace affects the productivity of the organisation.
+
+Central to this is the knowledge worker, a term introduced by Peter Drucker (1959). In the USA the ratio of manual to knowledge workers was roughly 2:1 in 1920; by 1980 it had reversed to 1:2. Drucker (1999) later identified six factors that determine knowledge worker productivity:
+
+1.  Productivity depends on asking 'What is the task?'
+
+2.  Responsibility for productivity lies with the individual knowledge workers themselves; they must manage themselves.
+
+3.  Continuing innovation has to be part of the job.
+
+4.  Knowledge work requires continuous learning and continuous teaching.
+
+5.  Productivity is not primarily a matter of quantity; quality matters at least as much.
+
+6.  The knowledge worker must be seen and treated as an asset rather than a cost.
+
+Each of these runs directly counter to the Taylorist office. A workplace designed to supervise and measure output by volume is poorly suited to self-managing workers whose value lies in the quality of their thinking. Harris and Cooke (2014, 279) observe that although Drucker introduced the concept in the 1950s, "it has taken a long time for the way in which people are managed to change to reflect that". People are now regarded as assets to be nurtured, organisations have been de-layered, and many functions once regarded as core have been outsourced, bringing more small businesses into the market as suppliers to their former employers. The implications for CRE are significant. A workplace designed around the supervision of repetitive tasks may be poorly suited to activities requiring concentration, independent judgement, creativity and collaboration. The challenge is therefore to provide an environment that supports the nature of the work being undertaken, rather than simply providing a standard workstation for every employee.
+
+### 3.4 Environmental, political, legal and ethical factors
+
+The remaining STEEPLE factors are frequently linked and are particularly relevant when an organisation chooses between locations, whether within a country or internationally.
+
+-   **Environmental.** Relevant factors include climate change and the geo-political response to it, the 'greening' of companies and their supply chains, and energy and renewables. Environmental considerations increasingly influence both the location and occupation of corporate property. Organisations need to consider the energy performance of buildings, the carbon emissions associated with their operation and the embodied carbon involved in construction, refurbishment and fit-out. Adapting and reusing existing buildings may sometimes be preferable to demolition and replacement. For occupiers, choices between retaining, improving or relocating accommodation involve financial, operational and environmental considerations that do not always point in the same direction.
+
+-   **Political.** Inward investment grants can increase the attractiveness of a location at local, national or international level. Taxation, political stability and the perception of economic and fiscal policy all matter.
+
+-   **Legal.** The transparency and fairness of the judicial system determine whether a firm can expect a fair hearing in a dispute. Property law is jurisdiction-specific; for example, in England and Wales the Landlord and Tenant Act 1954 gives business tenants security of tenure unless the lease is contracted out, a regime that does not exist in Scotland.
+
+-   **Ethical.** Business ethics, a country's ranking on corruption indices and the presence of governments or leaders that are 'red flagged' can rule a location out regardless of its other merits.
+
+## 4. What Is the Workplace For?
+
+### 4.1 The knowledge worker and the office
+
+Having considered the forces at work, we can return to the central question: what is the office for, and where does the knowledge worker now fit? The bond between the organisation and its workforce is gradually being loosened. This is not necessarily a bad thing, but it is a different thing. The flexible worker no longer relies on the organisation for their operational framework, and the organisation is better able to cherry-pick talent when it needs it.
+
+In a sense, the individual has moved from craftsman to employee and back to craftsman, as knowledge and empowerment have swung the pendulum back. The workplace has followed a similar arc, from a room at home to industrialised space and now back towards specialised space -- and, for many, back to the home.
+
+Harris (2021) characterises the modern office economy as having a blend of most of the following features:
+
+-   knowledge-based work;
+
+-   technology-enabled, 'agile and connected' workstyles;
+
+-   networks of relationships replacing the 'corporate island';
+
+-   large and small firms undertaking fundamentally the same work;
+
+-   occupation of purpose-built office accommodation;
+
+-   office work physically separated from manufacturing or other activity;
+
+-   a tendency to concentrate spatially, normally but not exclusively, in city centres; and
+
+-   mostly business-to-business activities.
+
+Mitchell-Ketzes (2003, 261) defines the workplace as "an ecosystem of a careful balance of people, process and place developed to support people and the nature of their work". The important word is 'support'. There is no direct link between workplace design and business success; the link is indirect, through the effect of the workplace on the behaviour of people. The right environment can influence productivity indirectly, and requirements will continue to evolve as technology and needs change.
+
+The three elements are interdependent. The people employed by an organisation have particular skills, preferences and working requirements. The processes through which the organisation undertakes its activities determine how those people need to interact and perform. The physical environment must then support both the people and the processes. A workplace strategy that concentrates exclusively on the physical environment, without understanding the people and activities it is intended to support, is unlikely to be successful.
+
+Harris and Cooke (2014, 281) summarised the key trends in the new workplace almost a decade before the pandemic. The workplace was changing "from a leaden and inflexible consequence of work, to a key enabler of organisational success"; staff were more mobile, with collaboration and meeting space becoming critical; home and flexible working were spreading; and the workplace was increasingly used to convey the organisation's values. They concluded that workplaces would need to be designed and managed less as static backdrops to solitary work and more as 'hotel' facilities, where guests demand a high level of service (Harris and Cooke, 2014, 281). The 'hotel' viewpoint primarily relates to the quality of service and the experience for individuals, but, as Figure 1 shows (see Section 5.3), it opens up the occupational options, including managed space.
+
+### 4.2 How do we work now?
+
+Before the pandemic, the Equal Opportunities Commission (2007) proposed a simple typology of flexible workers based on whether they could choose where they worked, when they worked, or both. It is set out in Table 6.
+
+**Table 6: A typology of flexible workers**
+
+  -------------------------------------------------------------------------------------------------------------------
+  **Type**                 **Degree of choice**                    **Examples**
+  ------------------------ --------------------------------------- --------------------------------------------------
+  **Timelords**            Choice of where and when to work        Chief executives, writers, artists and academics
+
+  **Time stretchers**      A menu of times and locations           Van drivers and lawyers
+
+  **Remote controllers**   Choice of where to work                 Telephone sales and call centre operators
+
+  **Shift shapers**        Choice of when to work, but not where   Retail sales staff and some professionals
+  -------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Equal Opportunities Commission (2007) in Maitland and Thomson (2011).*
+
+This is a somewhat dated perspective now. Hybrid working adds a further dimension: there is fluidity over where to work, but when to work needs to be coordinated with the activities and requests of the rest of the team.
+
+Much of the discussion of the workplace focuses on large organisations, but this can be misleading. In the UK, small and medium-sized enterprises (SMEs, with fewer than 250 employees) account for around 60% of private sector employment and about half of turnover, and micro businesses with fewer than ten employees alone account for about a third of employment (Rhodes, 2020). Harris and Cooke (2014, 288) warned that the threat to landlords' values would grow as large corporates introduced agile working and as SMEs, "the most dynamic part of the economy", chose not to commit to fixed space.
+
+### 4.3 But what is new?
+
+Images of the 'new workplace' often show people working in coffee shops, on a beach or in a garden office. It is worth asking how much of this is genuinely new and how much is marketing. Coffee houses emerged in London in the seventeenth century as places to do business; Lloyd's of London began in one. More than 350 years later, people are once again doing business over coffee.
+
+The garden office is similarly familiar. Roald Dahl wrote in a hut at the end of his garden, Dylan Thomas in his writing shed at Laugharne and Edvard Grieg in a composer's hut by the fjord near Bergen, Norway. Each sought the same thing: a place for focused work, close to but separate from home -- not so different from the medieval weaver. It is worth considering the point that a good-quality garden office costs roughly the same as a mid-priced desk in central London for a single year. From a purely cash perspective, migrating staff to the former would make economic sense. However, for most organisations other than small businesses, the office offers much more, namely collaboration, cultural development and learning. Alvin Toffler (1980) anticipated much of this with his 'electronic cottage', in which technology would allow work to move back into the home. The worker on the beach with a laptop, by contrast, remains largely a utopian dream -- salt water is corrosive, and batteries run out.
+
+The deeper question is whether 'work from anywhere' is really about place at all, or about the nature of the organisation and the relationship between the individual and the corporation.
+
+### 4.4 The post-pandemic office
+
+The pandemic forced an unplanned experiment in remote working, and research with corporate occupiers has begun to show what organisations have learned from it. Fiorentino et al. (2022) interviewed UK corporate real estate managers over successive rounds and found an acceleration towards hybrid working. Some changes may be temporary, but others, such as portfolio rationalisation, may be permanent. Crucially, the central office was expected to continue as a hub where employees create, connect, collaborate and learn (Fiorentino et al., 2022, 11). Hybrid working has moved beyond the emergency response to the pandemic and has become an established operating model in many organisations. However, there is no single model that suits every business. The appropriate balance between office-based and remote working depends on the nature of the organisation's activities, the requirements of individual roles, management preferences and employee expectations.
+
+Cooke et al. (2022) reached similar conclusions in a study of eleven large corporate occupiers. Most expected staff to work in the office two or three days a week, and most expected a smaller real estate footprint, with a reduction of 20--30% the figure cited most often (Cooke et al., 2022, 501). The hub-and-spoke model of satellite offices had been discounted entirely within six months, because splitting teams undermined the benefits of bringing people together. The pandemic has shifted the emphasis to the office as a central hub for "connection, collaboration, corporate enculturation, learning and creativity", with offices becoming increasingly curated environments (Cooke et al., 2022, 504).
+
+It is no longer sufficient to estimate office requirements by applying a standard ratio of desks to employees. Organisations need to understand patterns of attendance, the activities undertaken in the office and the extent to which different types of space are used. Average occupancy may conceal substantial peak-day demand, creating a mismatch between total space provision and the space available when employees need it. Consequently, occupiers need to recognise that simple performance measures are inadequate and firms cannot look at the costs of CRE alone.
+
+Drawing these threads together, the purposes of the office today can be summarised as:
+
+-   individual productivity -- focused work and specialist facilities;
+
+-   collaboration and innovation -- teamwork, problem-solving and informal interaction;
+
+-   organisational identity -- culture, learning, socialisation and knowledge transfer; and
+
+-   external relationships -- client meetings, business development and stakeholder engagement.
+
+> **Key insight**
+>
+> The office has not lost its purpose; rather, its purpose has changed and narrowed. Routine individual work can increasingly be undertaken in a variety of locations, while activities involving interaction, collaboration, learning and organisational identity may benefit from a shared physical environment. This changes the mix of space required, potentially reducing the emphasis on individual desks while increasing the importance of meeting, collaboration and social spaces.
+
+## 5. Occupational Options
+
+### 5.1 The four basic options
+
+Once an organisation has decided what space it needs, it has to decide how to hold it. There are four basic options, summarised in Table 7.
+
+-   **Freehold.** Outright ownership gives maximum control, including the ability to alter, redevelop or change the use of the property, but ties up capital and leaves the owner exposed to obsolescence and to the costs of disposal.
+
+-   **Leasehold.** A lease gives exclusive possession for a term in return for rent. In the UK the traditional institutional lease was for 25 years on full repairing and insuring (FRI) terms, but lease lengths have shortened considerably since the early 1990s.
+
+-   **Licence.** A licence provides permission to occupy property without necessarily granting exclusive possession and is commonly used for short-term (generally less than six months) or shared occupation. In the UK, the legal character of an arrangement depends on its substance rather than the label given to it. An arrangement granting exclusive possession for a defined term may constitute a lease even if described as a licence.
+
+-   **Service contracts.** Serviced, managed, co-working and membership space is procured as a service, with the space, furniture, technology and support bundled into a single charge for a short and flexible commitment.
+
+**Table 7: Comparing the basic occupational options**
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Option**             **Control**                       **Ease of exit**                              **Capital commitment**   **Typical use**
+  ---------------------- --------------------------------- --------------------------------------------- ------------------------ ----------------------------------------------------
+  **Freehold**           Full                              Low; depends on market for sale               High                     Core, specialist or long-term operational property
+
+  **Leasehold**          Substantial, within lease terms   Low to moderate; depends on term and breaks   Moderate (fit-out)       Most operational offices, retail and industrial
+
+  **Licence**            Limited                           High                                          Low                      Short-term needs, typically under six months
+
+  **Service contract**   Limited; shared building          High                                          Very low                 Project space, market entry, demand shocks
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+### 5.2 Ownership, leasing and agility
+
+Agility has become a central concern for corporate occupiers. Joroff and Becker (2017, 33) go so far as to say that "Agility has become an overreaching objective". But how is agility to be achieved through real estate? The literature offers two apparently conflicting views. Gibson (2000, 152) argued that "financial flexibility was only possible through freehold ownership ... A lease always has both contractual and financial constraints". Apgar (2009, 102), on the other hand, argued that "The nimble organisation ensures that it has maximum flexibility ... even if that means paying more up front ... Companies that prize flexibility tend to own less and lease more".
+
+Are these views really in conflict? In essence, the answer depends on the terms available in the market. If very flexible leases can be obtained, leasing provides flexibility; if they cannot, ownership -- with the ability to sell, sublet or change use without a landlord's consent -- may be the more flexible option. The choice of tenure is therefore a judgement about the market as much as about the organisation.
+
+It is also important to distinguish between different types of flexibility. An organisation may require flexibility to increase or reduce the amount of space occupied, to change the configuration of existing accommodation, to relocate or to alter the way in which space is used. These requirements do not necessarily lead to the same occupational solution. A flexible lease, for example, does not automatically provide a flexible workplace if the accommodation is expensive or difficult to reconfigure. The dimensions of flexibility are discussed in Achieving Alignment Through Corporate Real Estate Asset Management 1 (Section 2.3, Table 3).
+
+As a collective, physical, functional, financial and legal flexibility create *dynamic alignment capability* for a portfolio (Cooke et al., 2019a), one that is weak on any of them, legal flexibility in particular, will find realignment slow and costly.
+
+### 5.3 The growing range of office options
+
+Until the 1990s an office occupier had essentially two options: own the premises, or take a long FRI lease with onerous obligations. The recession of the early 1990s left many businesses burdened with unwanted property on inflexible 25-year leases, and as a result "flexibility of occupation" became an important descriptor of operational accommodation (Harris and Cooke, 2014, 276). Landlords resisted at first, but the range of options has since grown considerably, as Figure 1 shows. Shorter leases arrived, then serviced offices, corporate PFI (Private Finance Initiative) arrangements, five- to ten-year leases, managed space, co-working space, and most recently membership space, pay-per-hour space and, of course, working from home.
+
+![](../images/ch10/image2.png){width="3.34375in" height="3.6354166666666665in"}
+
+**Figure 1: The growing range of office occupational options, 1990 to today**
+
+*Source: Cooke et al. (2022).*
+
+Yet the growth in options has not removed the constraints of the past. Harris and Cooke (2014, 283) pointed out that many occupiers "remain locked into long-term leases" and are grappling with portfolios that restrict their agility. Cooke et al. (2022) found the same after the pandemic: the overhang of existing leases, and the accounting consequences of writing off capital spent on fit-out, meant that portfolio reconfiguration was seen as a programme lasting up to ten years rather than one or two. In the meantime, much of the adjustment would come from reconfiguring existing space.
+
+This illustrates an important distinction between the theoretical flexibility of the property market and the practical flexibility available to an individual occupier. Existing contractual commitments, investment in fit-out, technology infrastructure and operational requirements can constrain the ability to change.
+
+What role, then, for flex space? Cooke et al. (2022) found that corporate occupiers continued to see serviced and co-working space as an important solution for short-term needs: projects, entry into new markets, new ventures and demand shocks. One public sector respondent that had never used serviced space described it as "a real success, but as a pure short-term stopgap" (Cooke et al., 2022, 501). However, the flex model, with its blending of different occupiers, was seen as poorly aligned with the office's new role as a curated corporate hub, and confidentiality concerns limited its use for some activities. That is not to say that flex space is unsuitable for occupiers. It depends very much on their activities, confidentiality requirements, service expectations, and the degree to which they want to control their environment. Occupiers need to fully understand their own requirements and what is being offered and what is not offered before they make acquisition decisions.
+
+### 5.4 Options for other uses
+
+The office is not the only sector in which occupational options have multiplied, although the choices elsewhere can be more challenging.
+
+-   **Retail.** Options include turnover rent leases, which share risk between landlord and tenant; concessions within another retailer's store; pop-up and short-term space; and, at the extreme, an online-only presence. Retailers have adopted very different models -- compare the extensive store network of a fast-fashion retailer such as Zara with the small number of flagship stores operated by Apple.
+
+-   **Manufacturing.** The main alternative to holding manufacturing space is to outsource production altogether. Harris and Cooke (2014, 280) describe the rise of 'manu-services', illustrated by Rolls-Royce's shift from making engines to supplying power systems: "Their customers buy power, not engines. Occupiers buy workspace, not real estate."
+
+-   **Logistics.** Third-party logistics providers allow an organisation to buy storage and distribution as a service, and production and logistics can be outsourced together.
+
+## 6. Categorising the CRE Portfolio
+
+The categorization of the CRE portfolio has been considered in detail in Corporate Real Estate Asset Management in Context. This considers the likes of Gibson and Lizieri (1999), Dabson and McAllister (n.d.) and building on the two, a segmental view.
+
+For the CREM, this means looking beyond the amount of space occupied and its cost per square foot. A portfolio must also be assessed in terms of how effectively it supports the organisation's activities. A workplace that costs less but makes collaboration more difficult, reduces employee satisfaction or constrains business operations may represent a false economy. The challenge is therefore to balance financial efficiency with operational effectiveness. The appropriate portfolio is not necessarily the smallest or cheapest, but the one that provides the most effective support for the organisation's strategic and operational requirements.
+
+## 7. Workplace Issues Today
+
+The forces described in this chapter come together in a set of issues that CREMs must address now.
+
+-   **Organisation and individual.** One of the principal challenges facing organisations is reconciling management's expectations of office attendance with employees' preferences for flexibility. Employers may regard physical presence as important for collaboration, culture, learning and management, while employees may value the autonomy and convenience of working remotely. These preferences are not necessarily incompatible, but they require organisations to be clear about the purpose of the office and the activities that benefit from attendance. Hybrid working has also become a factor in the 'war for talent': an organisation that does not offer it may lose out in recruitment to those that do.
+
+-   **Agglomeration and collaboration.** Technology has reduced the importance of physical proximity for some business activities, particularly where information can be exchanged digitally. However, proximity to colleagues may remain important for collaboration, learning, innovation and the development of professional relationships. The benefits of agglomeration therefore need to be considered not simply in terms of proximity to customers or suppliers, but also in terms of the value created by bringing people together.
+
+-   **Workplace functionality.** As the purpose of the office changes, so too does the balance of accommodation required. A workplace designed primarily around individual desks may be poorly suited to an organisation that expects employees to use the office principally for meetings, collaboration and shared activities. The challenge for the CREM is to understand the activities taking place and provide an appropriate mix of individual, shared and specialist space.
+
+-   **Uncertainty and permanence.** Organisations remain uncertain about how hybrid working will settle down, which argues for flexibility in how space is held. Which of the changes since 2020 are permanent, and which will fade?
+
+-   **Organisational identity.** The workplace also has an important role in communicating organisational identity. Employees learn about an organisation not only through formal policies and management communications, but through interaction with colleagues and observation of how work is undertaken. Remote working can make this more difficult, particularly for new employees who have not yet developed professional relationships or an understanding of organisational culture. The physical workplace can therefore provide an important environment for socialisation, learning and the transmission of organisational values.
+
+Harris and Cooke (2014, 276) concluded a decade ago that in the property industry, "Evolution continues at a slow pace, revolution has yet to arrive." Even after the shock of the pandemic, the same is broadly true. The evolution of the workplace will continue; revolution is less likely. But the direction of travel is clear: towards workplaces that support people rather than supervise them, held on terms that allow the organisation to adapt. As Churchill observed in 1943, "We shape our buildings; thereafter they shape us." The CREM's task is to make sure that the buildings are shaped by the organisation's needs, and not the other way round.
+
+The evolution of the workplace has been shaped by technology, economic change and changing attitudes towards work. Some developments have been gradual, while others, such as the Covid-19 pandemic, have accelerated changes that might otherwise have taken many years to evolve.
+
+It is unlikely that there will be a single model of the workplace in future. Different organisations will adopt different approaches according to the nature of their activities, their employees and their strategic requirements. What is increasingly important is the ability to align the workplace with the work being undertaken and to adapt the property portfolio as those requirements change.
+
+The CREM's task is therefore not simply to provide accommodation, but to ensure that the organisation occupies the right property, in the right locations, on appropriate terms and in a form that supports its people and business objectives.
+
+## Summary
+
+### Ten things to remember
+
+1.  **historical relationship between home and work -- the separation of home and workplace is relatively recent, so working from home is a return rather than an invention;**
+
+2.  **technology, attitudes and time -- these were all drivers of workplace change long before the computer;**
+
+3.  **Taylorism and supervision -- Taylorism moved from the factory to the office, producing layouts designed for supervision; its attitudes have proved more durable than its layouts;**
+
+4.  **STEEPLE -- analysis provides a structured way to assess the social, technological, economic, environmental, political, legal and ethical forces shaping the workplace;**
+
+5.  **knowledge work -- the knowledge worker is self-managing and valued for quality rather than quantity, which runs counter to the Taylorist office;**
+
+6.  **changing purpose of the office -- research shows the office is being reframed as a hub for connection, collaboration, culture, learning and creativity, with many occupiers expecting smaller footprints;**
+
+7.  **hybrid working and accommodation requirements -- space needs to be planned around attendance patterns and activities, not a fixed ratio of desks to employees;**
+
+8.  **occupational options and constraints -- options have expanded from freehold and long leases to a wide range of flexible products, but legacy leases and sunk fit-out costs slow how fast portfolios can change;**
+
+9.  **portfolio segmentation and management responses -- portfolio models from core and periphery to the segmental view help organisations hold the right blend of space, including the exiting and surplus space that simpler models overlook; and**
+
+10. **the strategic contribution of CRE -- this should be fully appreciated, with CRE regarded not as a cost to be minimised but as a business asset to be fully utilised.**
+
+## Bibliography
+
+Apgar, M. (2009) 'What Every Leader Should Know About Real Estate', *Harvard Business Review*, 87(11): 100--107.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019a) 'Adjustment of Corporate Real Estate During a Period of Significant Business Change', *International Journal of Strategic Property Management*, 23(3): 171--186.
+
+Cooke, H., Fiorentino, S., Harris, R., Livingstone, N. and McAllister, P. (2022) 'Corporate Occupiers' Attitude to Flex Space in the Post-Covid Environment', *Journal of Property Investment & Finance*, 40(5): 493--507.
+
+Dabson, A. and McAllister, P. (2014) 'The Role of Serviced Offices in the Corporate Real Estate Supply Chain', *Working Papers in Real Estate & Planning* 01/14. Reading: University of Reading.
+
+Donkin, R. (2001) *Blood, Sweat and Tears: The Evolution of Work*. London: Texere.
+
+Donkin, R. (2010) *The Future of Work*. Basingstoke: Palgrave Macmillan.
+
+Drucker, P. (1959) *Landmarks of Tomorrow*. New York: Harper & Row.
+
+Drucker, P. (1999) 'Knowledge-Worker Productivity: The Biggest Challenge', *California Management Review*, 41(2): 79--94.
+
+Equal Opportunities Commission (2007) *Enter the Timelords: Transforming Work to Meet the Future*. Manchester: Equal Opportunities Commission.
+
+Fiorentino, S., Livingstone, N., McAllister, P. and Cooke, H. (2022) 'The Future of the Corporate Office? Emerging Trends in the Post-Covid City', *Cambridge Journal of Regions, Economy and Society*, 15(3): 597--614
+
+Gibson, V. (2000) 'Property Portfolio Dynamics: The Flexible Management of Inflexible Assets', *Facilities*, 18(3/4): 150--154.
+
+Gibson, V. and Lizieri, C. (1999) 'New Business Practices and the Corporate Property Portfolio: How Responsive is the UK Property Market?', *Journal of Property Research*, 16(3): 201--218.
+
+Harris, R. (2021) *London's Global Office Economy: From Clerical Factory to Digital Hub*. Abingdon: Routledge.
+
+Harris, R. and Cooke, H. (2014) 'Is Corporate Real Estate at a Crossroads?', *Journal of Corporate Real Estate*, 16(4): 275--289.
+
+Haynes, B. and Nunnington, N. (2010) *Corporate Real Estate Asset Management: Strategy and Implementation*. Oxford: EG Books.
+
+Joroff, M. and Becker, F. (2017) 'Exploiting Change and Uncertainty to Drive Corporate Value', *The Leader*, March: 32--35.
+
+Keynes, J.M. (1919) *The Economic Consequences of the Peace*. London: Macmillan.
+
+Maitland, A. and Thomson, P. (2011) *Future Work*. Basingstoke: Palgrave Macmillan.
+
+Mitchell-Ketzes, S. (2003) 'Optimising Business Performance Through Innovative Workplace Strategies', *Journal of Facilities Management*, 2(3): 258--275.
+
+Mumford, L. (1934) *Technics and Civilization*. New York: Harcourt, Brace and Company.
+
+Poleg, D. (2020) *Rethinking Real Estate: A Roadmap to Technology's Impact on the World's Largest Asset Class*. Cham: Palgrave Macmillan.
+
+Porter, M.E. (1996) 'What is Strategy?', *Harvard Business Review*, 74(6): 61--78.
+
+Raworth, K. (2017) *Doughnut Economics: Seven Ways to Think Like a 21st-Century Economist*. London: Random House Business.
+
+Rhodes, C. (2020) *Business Statistics*, House of Commons Library Briefing Paper 06152. London: House of Commons Library.
+
+Stadlhofer, G. (2010) 'Corporate Real Estate Performance: Contribution to Core Business Competitiveness at Global Pharmaceutical Enterprises', *Journal of Corporate Real Estate*, 12(2): 96--116.
+
+Taylor, F.W. (1911) *The Principles of Scientific Management*. New York: Harper & Brothers.
+
+Toffler, A. (1980) *The Third Wave*. New York: William Morrow.
+
+Weatherhead, M. (1997) *Real Estate in Corporate Strategy*. Basingstoke: Macmillan.
+
+Weber, M. (1930) *The Protestant Ethic and the Spirit of Capitalism*. Translated by T. Parsons. London: Allen & Unwin.
+
+World Bank (2026) 'Population Growth (Annual %)' and 'Population Ages 0--14 (% of Total Population)', *World Development Indicators*. Available at: https://data.worldbank.org/indicator/SP.POP.GROW and https://data.worldbank.org/indicator/SP.POP.0014.TO.ZS (Accessed: 19 November 2026).

@@ -1,0 +1,317 @@
+# Investment Real Estate Asset Management in Context
+
+::: {.content-visible when-format="html"}
+![](../images/ch1/cover.png){.chapter-cover fig-alt="Cover page for Investment Real Estate Asset Management in Context"}
+:::
+
+## Introduction {#introduction-1}
+
+Real estate is often introduced to students of finance and investment as an asset class defined by its returns, its risk characteristics, and its correlation with other assets in a mixed-asset portfolio. That framing is incomplete. Unlike equities or bonds, a real estate investment is a physical, operating asset. It has to be let, maintained, repaired, insured, inspected, adapted, and, periodically, reimagined. For leased assets, it generates income only because tenants occupy space and pay rent for it, and that occupation has to be managed. In this respect, real estate has more in common with infrastructure investments, such as toll roads, airports and energy networks, than it does with a shareholding in a listed company. Both real estate and infrastructure are "operational" assets. Their financial performance is not simply a function of capital markets but of how well the underlying physical asset is run on a day-to-day and year-to-year basis. The central function of real estate asset management is to make and implement decisions that maximise the risk-adjusted performance of real estate assets over their investment horizon.
+
+One of the fundamental purposes of real estate asset management is to ensure that real estate assets are managed in a way that supports the investment objectives of their owners. This involves making and implementing decisions about how assets are occupied, operated, maintained, improved and ultimately disposed of, while balancing income, capital value, costs and risk over the investment horizon. Asset management therefore involves not only the decisions made by the asset manager, but also coordination with fund managers, property managers, facilities managers and other specialist professionals whose activities also affect the investment performance of the asset. Effective asset management depends partly on aligning these different activities with the investment objectives of the owner.
+
+This chapter introduces the operational management of real estate investment portfolios from the perspective of institutional investors and owners. This is what this primer refers to explicitly as real estate (fund, asset, property and facilities) management, a term chosen to distinguish it clearly both from the management of a business that happens to occupy real estate, and from real estate development. It sets out who the key actors are, what their respective roles involve, how those roles have conventionally been divided, and why the effective delivery of these tasks matters for investment performance. It also introduces two ideas that recur throughout the primer.
+
+-   The first is heterogeneity. Real estate assets and real estate investors are both highly heterogeneous, and this heterogeneity has direct consequences for how operational management needs to be organised and delivered.
+
+-   The second is change. The organisational arrangements built up around this heterogeneity are not fixed.
+
+For many institutional investors, they have shifted before, most notably during the unbundling of property management from asset and fund management in the 1990s, and, as later chapters discuss in detail, they may be shifting again now. Heterogeneity explains why real estate operational management looks different across different assets and investors at any given point in time. Change is a reminder that it also looks different across time, even for a single investor or asset.
+
+The chapter draws on the practitioner and academic literature on real estate asset management, including Fuerst's (2009) review of international concepts and definitions, Read's (2017) study of asset management as a process and a profession, RICS professional guidance (2016a and 2016b), and McAllister's (2020) research on operating models for real estate management. Later chapters in this primer, covering outsourcing decisions, environmental issues, transactions, and active asset management, build directly on the foundations set out here.
+
+It is worth being explicit about why this material matters for real estate professionals, beyond its immediate descriptive value. Real estate operational management is often treated, both in practice and in academic research, as a secondary consideration relative to investment strategy, capital allocation, and asset pricing. Yet the quality of operational delivery, meaning who does what, how well, and at what cost, has a direct and measurable bearing on the income and capital returns that institutional investors ultimately receive. Understanding the roles, actors, and tasks involved in operational management is therefore not a peripheral, "back-office" topic, but a core part of understanding how real estate investment performance is actually generated.
+
+**Core Content**
+
+Having read the chapter, hopefully you should have a better understanding of the following.
+
+-   The key categories of real estate investment and real estate investor.
+-   The common motives and constraints shared by real estate investors, as well as the differences between them.
+-   The heterogeneity of real estate assets and its implications for real estate operational management.
+-   From an institutional investor's or owner's perspective, the key service providers involved in operating real estate assets.
+-   From an institutional investor's or owner's perspective, the key tasks involved in operating real estate assets.
+-   From an institutional investor's or owner's perspective, the types of performance metrics used to assess real estate operational management.
+
+## The UK Real Estate Investment Context
+
+Before considering the roles and tasks involved in operational management, it is useful to locate the discussion in a specific market context. This primer draws primarily, although not exclusively, on the UK commercial real estate (CRE) market, which has several distinguishing characteristics relevant to how operational management has developed as a discipline.
+
+-   The UK CRE sector is relatively mature. Institutional investment in commercial real estate has a long history, dating back many decades, and this has allowed conventions around ownership structures, lease practices, and management roles to become well established, although these conventions evolve.
+
+-   The UK sector is also relatively globalised. International capital, from North America, continental Europe, the Middle East and Asia-Pacific, has long been an active participant in UK real estate markets, particularly in London and other major cities. This globalisation brings with it international standards of professional practice, but also a range of investor expectations and behaviours.
+
+-   The institutional real estate investment market is relatively concentrated, both in terms of the scale of capital controlled by large institutional investors and managers, and in terms of the geographic concentration of prime investment stock in major cities and economic hubs.
+
+-   The UK real estate investment market is also relatively financialised. Real estate is widely used as an investment vehicle, held within pooled funds, REITs, and segregated mandates, rather than being owned predominantly by occupiers or by the state, as is more common in some other countries.
+
+-   Alongside these longer-established characteristics, an emergent residential real estate sector has developed rapidly in the UK in recent years, encompassing build-to-rent, purpose-built student accommodation, co-living, and later-living formats. This sector brings different regulatory, operational, and management challenges compared with traditional commercial sectors such as offices, retail and industrial real estate.
+
+-   Finally, the UK is characterised by a highly diverse investor set, ranging from small private landlords through to some of the largest pension funds and sovereign wealth funds in the world. This diversity of investor type is explored further below.
+
+These characteristics can be given some concrete scale. The Investment Property Forum estimates the total value of UK commercial real estate stock at approximately £949bn at end-2023, against a combined commercial and residential real estate stock of around £9.3tn (IPF Research Programme, 2025). Within the professionally managed, institutional segment of the commercial market specifically, overseas investors are estimated to hold around 40% of UK commercial real estate by value, up from around 24% in 2013 and just 14% in 2003, a clear illustration of the globalisation described above, and a trend that shows little sign of reversing (IPF Research Programme, 2025).
+
+These characteristics are not universal. Other national real estate markets may be more or less mature, more or less globalised, more or less concentrated, or more or less financialised, and may have different balances between commercial and residential investment activity. As you work through this primer, it is worth considering the extent to which the concepts, roles, and tasks discussed here would need to be adapted for a different geographical or institutional context.
+
+## Stakeholders in Real Estate Operational Management
+
+A useful starting point for understanding real estate operational management is to recognise that a single building, or a portfolio of buildings, can sit at the centre of multiple, overlapping stakeholder interests. Three broad stakeholder groups are typically identified, namely investors and landlords, real estate managers, and tenants and occupiers. Each group has distinct, although often overlapping, performance concerns.
+
+**Investors and landlords** are primarily concerned with the financial outcomes of ownership. Their key performance indicators tend to include total returns, capital growth, net income, rent collection, void costs, and investment risk. For many institutional investors, real estate operational management is ultimately judged by its contribution to these financial metrics.
+
+**Real estate managers**, whether employed directly or engaged as third-party service providers, sit between investors and occupiers, and their performance is typically assessed using a mix of financial and operational indicators. These include fee margins, service delivery standards, occupier retention and vacancy rates, service charge recovery, health and safety compliance, and increasingly, corporate reputation, place-making, and corporate responsibility and sustainability outcomes.
+
+It is worth being clear from the outset that "real estate manager" is not a single role, but an umbrella term covering several distinct functions. The literature, and this primer, conventionally divide it into four tiers.
+
+-   The fund or portfolio manager sets investment strategy and is accountable for performance at the level of the whole portfolio.
+
+-   The asset manager translates that strategy into decisions for individual assets, identifying and executing opportunities to add value as well as working closely with property managers.
+
+-   The property manager runs individual buildings on a day-to-day basis, collecting rent, managing service charges (as associated services) and liaising with tenants.
+
+```{=html}
+<!-- -->
+```
+-   The facilities manager attends to the physical fabric and systems of the building itself. Working with property managers, they manage maintenance, engineering services, cleaning, security, health and safety, and building performance.
+
+A single institutional investor's real estate may therefore pass through the hands of several different organisations, or several different teams within one organisation, each responsible for a different tier of this hierarchy. Each of these four roles, and the relationships between them, is examined below.
+
+**Tenants and occupiers** experience the building as a place of business, residence, or activity, and their concerns will tend to centre on business profitability, lease flexibility, quality and cost or value of accommodation and services, a productive workplace or living environment, and, for corporate occupiers in particular, brand and staff or visitor wellbeing.
+
+Although these three stakeholder groups have distinct primary concerns, their interests are far from independent of one another. Occupier retention benefits landlords through income security and reduced void costs, but it also benefits real estate managers, whose performance is often judged partly on retention rates. Service quality benefits occupiers directly, but also protects landlords' reputational and financial interests over the longer term. This overlapping structure of interests is one reason why real estate operational management cannot be reduced to a narrow, purely financial function. Effective management requires balancing the sometimes competing, sometimes complementary, interests of investors, managers, and occupiers simultaneously.
+
+It is also worth noting that "building performance" is itself a multidimensional concept. It encompasses not only the financial outcomes that most directly concern investors, but also the quality-of-service delivery, health and safety performance, sustainability outcomes, and the broader social and reputational dimensions of how a building is run. Later chapters, particularly on environmental issues and active management, return to this wider conception of performance in more detail.
+
+### The Occupier Perspective, Compared
+
+This part of the primer is deliberately organised primarily around the institutional investor's or owner's perspective. Five of 13 of the primer's chapters, including this one, take that perspective as their starting point, while the remaining chapters focus on the occupier. Before going further, it is worth pausing to compare the two perspectives explicitly. Investors think in terms of a portfolio, and are typically indifferent, within limits, to which specific tenant occupies which specific unit, provided income and covenant strength are maintained. Investors tend to measure success through total return, income security, and capital growth. Corporate occupiers also think in terms of a portfolio. Occupiers tend to measure success through occupancy cost, operational continuity, and the extent to which their premises support (rather than constrain) their core activity.
+
+Yet the two perspectives share more common ground than this contrast might suggest, and that common ground appears to be growing. Corporate occupiers increasingly manage their own real estate through dedicated corporate real estate management (CREM) functions that, in many respects, mirror the investor-side hierarchy, setting portfolio-level occupancy strategy, appraising individual premises decisions, and overseeing facilities management delivery, but from the perspective of supporting a business rather than generating investment return. Where an occupier owns its own premises outright, it is, in effect, simultaneously investor, asset manager, and property manager for that asset, even though real estate is not its core business. Occupiers have also become more attentive to many of the same considerations that increasingly drive institutional investor decision-making, including sustainability performance, wellbeing and workplace experience, flexibility, and place quality, not primarily as investment considerations, but because they affect staff recruitment and retention, productivity, and brand. This convergence of concerns is one reason why investors, asset managers, and property managers increasingly need to understand occupiers' businesses in some depth, rather than treating them simply as a source of rental income. It also means that some of the analytical tools and organisational lessons developed on the institutional investor side of this primer, particularly around heterogeneity, task allocation, and outsourcing decisions, translate reasonably well to how occupiers manage their own real estate.
+
+## The Heterogeneous Universe of Real Estate Investors
+
+One of the most important, and perhaps underappreciated, features of the real estate investment market is the sheer diversity of organisations that own and invest in real estate. Understanding this diversity is important, because an investor's business model, regulatory environment, capital structure, and strategic objectives all shape how it approaches real estate operational management, including the extent to which functions are delivered in-house or outsourced (a question examined in detail in the chapter on outsourcing issues). This primer's core focus is the institutional segment of this market but understanding where institutional investors sit within the wider population helps explain both what they have in common with, and how they differ from, other types of owner.
+
+The population of institutional real estate investors includes, among others, the following types of organisation.
+
+-   Life insurance companies
+-   Pension funds
+-   Open-ended and closed-ended real estate funds
+-   Real Estate Investment Trusts (REITs)
+-   Global and national multi-asset investment management firms
+-   Specialist real estate investment management firms
+-   Investment banks
+-   Private equity firms and alternative asset managers
+-   Private real estate companies
+-   Traditional landowners and landed estates
+-   Charities and endowment funds
+-   Sovereign wealth funds
+-   Family offices
+
+This is a wide and varied set of organisations, and even within a single category, such as pension funds, there is considerable variation in scale, investment horizon, risk appetite, governance structure, and internal capability. As McAllister (2020) demonstrates, the operating models adopted by different categories of real estate investor are closely linked to their broader business models. Specialist real estate investment firms tend to maintain highly integrated, largely in-house operations, whereas large institutional investors such as pension funds, endowments, and sovereign wealth funds more frequently adopt fragmented operational structures, outsourcing fund, asset, property, and facilities management functions to external investment managers.
+
+The relative importance of these investor categories has also shifted markedly over time. IPF Research Programme data indicate that UK insurance companies and pension funds together accounted for around 31% of the UK commercial real estate investment market in 2003, but only around 12% by 2023, even though insurance companies alone retain estimated exposure of over £140bn to UK commercial real estate once mortgage lending and debt securities are counted alongside direct ownership, a reminder that a declining ownership share need not mean declining market influence (IPF Research Programme, 2025). Overseas investors, by contrast, grew from around 14% of the market in 2003 to around 40% by 2023, while UK REITs and listed real estate companies have held a comparatively stable share, at around 14% of the market in 2023 (IPF Research Programme, 2025).
+
+The list above already distinguishes global and national multi-asset class investment management firms, such as M&G, L&G, Schroders, or Aviva, for whom real estate is one asset class among several, from specialist real estate investment management firms, such as CBRE Investment Management and LaSalle Investment Management, which raise and manage capital on behalf of institutional clients specifically for real estate. This distinction is worth dwelling on, because it has real consequences for operational management. Specialist real estate investment managers often combine substantial in-house asset management capability with extensive external networks of preferred property management and specialist service providers, and, as later chapters discuss, are themselves increasingly significant players in the market for outsourced real estate asset management services.
+
+The way real estate exposure is structured also varies. Capital can be deployed through open-ended or closed-ended pooled funds, in which many investors' capital is combined and managed collectively; through segregated (or separate account) mandates, in which a single institutional investor's capital is managed on a bespoke basis by an appointed manager, typically giving that investor greater influence over strategy, asset-level decisions, and manager oversight than a pooled fund structure would allow; through fund-of-funds structures; or through direct ownership. The choice between these structures has direct implications for operational management, since it determines who ultimately has the authority to set and enforce operational management standards, and how directly an individual investor can intervene in asset-level decisions.
+
+Finally, it is increasingly common for real estate investors to pool resources through joint ventures, and other forms of strategic alliance with other investors, or with specialist operating partners. These arrangements allow investors to share capital risk on larger transactions, combine complementary resources and expertise, for example one partner's capital strength with another's sector or geographic specialism, or a specialist operator's operational capability, and gain access to deal flow, platforms, or asset types that would be difficult to access alone. Such partnerships sit between the fully in-house and fully outsourced ends of the spectrum and are one of several hybrid governance arrangements examined more closely in the chapter on outsourcing issues.
+
+Real estate investors also differ systematically in terms of the return and risk profile they target. A widely used, if simplified, classification divides investment strategies along a risk-return spectrum, as follows.
+
+-   **Core** strategies target stable, well-let, prime assets with reliable income, accepting lower expected returns in exchange for lower risk.
+-   **Core-plus** strategies sit slightly further along the risk spectrum, typically involving modest value-add opportunities within an otherwise stable income profile.
+-   **Value-added** strategies actively seek to enhance asset performance and value through repositioning, refurbishment, releasing, or improved management, accepting higher risk in pursuit of higher returns.
+-   **Opportunistic** strategies pursue the higher risk-return profiles, often involving development, major repositioning, distressed assets, or significant leverage.
+-   **Distressed** strategies sit at the most aggressive end of the spectrum, targeting assets in financial or physical distress at deep discounts.
+
+This risk-return classification matters directly for operational management, because the management intensity, skill sets, and organisational capabilities required to deliver a core strategy are very different from those required to deliver an opportunistic or value-add strategy. A core investor holding well-let prime offices needs robust, efficient property and asset management. A value-add investor pursuing active repositioning needs project management, development, and leasing expertise deployed far more intensively. This connects directly to the discussion of management intensity, and to the primer's chapter on active asset management.
+
+### Capital Provision, Ownership, and Operational Control
+
+Beyond sector-level classifications, it is also useful to distinguish investors according to how they combine three underlying functions, namely providing capital, holding legal ownership of an asset, and exercising operational control over it. These functions do not always sit together, and how they are distributed across organisations has important implications for how operational management is structured.
+
+Four broadly ideal-typical roles can be identified, distinguished by how they combine these three functions.
+
+-   **Indirect real estate investors** obtain capital exposure to real estate, for example through units in a pooled fund, without owning or operating any underlying asset directly.
+-   **Investor-owners** hold direct legal ownership of real estate assets but typically outsource most or all of the operational execution to third parties.
+-   **Investor-owner-operators** combine direct ownership with internalised real estate asset management and a significant degree of operational control, retaining much of the capability described earlier in-house.
+-   **Real estate operators** deliver asset management, property management, development, or other operating services without themselves providing capital or holding an ownership interest, for example specialist operating platforms engaged by institutional investors to run particular asset types.
+
+In practice, few organisations occupy a single, fixed position in this framework. A large multi-asset investment manager might behave as an investor-owner-operator for one portfolio, while acting more like an investor-owner, outsourcing most operational delivery, for another. The value of this framework lies not in neatly categorising individual firms, but in showing how operational authority over real estate assets can be, and increasingly is being, redistributed across different organisational boundaries.
+
+It is worth stressing at the outset that these organisational choices are rarely a clean either/or decision between fully in-house delivery and full outsourcing. Most real estate investors adopt blended or hybrid arrangements, retaining some functions in-house while outsourcing others, using different arrangements for different sectors or geographies within the same portfolio, or delivering functions through partly owned subsidiaries or joint ventures that sit somewhere between market-based and hierarchical governance. These blended and complex structures are a theme that runs throughout this primer, and are examined in most depth in the chapter on outsourcing issues, which explores the drivers behind outsourcing, and hybrid organisational experimentation more broadly, among UK institutional real estate investors.
+
+Because of this variation in motives, performance targets, investment horizons, and operating models, both between and within investor categories, there is often no single "correct" way to structure real estate operational management. Instead, as the chapters in this primer explore, investors make different organisational choices depending on their scale, strategy, internal capabilities, and the specific characteristics of the assets they hold.
+
+## The Heterogeneity of Real Estate Assets
+
+Just as real estate investors are heterogeneous, so too are the assets they invest in. Real estate spans a wide range of sectors, each with distinct occupier bases, income characteristics, physical requirements, and regulatory contexts, including the following.
+
+-   Retail
+-   Office
+-   Industrial and logistics
+-   Leisure
+-   Residential
+-   Health and education
+-   Life sciences
+
+Within each of these broad sectors, further sub-sector specialisation, sometimes referred to as the "nichification" of real estate investment markets (Bluerock, 2024; Hargreaves, 2024), has emerged in recent years. Examples include the subdivision of logistics into big-box, urban last-mile, and cold storage assets, or the subdivision of residential into build-to-rent, purpose-built student accommodation, co-living, and later-living formats.
+
+This nichification is not simply a matter of more granular reporting categories. It reflects, and reinforces, the emergence of specialist investors, managers, and operators with deep expertise in a single sub-sector and is one of the underlying drivers behind the growth of specialist real estate investment management firms and outsourced operating platforms discussed previously and in the chapter on outsourcing issues.
+
+Each real estate asset also embodies a distinctive combination of materials, technologies, building services, contracts, customers, suppliers, regulatory requirements, revenues, costs, pollutants, waste streams, employment relationships, and, in the case of residential assets, homes. In this sense, every individual building is, to some degree, unique, even where it belongs to a broadly defined asset class.
+
+This heterogeneity has direct implications for operational management. A distribution warehouse let to a single logistics tenant on a long lease requires a very different management approach from a multi-let shopping centre with dozens of tenants, complex service charge arrangements, and continuous merchandising and place-making considerations. A build-to-rent residential scheme, with potentially hundreds of individual tenancies, amenity spaces, and a strong customer-service dimension, again requires a distinct operational model. A later section returns to this theme in more detail, considering explicitly how differences in building type, tenant base, number of tenants, building age, lease structures, and building services and structures combine to determine the management intensity required for a given asset.
+
+This is a useful point at which to note a broader trend across real estate markets, namely the growth of so-called "operational real estate", meaning asset types where income depends not simply on letting space under a lease, but on the ongoing operation of a business within the building, as is the case for hotels, student accommodation, self-storage, data centres, and later-living schemes. These operational asset types blur the traditional distinction between real estate investment and operating businesses, and typically require a materially more intensive and specialist management approach than conventional, lease-based commercial real estate. The growth of operational real estate is one of the structural drivers behind the emergence of specialist operating platforms discussed in the chapter on outsourcing issues and is a theme this primer returns to at several points.
+
+## Roles in Real Estate (Fund, Asset, Property and Facilities) Management
+
+Having considered the diversity of investors and assets, this section turns to the question of who actually delivers real estate operational management, and how the associated tasks have conventionally been divided. The academic and professional literature, including RICS (2016b) and Read (2017), has tended to describe a broadly hierarchical, four-tier structure of roles, namely fund management, asset management, property management, and facilities management. It is this specific, four-part sense of "real estate management", rather than any looser use of the term, that this primer addresses throughout, moving from strategic decision-making at the fund management level to hands-on physical management at the facilities management level.
+
+###  Portfolio or Fund Manager
+
+The portfolio or fund manager sits at the top of the conventional hierarchy. This role sets overall investment strategy, determines portfolio construction (tactical and strategic asset allocation, sector and stock selection), and is responsible for investment and operational performance measurement and management at the portfolio level. Fund managers are also typically responsible for investor relations, fund valuation, financing and capital structuring, corporate governance, compliance and audit, and regulatory reporting. Their focus is strategic rather than asset specific. They set the direction that asset managers then implement.
+
+### Asset Manager
+
+The asset manager implements the strategy set by the fund manager at the level of the individual asset or a defined sub-portfolio. Core asset management functions typically include transaction execution (acquisitions and disposals), project management of capital expenditure, development and execution of leasing strategy, asset planning, procurement of specialist services, budget control, marketing strategy, liaison with and reporting to the fund manager, and, critically, liaison with and monitoring of property managers. The asset manager's focus, in other words, is on identifying and executing value-adding opportunities and overseeing the property management function, rather than on the day-to-day physical management of buildings.
+
+It is easy to underestimate how much specialist knowledge sits behind this apparently compact list of functions. Approving a lease assignment draws on landlord and tenant law, credit assessment of the incoming assignee, and an understanding of any liabilities the outgoing tenant retains. Procuring or renewing a maintenance or service contract draws on technical knowledge of building systems and plant, procurement practice, and contract law. Negotiating a new letting draws on occupier market knowledge, valuation judgement, and negotiation skill. Handling a rent review draws on valuation method and case law; managing a dilapidations claim draws on building surveying and contract law; approving a change-of-use or minor development draws on planning knowledge.
+
+Across the dozens of discrete tasks that fall within an asset manager's remit, including lease assignments and sublettings, rent reviews, dilapidations, service contract procurement, planning and change-of-use matters, insurance, and sustainability retrofit decisions, each task draws on a distinct, often quite technical, body of specialist knowledge. Very few individuals hold deep expertise across the full range. In practice, this means asset managers function less as "sole practitioners" and more as coordinators and informed decision-makers, recognising when specialist input is required, briefing and instructing the right internal or external specialists, and exercising judgement over their recommendations, rather than personally possessing all of that specialist knowledge. This coordinating role, and the principal-agent issues it gives rise to, is examined further below.
+
+The asset manager role described here is not organised the same way in every investment institution that delivers asset management functions, and the choice is closely related to the point about "the full range... versus... much narrower" job descriptions. Broadly, real estate investment management firms can deliver asset management tasks through arrangements that sit between two contrasting models.
+
+-   A horizontal, or portfolio-based, model gives an individual asset manager, often specialising by sector, geography, or both, for example London offices, or UK shopping centres, responsibility for the full range of asset management tasks across a defined set of assets: coordinating property managers, executing acquisitions and disposals, negotiating lease re-gears, and overseeing capital expenditure, refurbishment and redevelopment.
+
+-   A vertical, or functionally specialised, model instead organises delivery by task type across a wider pool of assets: one team handles acquisitions and disposals across the whole portfolio, another manages the property management relationship, another delivers refurbishment and redevelopment projects. Each may be typically drawing on assets that sit under several different portfolio-based asset managers, or under none at all.
+
+This distinction echoes a much older one in organisational economics, between structures organised by output, division, product line, geography, or here, portfolio, and structures organised by function, formalised by Williamson (1985) as part of the same transaction cost framework that the chapter on outsourcing issues draws on.
+
+Real estate firms face a comparable trade-off. A horizontal structure concentrates accountability. One person answers for a given asset's performance across its whole holding period, and can build the kind of continuous, asset-specific knowledge that the life-cycle perspective in the chapter on active asset management depends on. The trade-off is breadth. As noted several times in this material, the 'horizontal asset manager' is expected to coordinate, although not necessarily personally master, a wide range of specialist knowledge, landlord and tenant law, project management, valuation, planning, corporate finance, simultaneously across an entire portfolio of assets.
+
+A vertical structure trades that breadth for depth and consistency. A dedicated acquisitions team, or a dedicated refurbishment delivery team should possess deeper task-specific expertise and apply it across a number of portfolio or funds. The main trade-off is that responsibility for any single asset may be fragmented across several specialist teams. None of these teams will hold a deep understanding of that asset's overall strategy.
+
+In practice, few investment management firms adopt either model in a pure form. Many combine a horizontal, portfolio-based structure for day-to-day asset management with vertically specialised teams for particular high-complexity or infrequent task types such as major acquisitions, or large redevelopment projects.
+
+### Property Manager
+
+The property manager focuses on managing individual buildings on a day-to-day basis. As mentioned earlier, core property management functions include rent collection and credit control, service charge budgeting and collection, procurement of a wide range of service providers (maintenance, mechanical and electrical servicing, repairs, cleaning, security, landscaping, concierge, waste management, energy management and other utilities), managing licences (to alter, surrender, assign, or sublet), tenant liaison and communication, inspection, monitoring and enforcement, client liaison and reporting, insurance, dilapidations, and management of guarantees and deposits. Property managers are frequently, although not always, third-party specialists engaged by the asset manager, a point developed further in the chapter on outsourcing issues.
+
+### Facilities Manager
+
+The facilities manager is responsible for the physical management of the building itself. This role tends to involve more reactive task management, responding to maintenance issues, health and safety concerns, and building systems failures, as well as the ongoing delivery of both "soft" facilities management services (such as cleaning, security, concierge, and reception) and "hard" facilities management services (such as mechanical, electrical, and structural maintenance).
+
+### Specialist and Supporting Functions
+
+Beyond these four core roles, the delivery of real estate operational management typically also draws on a range of specialist functions and external advisers, including investment and leasing brokerage, rent review and lease renewal negotiation, independent valuation, health and safety assessment, sustainability advice, fire safety compliance, local real estate taxation advice, supporting legal services, accounting and treasury services, and research. The multi-asset investment management firms that dominate institutional real estate investment in the UK act, in large part, as procurers and coordinators of this wider supply chain of specialist service providers (McAllister, 2020).
+
+It is important to recognise that this four-tier hierarchical model, fund, asset, property, and facilities management, is a useful analytical simplification rather than a precise description of practice in every organisation. Read (2017) cautions that these functions can be delegated to different parties in different ways depending on a firm's structure, culture, and strategic objectives. Some individuals holding "asset manager" titles undertake the full range of asset management activities with considerable autonomy, while others have much narrower job descriptions and far less discretion. Other commentators, including Fields (2015), have pointed to increasing blurring between the roles of asset managers and property managers in practice. As the chapter on outsourcing issues discusses, the boundaries between these roles, and the question of which are delivered in-house versus outsourced, are themselves subject to ongoing change.
+
+A potentially useful caveat or warning is that the labels used to describe real estate management functions vary across organisations, sectors and markets. The distinctions between fund, asset, property and facilities management are useful for understanding the allocation of responsibilities, but the titles are often used inconsistently. Not all buildings have a dedicated facilities manager acting on behalf of the owner. In smaller portfolios or less management-intensive assets, facilities management responsibilities may be undertaken by the property manager or outsourced directly to specialist contractors. Similarly, responsibilities that sit within asset management in one organisation may be undertaken by property managers or investment managers in another.
+
+### Principal-Agent Issues in Real Estate Management
+
+The four-tier structure is, in effect, a chain of delegation. The ultimate beneficiaries of the capital invested, for example the members of a pension scheme, delegate authority to a fund manager. The fund manager delegates asset-level execution to an asset manager. The asset manager delegates day-to-day building management to a property manager. The property manager, in turn, engages contractors, agents, and other specialist providers to deliver individual tasks. At each link in this chain, a principal (the party delegating) relies on an agent (the party delivering) to act in the principal's interest, typically under conditions where the agent has better information about the asset or the task than the principal does.
+
+This structure creates classic principal-agent problems throughout real estate operational management. A fund manager cannot directly observe everything an asset manager does at the property level, and must rely on reporting, KPIs, and periodic reviews to assess performance, creating scope for effort or attention to fall short of what full information would justify. An asset manager depends heavily on a property manager's own reporting to assess how well a building is actually being run, creating an information asymmetry that a poorly performing property manager could, in principle, exploit. A leasing agent remunerated primarily by commission on completed transactions may be incentivised to close a deal quickly rather than to hold out for the best available terms for the landlord. A contractor engaged on a cost-plus basis may have limited incentive to control costs, compared with one engaged on a fixed-price basis.
+
+These principal-agent issues are not a peripheral technical detail. They are a central reason why oversight mechanisms, performance reporting, fee structures, and governance arrangements matter so much throughout real estate management, and why "who delivers a task" is rarely a purely technical question of capability, but also a question of how well incentives can be aligned and monitored. This theme recurs at several points later in this primer and is examined in particular depth in the chapter on outsourcing issues, where the choice between hierarchical (in-house), market-based (outsourced), and hybrid governance arrangements is analysed explicitly in terms of how well each arrangement manages these underlying agency problems.
+
+## Core Tasks and Functions in Closer Detail
+
+Building on the roles introduced earlier, it is helpful to examine the underlying tasks in more granular, functional terms, since day-to-day operational management activity does not always map neatly onto a single job title. Two things are worth watching for in what follows, namely how each cluster of tasks typically bundles into the fund, asset, property, or facilities management tiers, and where specialists are typically brought in to deliver a particular task within that cluster.
+
+-   **Operational expenditure tasks** include rent collection and credit control, ongoing maintenance and repair, service provision (the range of soft and hard services described above), and risk assessment and health and safety management. These are the recurring, income-protecting tasks that keep a building functioning and compliant on an ongoing basis, and they bundle mainly into property and facilities management, although technical compliance tasks such as fire risk assessments or asbestos surveys are routinely passed to specialist consultants and contractors.
+
+-   **Capital expenditure tasks** include redevelopment, refurbishment, and replacement of building elements or systems. These are typically discretionary, planned interventions aimed at protecting or enhancing asset value and marketability over the medium to long term, rather than routine maintenance, and responsibility for them bundles mainly into asset management, with delivery frequently handed to specialist project managers, building surveyors, architects, and contractors.
+
+-   **Lease event tasks** include rent reviews, surrenders, terminations, renewals, lease improvements, assignments and sublettings, alterations, managing voids, new lettings, and, where necessary, managing tenant failure or insolvency. These tasks are episodic rather than continuous, but they can have a significant impact on income security and asset value, and they bundle across both asset and property management, typically requiring close coordination between the two, together with specialist leasing agents, surveyors, and legal advisers for the more technical steps.
+
+-   **Revenue and service-related tasks** include negotiating and managing commission fees, delivering facilities management, providing concierge services, pursuing revenue generation opportunities (for example through ancillary income streams), managing relocations, coordinating fit-out works, and managing utilities. Most of these sit with property and facilities management day to day, although specialist agents are commonly engaged for ancillary income and commission-based work.
+
+-   Finally, **investment performance measurement tasks**, monitoring returns and risk at the asset and portfolio level, cut across all of the above. Unlike the other four categories, these tasks are not concentrated in a single tier. Every level contributes performance data, which is then consolidated and reported back up the fund-asset-property hierarchy described previously, often drawing on specialist performance measurement and valuation expertise along the way.
+
+Taken together, these tasks illustrate that real estate operational management is not a single, homogeneous activity but a broad bundle of distinct, if interconnected, functions requiring diverse skills, financial, legal, technical, commercial, and interpersonal.
+
+Two organising ideas help make sense of how this bundle is actually delivered. The first is bundling by tier. As the categories above suggest, task clusters map, in a general way, onto the fund, asset, property, and facilities management roles, with strategic and portfolio-level tasks bundled into fund management, value-adding and capital decisions bundled into asset management, and the recurring, building-level work of rent collection, service delivery, and compliance bundled into property and facilities management. This bundling is a convenience, not a rigid rule, and, as noted throughout this chapter, the boundaries between tiers vary across organisations and are becoming increasingly blurred.
+
+The second is the use of specialists. Within, and often across, these tiers, particular tasks are routinely handed to specialist providers rather than performed by the fund, asset, property, or facilities manager directly. Valuers, building surveyors, solicitors, leasing agents, and health and safety consultants each bring technical knowledge that few generalist managers hold in-house, and coordinating this network of specialists is itself a core part of the asset manager's role.
+
+This diversity of required skill sets is itself one of the central organisational challenges explored throughout this primer. Very few individuals or teams can credibly hold deep expertise across the entire bundle, which is one reason why the allocation of tasks between in-house teams, external property managers, and other specialist providers tends to be such a persistent and evolving question in the industry. In practice, investors rarely allocate the entire bundle wholesale to one delivery model or another. It seems to be more common to see task-by-task or function-by-function blending, for example retaining leasing strategy and capex decisions in-house while outsourcing service charge administration, or using a specialist retail property manager for shopping centre assets while using a different provider, or an in-house team, for industrial assets in the same portfolio.
+
+## Operational Management and Investment Performance
+
+A recurring question for real estate investment organisations is how to conceive of operational management's contribution to investment performance. Is it best understood as a cost centre, to be minimised? A profit centre, capable of generating returns in its own right? A core organisational capability or competency? A potential source of competitive advantage or added value? A return enhancer? Or a risk reducer? In practice, most institutional investors would recognise elements of all these framings, and the emphasis placed on each is likely to vary depending on an investor's strategy, scale, and governance structure.
+
+It is useful to examine how each tier of the operational management hierarchy connects to investment performance.
+
+At the fund management level, investment performance is shaped by tactical and strategic asset allocation, stock selection, capital and income returns, capital structuring, and the chosen operating strategy and model, including, centrally for this primer, the extent to which asset, property, and facilities management functions are delivered internally or externally.
+
+At the asset management level, investment performance is shaped by the organisation's capacity to manage the property and facilities management supply chain effectively, its capacity to identify and execute value-add opportunities, and its capacity to source and execute acquisitions and disposals, all of which feed through into capital and income returns.
+
+At the property and facilities management level, investment performance is shaped by more operational metrics, namely the cost of service delivery, rent collected, tenant satisfaction, void costs, service charge collection, and the quality of service provided, alongside the identification and execution of value-add opportunities at the building level. These operational metrics ultimately aggregate up into the capital and income returns that matter most directly to institutional investors.
+
+This layered view helps explain why the quality of operational management, not just headline investment strategy, can materially affect investment performance. As Geltner (2003) observed, operational management is a key determinant of real estate investment performance, yet it has historically received comparatively limited attention in the academic real estate literature relative to portfolio-level investment strategy and asset pricing. This primer, and this chapter in particular, treats operational management as a subject worthy of close and sustained analytical attention in its own right.
+
+It is worth pausing on the "cost versus value" framing introduced at the start of this section, because it is not just a semantic distinction and has real organisational consequences. An investor that conceives of operational management primarily as a cost to be minimised is more likely to favour standardised, heavily outsourced delivery models, judged principally on fee levels. An investor that conceives of operational management as a potential source of competitive advantage or added value is more likely to invest in retaining specialist in-house capability, even where this is more expensive than an outsourced alternative, on the basis that superior execution can generate returns that more than offset the additional cost.
+
+Neither position is inherently right or wrong, and few investors sit permanently at one extreme or the other. Most adopt a blended stance, treating some functions as commodity costs to be minimised while treating others, often those judged to offer the greatest scope for differentiated performance, as capabilities worth investing in directly. The appropriate balance depends on an investor's strategy, the management intensity of its assets, and the extent to which it believes operational execution is a genuine source of differentiated performance in its target sectors. This tension between cost minimisation and value creation runs throughout the primer and is examined explicitly in the context of outsourcing decisions in the chapter on outsourcing issues, and in the context of value-add and opportunistic strategies in the chapter on active asset management.
+
+## Management Intensity and How Assets Differ
+
+As discussed above, real estate assets are highly heterogeneous, and this heterogeneity translates directly into differences in the intensity of management input required. Several asset characteristics combine to determine an asset's management intensity, as set out below.
+
+-   **Lease structures** matter because assets let on long, full-repairing-and-insuring (FRI) leases to a single, financially strong tenant typically require far less management intervention than assets let on short leases, or with break options, to multiple tenants of varying covenant strength.
+-   **Building type** matters because different building types (offices, shopping centres, warehouses, residential blocks) carry inherently different management requirements, reflecting differences in physical complexity, service provision, and occupier interaction.
+-   **Building services and structures** matter because more complex mechanical, electrical, and structural systems generally require more intensive, more technically specialist ongoing management.
+-   **Tenant base and number of tenants** matter because a single-let asset generates a very different management workload from a multi-let asset with dozens or hundreds of occupiers, particularly in terms of service charge administration, tenant liaison, and lease event management.
+-   **Building age** matters because older buildings often require more intensive maintenance and repair management, and may carry greater risk of unforeseen capital expenditure, than newer stock.
+
+Lease structure also deserves close attention, because it does more than simply describe income security. It directly allocates responsibility for the physical condition of the building, which is one of the single biggest determinants of management intensity. Under a full-repairing-and-insuring lease, the tenant bears responsibility for maintaining and, ultimately, handing back the premises in good repair, with the landlord's interests protected through dilapidations provisions enforceable at lease expiry or earlier lease events. Under an internal repairing lease, by contrast, the tenant is typically responsible only for the interior of the demised space, while the landlord retains responsibility for the structure, exterior, and common parts, directly increasing the asset manager's and property manager's ongoing repair and maintenance workload, and their exposure to unplanned capital expenditure.
+
+In a multi-let building, responsibility for shared plant, structure, and common areas typically falls to the landlord regardless of individual lease terms, recovered where possible through the service charge, which is itself a significant and technically demanding area of property management activity. The allocation of repairing responsibility therefore has to be actively monitored over the life of a lease, since a landlord who is contractually entitled to pass repairing obligations to a tenant, but who does not enforce that entitlement through inspection and dilapidations management, may still end up bearing much of the practical management burden.
+
+These factors interact with one another in practice. A large, multi-let, ageing shopping centre with complex building services represents a very different, and typically far more management-intensive, proposition than a modern, single-let logistics warehouse on a long lease. Understanding this variation in management intensity is essential for making sensible organisational decisions about how operational management should be resourced and delivered, a topic that connects directly to industry frameworks such as MSCI's risk classifications for real estate assets, and one that recurs throughout this primer, particularly in the chapters on outsourcing issues and active asset management.
+
+## Key Points
+
+-   Like other real assets, infrastructure being a close comparator, real estate assets require ongoing operational management. Their financial performance is not simply a function of capital markets, but of how well the physical asset is run.
+-   Real estate management roles and tasks have conventionally been segmented into four tiers, namely fund or portfolio management, asset management, property management, and facilities or building management, although in practice, the boundaries between these roles vary across organisations and are becoming increasingly blurred.
+-   Real estate investment organisations are highly heterogeneous, differing in scale, business model, investment vehicle or mandate, investment horizon, risk appetite, and governance structure, and these differences shape how they organise and deliver operational management.
+-   Both heterogeneity and change are central to this primer. Current arrangements for delivering real estate management reflect a settlement reached in the 1990s that now appears to be shifting again, a theme developed fully in the chapter on outsourcing issues.
+-   Multiple stakeholders, investors and landlords, real estate managers, and tenants and occupiers, are involved in, and affected by, the delivery of real estate management, with overlapping but not identical performance concerns. Occupiers, in particular, share more common ground with investors than is sometimes assumed, especially where they manage their own real estate.
+-   A wide range of distinct tasks, spanning operational expenditure, capital expenditure, lease events, revenue and service delivery, and investment performance measurement, sit within the broad bundle of real estate management activity. Many of these tasks demand deep, technical, and quite specialist knowledge that few individuals hold across the full range, which is a key reason why the bundle is typically split both across the fund, asset, property, and facilities management tiers, and out to external specialists.
+-   The chain of delegation running from ultimate capital providers through fund, asset, and property managers to contractors and agents creates recurring principal-agent problems, which help explain why oversight, reporting, and governance arrangements matter so much in this field.
+-   Organisational choices about how real estate management is delivered are rarely a clean either/or between in-house delivery and outsourcing. Blended and hybrid arrangements, including joint ventures and strategic alliances between investors, are increasingly common.
+-   The quality of real estate management can materially affect investment performance at both the asset and portfolio level.
+-   Real estate investment assets are themselves highly heterogeneous, reflected in differences in lease structure and repairing responsibility, building type, services, tenant base, and building age, and this drives significant variation in the management intensity required across a portfolio.
+
+**\
+
+**References**
+
+Bluerock (2024) *Specialty Real Estate: Emerging Opportunities as Multiple Subsectors Evolve*. Bluerock Library.
+
+Fields, T. (2015) Blurred lines, redefined. *Journal of Property Management*, 80(1), 42--47.
+
+Fuerst, F. (2009) *Managing Real Estate Investments: A Review of International Concepts and Definitions*. Real Estate & Planning Working Paper.
+
+Geltner, D. (2003) IRR-based property-level performance attribution. *Journal of Portfolio Management*, 29(5), 138--151.
+
+Hargreaves, P. (2024) Riches in the Niches: Real Estate Investors Need a Niche. *The Property Chronicle*.
+
+IPF Research Programme (2025) *The Size and Structure of the UK Property Market: End-2023 Update*. Research author: Nick Mansley, Cambridge Real Estate Centre. London: Investment Property Forum.
+
+McAllister, P. (2020) Creating operational alpha? Operating models for real estate management. *Property Management*, 38(4), 565--583.
+
+Read, D. (2017) *Real Estate Asset Management: A Process and a Profession*. Report for the Institute of Real Estate Management.
+
+RICS (2016a) *Real Estate Management*. RICS Professional Statement.
+
+RICS (2016b) *Real Estate Fund, Asset and Property Management: Investment Services*. RICS Professional Guidance.
+
+Williamson, O.E. (1985) *The Economic Institutions of Capitalism*. New York: Free Press.

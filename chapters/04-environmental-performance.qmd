@@ -1,0 +1,297 @@
+# Investment Real Estate Asset Management and Environmental Performance
+
+::: {.content-visible when-format="html"}
+![](../images/ch4/cover.png){.chapter-cover fig-alt="Cover page for Investment Real Estate Asset Management and Environmental Performance"}
+:::
+
+## Introduction
+
+The chapter on active asset management closes by suggesting that enhancing the environmental performance of a real estate asset can be understood as a specialised form of active asset management. Refurbishment, redevelopment, lease renegotiation, occupier engagement and changes to the service offer, the same categories of value-creating intervention examined before, apply just as readily to an asset's environmental performance as to its income or capital value.
+
+This chapter starts from the closing claim that improving environmental performance is often harder to do than to describe, not because the relevant technologies or management practices are not obvious or are contested, but because of the recurring set of obstacles, fragmented information, dispersed responsibility, capital constraints and misaligned incentives, that will already be recognisable from the chapter on active asset management.
+
+It is worth being explicit about how large the relevant range of knowledge actually is, because the quantity of it matters to the analysis as much as the organisational point does. A single decision, replacing a chiller, say, touches building services and fabric knowledge (What actually needs replacing? To what specification?), financial knowledge (What it costs and what return justifies it?), legal and regulatory knowledge (Whether MEES, an EPC obligation or SECR bears on it?), performance metrics and reporting knowledge (How any resulting financial/energy/carbon saving is measured, verified and disclosed?), and organisational knowledge (Who authorises it and who answers for it once it is done?).
+
+None of these may, on its own, be particularly difficult to overcome. Each is typically well understood by the relevant specialist. Taken together, across everything a real estate asset generates over its working life, they add up to more than any one person, or one chapter, can plausibly be expert in. The Better Buildings Partnership's own toolkits, treating green leases, responsible property management, metering and operational performance as separate, substantial resources in their own right, are a reasonable indication of how much specialist material sits behind "enhancing environmental performance".
+
+This chapter does not come close to covering it in depth and detail. Its aim is to equip a reader to recognise which kind of expertise a given problem calls for, and to coordinate it, the same function the chapter on active management established as the asset manager's core role, and this chapter also returns to.
+
+**Core Content**
+
+Having read this chapter, hopefully you should have a better understanding of:
+
+-   why enhancing the environmental performance of a real estate asset can be understood as a specialised form of active asset management.
+
+-   how the real estate sector's treatment of environmental risk has evolved, from a focus on contamination and liability toward a focus on climate change and sustainability, and, most recently, toward wider questions of resilience, wellbeing and social value.
+
+-   the principal stakeholders involved in real estate's environmental performance, and assess why real estate, asset and property managers are often underrepresented in academic accounts of this stakeholder landscape despite their operational centrality.
+
+-   the empirical evidence linking environmental performance to rents, prices, operating costs and investment returns, and explain why this evidence is harder to interpret than it first appears.
+
+-   the categories of management intervention, capital, operational and organisational, available to enhance an asset's environmental performance.
+
+-   the barriers that limit environmental performance improvement in practice to the organisational barriers to active management introduced in the chapter on active asset management.
+
+-   the UK's Minimum Energy Efficiency Standards within a wider toolkit of policy instruments affecting fund, asset and property managers.
+
+## From Contamination to Climate
+
+Real estate has not always understood "environmental performance" to mean what it typically means today. Through the 1990s, the environmental issue that dominated real estate investment and management was land and building contamination, a legacy of the UK's industrial and manufacturing history and of a period in which environmental permitting and disposal practices were much less rigorous than they are now.
+
+A real estate asset manager confronting a potentially contaminated site or asset needed answers to a specific set of questions. Was the asset actually contaminated? Had a risk assessment been carried out? Who was responsible for remediation? Who would be liable for any damage caused to third parties? Exposure could arise from historic pollution, from current usage, or from liabilities an owner had unwittingly assumed under a warranty or indemnity given on acquisition.
+
+The statutory position in England and Wales does not treat the mere presence of contaminants as sufficient to trigger liability. Contaminated land, in the legal sense, additionally requires an assessment of whether the contamination is causing, or presents a [significant possibility of causing, harm]{.underline}, or is [polluting controlled waters]{.underline}, and of who, among the range of parties that may have had some connection with the site, counts as the [appropriate person]{.underline}. Broadly, this is whoever [knowingly permitted]{.underline} the contaminating substances to be present.
+
+For an asset manager, the practical response to this risk was to establish whether a tenant could realistically absorb potential remediation costs (that might become the owner's liability), watching for early signals of 'contaminating' tenant financial distress, negotiating appropriate lease clauses to control contamination risk, and, in some cases, arranging environmental impairment liability insurance. Much of this activity sits squarely within operational expenditure and statutory compliance tasks, the recurring obligations of ownership, rather than within the discretionary, value-creating interventions involved in active management. But identifying and managing contamination risk, deciding whether and how to remediate, and negotiating who bears the resulting cost, can equally shade into active management proper, particularly where remediation is bundled with redevelopment.
+
+From the 2000s, the emphasis shifted. Global warming, carbon emissions and energy efficiency became the dominant environmental concerns, and with that shift came an evolving reorientation of the relationship between real estate service providers, brokers, valuers, facilities and asset managers, researchers, and their clients. Drawing loosely on the corporate responsibility literature, one useful way of tracking this evolution distinguishes different stages of "issue maturity".
+
+-   In a latent stage, an issue is championed by activists on a relatively weak evidence base and is largely ignored by the business community. Other than contamination risk, this broadly describes environmental performance in real estate through the 1990s.
+
+-   In an emerging stage, political and media attention increases. The evidence base strengthens but remains contested, and businesses begin experimenting with how to respond. This fits the 2000s reasonably well.
+
+-   In a consolidating stage, roughly from the 2010s to the present, a body of specialist practice and dedicated professionals emerges, sector-wide voluntary initiatives multiply, and the scope of regulation increases.
+
+-   In a fourth, institutionalised stage, legislation and business norms become genuinely established and embedded practice becomes simply part of what a business-excellence model looks like.
+
+Compared to two decades ago, a striking proportion of new commercial real estate stock is now voluntarily certified. Certification and benchmarking bodies are well established. The measurement and management of energy and carbon has improved considerably. Sustainability reporting is embedded in corporate reporting by real estate businesses. A wide range of industry associations, regulators and professional bodies now engage actively with the issue.
+
+Whether real estate's environmental agenda has now reached this institutionalised stage, or whether what comes next looks more like a consolidation of existing initiatives, "winners" governing and "losers" withering, or, alternatively, a backlash driven by ESG scepticism and a renewed emphasis on financial materiality, is a question this chapter returns to.
+
+## Stakeholders, Certification and the Real Estate Life Cycle
+
+A frequently reproduced diagram of the real estate sustainability landscape, developed by Lorenz and Lützkendorf (2008), mapped a dense web of stakeholders around a sustainable building including users, investors, valuers and advisers, designers and constructors, developers, assessors and certifiers researchers, lenders, insurers, and policy makers.
+
+It is a useful map of who cares about a building's environmental performance and why. It is also notable for what it omits. Real estate asset and property managers, the people who operate a building day to day and who are principally responsible for translating intentions into realised performance, did not appear anywhere on it as a distinct category. The profession that does much of the operational work of enhancing environmental performance was omitted.
+
+Real estate's environmental credentials are now organised and communicated through an extensive set of certification and benchmarking schemes.
+
+-   Some of these credentials are mandatory. Under the Energy Performance of Buildings Regulations, an EPC must be commissioned by an accredited assessor before a building is completed, marketed for sale, or marketed to let, and the resulting A-to-G rating must be disclosed to a prospective buyer. Variations of the EPC are mandatory in the European Union.
+
+> In the UK, a second, less common policy instrument, the Display Energy Certificate, works differently. It applies to larger public buildings, is based on actual energy consumption rather than a standard design assessment, and for buildings over 1,000 square metres must be renewed and displayed annually rather than once a decade. That distinction between a design-based asset rating versus an operational rating recalculated every year, is at the centre of the debate about policy improvement in energy labelling (see McAllister and Nase, 2023).
+
+-   Voluntary design and construction-stage schemes such as BREEAM in the UK, LEED in the United States, DGNB in Germany, CASBEE in Japan, HQE in France and Green Star in several other markets, together with residential and mixed schemes such as Minergie, assess the sustainability credentials of a building at the point it is built or substantially refurbished.
+
+-   Operational schemes, most prominently GRESB at the portfolio and fund level and the Carbon Risk Real Estate Monitor (CRREM), which benchmarks an asset's decarbonisation trajectory against the pathway required to meet the Paris Agreement targets, assess performance on an ongoing, typically annually, basis.
+
+-   Management-system standards such as ISO 14001 certify the processes an organisation has in place to manage its environmental impact, rather than the performance of any single asset.
+
+Understanding which environmental certification scheme measures what, a design intention, an as-built outcome, or an ongoing operational performance, matters a great deal in practice, not least because, as discussed below, the gap between a building's designed and its actual environmental performance can be substantial.
+
+## Doing Well by Doing 'Good'? The Evidence on Environmental and Financial Performance
+
+Professionals involved in real estate management routinely hear claims that sustainability \"adds value\". Before considering how environmental performance can be enhanced, it is worth asking what the evidence actually says. The transmission mechanisms through which superior environmental performance is supposed to translate into superior financial/investment performance can be mapped fairly easily.
+
+Better environmental performance is said to increase lettability, improve occupier productivity, reduce void costs and lower operating expenditure which should increase tenant demand and rental income. It is claimed to reduce risk premia, strengthen branding, and increase investor demand and liquidity which should enhance capital value. Improved environmental performance would be expected to future-proof, reduce depreciation and regulatory risk, feeding into value through both channels. Set out this way, the causal chain looks plausible and powerful.
+
+In practice, as the same body of research sometimes notes, it is considerably easier to identify these channels than to quantify their effects. A large research literature has grown up to try to address the relationship between environmental and financial performance. However, the list of specific questions can be lengthy. What are the effects on investor returns (income and capital returns separately), vacancy rates and void costs, management costs and operating expenses, rental growth and depreciation, lease incentives and time-on-market, and, from the occupier's side, reputation, cost savings and productivity? On the development side, parallel question ask what "green" buildings actually cost to build and what the resulting cost-benefit trade-off looks like? The evidence base addressing these quite numerous questions remains quite thin, partial, particular and unstable.
+
+Part of the difficulty is that environmental performance is only one of many, often interlinked, determinants of both value and operating costs, sitting alongside location, market conditions, occupancy, specification, tenant and lease quality, age, and the quality of management itself. It may be a comparatively minor determinant relative to these other factors, and even where statistical methods exist to try to isolate unique contribution of a sustainability variable, data limitations and modelling choices make this a difficult empirical problem. With that caveat firmly in place, three strands of evidence are worth examining in turn: evidence on rents and prices, evidence on operating costs, and evidence from the listed real estate sector.
+
+***Rents and Sale Prices***
+
+The evidence on rents and prices is the most extensive and the most consistent. Globally, dozens of published studies since 2008 have investigated the relationship between price and environmental certification across residential and commercial assets in a range of markets, and the large majority find a positive relationship i.e., better environmental performance is associated with higher rents and sale prices. A frequently cited UK study, Chegut, Eichholtz and Kok (2014), examined BREEAM-rated London offices over the 2000--09 period, comparing a sample of certified buildings against a much larger set of uncertified comparators. The paper documents that the expanding local supply of green buildings had a positive effect on average neighbourhood rents and prices, but that each additional certified building in a given submarket reduced the marginal rental and price premium attached to certification itself. This provided evidence, in other words, of a first-mover advantage that erodes as certification becomes the norm rather than the exception, a complication for anyone trying to draw a straight line from 'getting BREEAM certified' to 'getting a 25 per cent rental premium' a decade or more after certification became commonplace.
+
+***Running Costs***
+
+The evidence on operating costs is thinner, less consistent, and drawn almost entirely from the United States. Most American studies find a negative relationship between energy and utility costs and environmental certification, but a puzzle has emerged around Energy Star-labelled buildings specifically. Several studies, in an echo of the energy performance gap already noted below, have found that certified buildings display higher, not lower, measured operating expenses than their design-driven rating would predict. Devine and Kok (2015), drawing on ten years of data covering 148 Canadian and 143 US office buildings, found that certified buildings had a higher probability of lease renewal, offered lower tenant incentives, and reported higher tenant satisfaction. They also found that eco-certified buildings can still use more energy per square foot than uncertified comparators!
+
+Lease structure also appears to matter a great deal. Reichardt (2014) found that operating expenses were around 10 to 11 per cent lower in eco-certified buildings let on net leases, where the tenant bears the operating cost directly. This pattern is consistent with tenants managing space more carefully when they, rather than the landlord, bear the cost of energy. From the UK, evidence is scarcer still. Fuerst, Van de Wetering and Wyatt (2013), examining 417 UK offices, found no significant relationship between EPC rating and service charge suggesting that buildings with better energy efficiency ratings did not have lower energy bills and, consequently, lower service charges.
+
+***Portfolio Benchmarking***
+
+Evidence from the listed sector complicates the picture further, in an informative way. Fuerst (2015), analysing GRESB ratings for 442 REITs across North America, Asia and Europe, found no significant relationship between a REIT's GRESB performance and its unadjusted total returns. He did find a significant positive relationship with risk-adjusted returns and with return on assets and return on equity. Eichholtz, Kok and Yonder (2012), examining the share of LEED- and Energy Star-certified assets held by US REITs between 2000 and 2011, similarly found that portfolio "greenness" was positively related to operating performance, return on assets, return on equity, and funds from operations as a share of total revenue, but found no significant relationship with abnormal stock returns.
+
+Taken together, these two studies suggest something more specific than "sustainability pays". Operational benefits at the building level appear to show up reliably in operating metrics, but efficient stock markets may already be pricing greener portfolios correctly, so that the greenness itself generates no additional, abnormal return once everything else is accounted for. Basically, a REIT may not generate an excess investment return simply by owning green buildings because the market has typically already factored it into the price.
+
+**There is, however, a pervasive problem underlying most of this evidence. Academic and practitioner research on environmental and financial performance is, by its nature, backward-looking. It is typically based on a sample of transactions, valuations or accounts that have already happened, usually many years before the paper reporting them is published. The lag between a study\'s data period and its eventual publication is often substantial as well, several years at minimum. It is sample-specific. A given study\'s estimate is based upon a particular set of buildings, in a particular geography, over a particular period. It is averaged. A regression coefficient reports a mean effect across that sample - the \"average treatment effect\" of certification or higher energy efficiency, not the effect for any specific building within it.**
+
+An asset manager\'s actual decision problem is not like this. It often concerns one specific building or a specific portfolio, not a sample average. It requires a judgement about the future, typically the period over which a capital commitment will be made (and generate a return). It has to be made under whatever market conditions actually prevail at the time in a particular location - energy prices, occupier demand, the local supply of competing 'green' stock. None of this makes the evidence reviewed above useless - an estimated, historic, average effect is still clearly better information than no information at all. However, good brokers should be well-informed about the preferences of tenants and investors and their willingness to pay. But it does mean a published (in academic papers) price premium, or an estimated operating cost saving, is better viewed as starting point for a specific decision than as a number to be looked up and applied.
+
+## 'Green' Management in Practice
+
+Where environmental considerations arise, and what form they take, also varies systematically across the stages of a real estate asset's life. This connects directly to the recurring set-up, stabilisation and strengthening life cycle used to organise active management generally, although the actors involved and the specific sustainability-relevant questions differ by stage.
+
+-   At the investment stage, fund managers, asset managers, property managers, contractors, brokers and appraisers will tend to be focused on leasing, selling, snagging, fitting out, marketing, and negotiating the service contracts and procurement arrangements a building will need once let, activities with a direct bearing on the building's eventual energy and water consumption, waste generation and journey generation.
+
+-   At the occupation stage, occupiers, corporate real estate managers, facilities managers, contractors and business managers manage letting, service procurement, rent collection, maintenance, repairs and replacement, rent reviews, tenant failure, assignments and dilapidations, the everyday territory classified as operational expenditure, but with environmental performance now a recurring consideration within it.
+
+-   At the refurbishment or redevelopment stage, investors, fund managers, asset managers and contractors confront lease management, regulatory approval, feasibility, demolition/refurbishment, and design and construction decisions in which environmental specification is now central.
+
+Across every stage, the same underlying questions recur. Which sustainability factors matter and to whom? Who benefits? Who pays? Who advises? Who sets policy? Who is responsible for compliance? Environmental performance is not just designed into buildings but is also produced through their operation.
+
+If the discussion above established that improving environmental performance can have financial consequences, the magnitude and incidence of those effects are harder to establish than commonly assumed. This section asks what an asset or property manager can actually do to improve environmental performance.
+
+"Green" management interventions fall into three broad categories, which map closely onto the operational expenditure and capital expenditure distinction introduced in other chapters.
+
+-   The first is modifying the building itself. This can involve capital expenditure and retrofit, replacing plant, upgrading insulation and glazing, or installing more efficient lighting and controls. It is the direct analogue of the "changing the building" lever discussed in the active management chapter.
+
+-   The second is modifying how the building is operated. This can involve adjusting the timing and coverage of heating, air-conditioning, escalators and lighting to match actual occupancy patterns rather than running services on a fixed schedule regardless of demand, together with more environmentally conscious procurement of materials and service providers.
+
+-   The third, and in practice frequently the hardest, is modifying organisational and occupier behaviour. It can be hardest because it depends on stakeholders over whom the asset manager may have limited direct authority.
+
+At the level of policy and process, an organisation typically needs a strategy, procedures, and a hierarchy of targets, long-term goals cascading into fund-level objectives and annual targets, which in turn cascade into individual asset sustainability plans and annual action plans, EPC and risk management. A monitoring and reporting function (quarterly sustainability reports, supply chain reporting, external benchmarking and annual reporting) can then attempt to close the loop between what was planned and what actually happened.
+
+At the level of concrete action, this translates into emissions reduction measures, ISO 14001 certification, green leases, tenant liaison, community engagement, capital works aimed at specific sustainability targets such as BREEAM or SKA ratings, tenant fit-out guides, licences to alter, and a range of communication activities: industry engagement, staff training, supply chain seminars and case studies.
+
+A broader observation about how capital expenditure actually sits within an organisation is that much of what looks, from the outside, like an "environmental enhancement project" may be indistinguishable from a standard cyclical capital expenditure process involving a major repair, a refurbishment, a plant replacement, or a spatial reconfiguration that would very likely have been undertaken anyway for operational, financial or purely commercial reasons.
+
+The same works can, quite legitimately, be framed and communicated as an environmental enhancement, reflecting both their sustainability benefit and the increasing strategic value of being seen to deliver one. This is a reminder that, as the chapter on active management argued more generally, active asset management and environmental performance improvement are not two different activities running in parallel, but very often the same activity viewed through two different lenses.
+
+Leases sit at the point where the difference in interests between landlords and tenants are actually negotiated. Nearly two decades ago, Hinnells et al.\'s (2008) study showed how UK commercial leases were beginning to build environmental obligations into conventional leases. Later work by Janda et al. (2016) framed green leasing as a form of \"middle-out\" governance negotiated in the middle, between landlord and tenant, with industry bodies such as the Better Buildings Partnership acting as an influence on what a \"reasonable\" green lease actually contains.
+
+In practice, this can happen clause by clause. The Better Buildings Partnership\'s Green Lease Toolkit organises its drafting around a \"shades of green\" structure, in which light, medium and dark green versions of the same clause impose progressively stronger obligations. A cooperation clause, for instance, might in its light-green form commit the parties to little beyond sharing energy consumption data. In its medium-green form, it adds a duty to cooperate on efficiency works, so long as doing so does not impose an unreasonable economic burden, plus a mutual obligation to consider proposals the other party raises. In its dark-green form, it becomes an explicit obligation to cooperate in good faith toward a stated percentage reduction in emissions each year, although even here the obligation could be to cooperate and engage rather than a guaranteed legal commitment to hit the number (Better Buildings Partnership, 2026).
+
+An alterations clause shows a similar progression from the other direction, governing how much control a landlord retains over a tenant\'s fit-out. A light-green version leaves the tenant\'s normal consent rights largely untouched. A medium-green version allows the landlord to require environmental improvement works, but only where the tenant cannot reasonably dispute that the works will improve performance. A dark-green version removes that consent requirement altogether.
+
+## Barriers to Environmental Performance Improvement
+
+If environmental performance improvement is a specialised form of active management, we would expect many of the barriers described in the chapter on active management to reappear here. That is broadly what we observe. Given a reasonably clear technical and financial case, and a well-understood set of interventions, why is progress on environmental performance not simply a matter of asset managers getting on with it? A recurring list of barriers has been identified in the literature.
+
+-   Direct and hidden costs.
+
+-   Imperfect information and low awareness.
+
+-   Inertia and other behavioural obstacles to change.
+
+-   Discount rates and risk aversion that discount future savings too heavily against upfront cost.
+
+-   Misaligned or split incentives, where the party who would pay for an improvement is not the party who would benefit from it.
+
+-   Skills shortages.
+
+-   Poor operation of building services combined with weak technical knowledge.
+
+-   Dispersed authority where no single person or role has both the information and the mandate needed to act.
+
+-   Landlord and tenant lease issues providing veto points for interventions.
+
+-   Rebound effects where efficiency gains are partly offset by increased consumption once costs fall.
+
+-   Pre-bound effects where actual pre-retrofit consumption turns out to have been lower than assumed, reducing the apparent savings from a subsequent upgrade.
+
+-   Policy instability, of exactly the kind MEES has displayed since 2020.
+
+-   A thin evidence base on economic returns, the subject of the section above.
+
+Readers of the chapters on outsourcing and active management will recognise most of this list.
+
+Fragmented information and dispersed responsibility, discussed there in the specific context of outsourced property management, reappear here as imperfect information and dispersed authority.
+
+Misaligned incentives appear in both chapters in essentially identical form. A property manager with weak incentives to identify or escalate a value-adding opportunity is not meaningfully different from a property manager, or indeed a tenant, with weak incentives to invest in or report on energy performance. A landlord who cannot capture the benefit of an efficiency investment made on a tenant's behalf faces the same split-incentive problem as an owner trying to divide the costs and benefits of active management across a supply chain.
+
+Resource constraints and the economics of managerial attention, which the chapter on active management used to explain why smaller active management opportunities can go unpursued even when they are individually profitable, apply with equal force to environmental performance, where individual measures are frequently small relative to the fixed cost of identifying, approving and implementing them.
+
+Several of the active management chapter's organisational barriers were themselves framed as specific instances of the principal-agent problems introduced in the chapter on key actors and tasks - the same framing applies here. In many ways, environmental performance improvement is not, organisationally speaking, a new problem. Rather, it is a familiar one, recurring in a new domain.
+
+One feature of the real estate context is worth adding to the active management chapter's account. Where a landlord invests in improving a building's environmental performance, the service charge provides a mechanism, admittedly an imperfect and sometimes contested one, for recovering at least part of that cost from the tenants who benefit from lower running costs and improved comfort.
+
+British Land has stated publicly that it expects the total cost of bringing its standing portfolio up to an EPC A or B rating to be in the region of £100 million, roughly two-thirds of which it expects to recover through the service charge. Having spent £18 million to date, it reports having recovered 63 per cent of that amount from tenants through the service charge (British Land, n.d.). That a large, sophisticated owner still expects to bear a third of this cost directly, and is prepared to say so publicly, is itself a useful corrective to any assumption that the service charge fully resolves the split-incentive problem. It mitigates the problem rather than eliminating it.
+
+It is also worth highlighting further the potential degree of dispersed authority and fragmented responsibility. Knowledge and expertise about, responsibility for and authority to initiate improvements are typically fragmented across roles in a way that can make any single point of authority or accountability hard to identify. Corporate policy, objectives, action plans, leasing decisions, funding and new-build specification sit with one part of an organisation. Fit-out designers influence what actually gets built into a tenant's space. Maintenance contractors, cleaners and security staff influence day-to-day operational practice, switch-off routines, cleaning schedules and materials usage. A building management system contractor sits somewhere in between, responsible for meter readings, exception reporting, and the commissioning and balancing of plant that can easily be disrupted by an unrelated capital project. Each of these parties holds a piece of the information or the authority needed to improve environmental performance.
+
+The Better Buildings Partnership and Managing Agents Partnership's own guidance for the sector makes this point directly - the decision to pursue a given certification or rating scheme is typically instructed by the asset manager, with the property manager coordinating delivery and the facilities manager providing the operational input needed to achieve it (Better Buildings Partnership, 2026). The asset manager has both the incentive, being the role whose performance is ultimately judged against the asset's value, and the position, sitting above the individual specialisms, to co-ordinate.
+
+The Responsible Property Management Toolkit, a joint BBP and Managing Agents Partnership resource built specifically for asset, property and facilities managers, exists largely to make this coordinating role easier to discharge, setting out guidance across thirteen sustainability topics precisely because clarifying who is responsible for what is, on its own, a meaningful part of the solution.
+
+## Policy and Regulation 
+
+There is a long list of policy instruments that have been used to regulate and incentivise real estate owners and occupiers to improve the environmental performance of their real estate assets. Some are widely embedded across the sector. For instance, the EPC regime, including the DEC as its operational counterpart for public buildings, is now fairly well-understood. For relatively large firms, the Streamlined Energy and Carbon Reporting (SECR) requires quoted companies and large unquoted companies or LLPs --- broadly, those meeting at least two of a £54 million turnover threshold, an £27 million balance sheet threshold, or 250 employees --- to disclose UK energy use and Scope 1 and 2 emissions in their Directors\' Report.
+
+A live example illustrates the point. Since April 2018, English and Welsh landlords have been barred from granting new leases on commercial property rated F or G on its Energy Performance Certificate (EPC). Since 2023, that prohibition has extended to continuing an existing lease on such a property. These Minimum Energy Efficiency Standards, MEES, have been a moving target for the better part of a decade. A 2020 White Paper proposed tightening the minimum to a B rating by 2030; a 2021 consultation proposed getting there via an interim C rating from 2027; in November 2023 the government rowed back from that interim milestone; and, most recently, an interim response published in June 2026 confirmed that commercial buildings above 1,000 square metres will need to reach a B rating by 2031, with smaller buildings remaining subject to the existing E threshold, and with the 2027 interim step dropped altogether.
+
+Some landlords, asset managers and their advisers have therefore spent some time planning around a regulatory target that keeps moving. That instability is itself worth dwelling on. However, the focus here is not on technical uncertainty - insulation, glazing and controls are well understood. It is on the policy and organisational environment in which deciding on an action is the first part of the problem.
+
+The implementation of MEES in 2016 was preceded by a formal impact assessment setting out the government\'s own reasoning (Department for Energy and Climate Change, 2015), and that reasoning is a useful perspective on the environmental-performance agenda more broadly, because it works through some of the questions this chapter does. Why intervene at all? What happens to supply? What happens to prices? What actually has to change in the building? Who ends up paying?
+
+-   **Motivation.** The stated rationale for the policy was a standard piece of market-failure economics. Rented commercial space suffers from the split-incentive problem that the landlord typically bears the cost of an energy efficiency improvement, while the tenant captures most of the resulting benefit through lower bills. Alongside this sits the basic externality problem that the carbon emitted in heating, cooling and lighting a building is not priced into anyone\'s costs at all.
+
+-   **Supply.** Early assessments estimated that somewhere around a fifth of the non-domestic stock carried an F or G rating and would, absent action, either need upgrading or become unlettable (McAllister and Nase, 2019). In the event, the feared supply shock has not really been visible.
+
+-   **Price.** The relatively recent experience of the Netherlands\' offers some non-UK evidence of the potential effects of minimum energy performance standards on rents and capital values. A well-regarded research paper focussing on transaction price effects has found that prices of compliant (meet the minimum standard) assets increased substantially while their rental rates barely changed (Eichholtz, Kok and Sun, 2026). This would suggest that yields/cap rates were affected in this instance.
+
+-   **Building changes.** The UK government\'s own modelling estimated that there would be a fairly routine set of measures such as replacing older lightings, upgrading heating plant, improving the fabric through insulation and better glazing. Most of it is the same capital expenditure discussed in terms of \"changing the building\".
+
+-   **Costs.** Installation, financing, assessment and compliance costs fall mostly on landlords, while the benefits, lower bills, better comfort, accrue mostly to tenants --- exactly the split-incentive problem the regulations exist to correct.
+
+## Organising for Environmental Performance
+
+In practice, real estate investment managers resolve \"who in our organisation is actually responsible for measuring and improving sustainability\" in more than one way. Some centralise it by appointing a dedicated sustainability officer, or a small specialist team, who typically work across several portfolios. They may set policy, track performance against GRESB or other benchmarks targets, and deal with the ESG issues investors now routinely raise in due diligence. Others make sustainability part of each asset manager\'s individual remit treating environmental performance as another dimension of the asset plan that each asset manager is guided by alongside lease events and capital projects.
+
+Read and Sanderford (2018), interviewing 93 US real estate practitioners across lenders, REITs, private equity funds and third-party managers, found firms spread across this range rather than clustered around one dominant model, identifying corporate-driven, asset-manager-driven, property-manager-driven, consultant-driven and stand-alone approaches to improving sustainability at the asset level.
+
+Centralising the function does not remove the coordination problem set out above. If anything, it adds a further relationship to manage. A sustainability specialist may still depend on the asset manager to implement capital and lease decisions for a given building, to act on their recommendations. The asset manager may, in turn, still need the property and facilities managers to implement anything at building level. What a specialist function may be typically adding is expertise and consistency, one person or team tracking regulatory change and building institutional knowledge across the relevant business unit, rather than a substitute for the asset manager\'s coordinating role.
+
+Dedicated sustainability roles do appear to be more common in larger organisations, although the empirical evidence is limited. Survey evidence from Asia Pacific found that over four-fifths of sampled landlords and investors had established a designated sustainability role, with global fund managers considerably more likely than smaller landlords to staff it full-time (CBRE and USGBC, 2024), a pattern consistent with the fixed costs of building specialist expertise being easier to justify across a larger asset base.
+
+## Emerging Issues
+
+Several issues that were peripheral even a few years ago are now moving toward the centre of the environmental performance agenda.
+
+-   Wellbeing, formalised through schemes such as the WELL Building Standard, reflects growing tenant demand, for whom, as one piece of industry shorthand has it, "healthy is the new wealthy".
+
+-   Resilience, an asset or portfolio's capacity to withstand physical climate risk and continue operating through disruption, and disaster risk reduction has been moving from a specialist concern to a mainstream one.
+
+-   Social value, given a statutory basis in England and Wales by the Public Services (Social Value) Act 2012 and increasingly measured through frameworks such as the Social Value Portal, asks what a real estate asset contributes to its surrounding community rather than only to its investors and occupiers.
+
+-   Embedded carbon, the emissions associated with a building's materials and construction rather than its ongoing operation, is moving from a niche technical measure toward a mainstream consideration in refurbishment and renovation. It is connected to a wider circular economy agenda about reusing rather than demolishing and rebuilding.
+
+To some extent, this broadening of the scope of sustainability may represent a natural next stage in the issue-maturity progression sketched earlier. It is an additional enhancement stage in which existing initiatives are rationalised, stronger organisations continue to strengthen their capabilities, and the issue gradually becomes less of a source of competitive differentiation as baseline expectations rise.
+
+Real estate's environmental performance agenda remains a wide-ranging, contested and still-evolving subject, that stakeholder awareness of it, across owners, occupiers, investors, managers, advisers, contractors and service providers, has increased substantially over the past three decades, and that its content has shifted from a near-exclusive concern with contamination in the 1990s, through a sustainability agenda that dominated for the two decades that followed, toward a broader and still-unsettled mix of resilience, social impact and wellbeing considerations today. However, we also observe the beginnings of a backlash, ESG scepticism, tightening regulatory scrutiny of sustainability claims, and a "materiality movement" insisting that only financially material environmental factors deserve investor and management attention.
+
+**Key Points**
+
+-   Enhancing environmental performance may be best understood not as a distinct discipline but as active asset management applied with environmental outcomes specifically in mind.
+
+-   Real estate's environmental agenda has moved through at least two distinct eras: a 1990s preoccupation with contaminated land and third-party liability, and a sustainability agenda, covering climate change, carbon and energy efficiency, that has dominated since the 2000s.
+
+-   EPCs and Display Energy Certificates are legally required disclosure instruments, one design-based and decennial, one consumption-based and annual, and are conceptually distinct from the voluntary schemes, BREEAM, LEED, GRESB and the rest, that a landlord chooses to pursue.
+
+-   Environmental considerations arise differently, but repeatedly, at each stage of an asset's life, investment, occupation, and refurbishment or redevelopment, paralleling the set-up, stabilisation and strengthening cycle used previously to organise active management generally.
+
+-   A substantial literature links environmental certification to rental and price premia, particularly in the UK and US office markets, but the evidence on operating costs is thinner, US-dominated and puzzling in places (Devine and Kok, 2015; Reichardt, 2014), UK evidence on service charges found no effect (Fuerst, Van de Wetering and Wyatt, 2013), and listed-sector evidence suggested operational benefits without a corresponding abnormal stock return (Fuerst, 2015; Eichholtz, Kok and Yonder, 2012), implying that markets may already price much of this in.
+
+-   Green real estate management spans capital expenditure, operational changes, and organisational or behavioural change, mapping onto the opex/capex distinction, with the green lease functioning as a specific contractual tool for allocating the costs and benefits of the first two between landlord and tenant.
+
+-   The organisational barriers limiting environmental performance improvement, fragmented information, dispersed responsibility, misaligned incentives, resource constraints and principal-agent problems, are substantively the same barriers identified for active management generally, now recurring in a specific domain. The asset manager's position, coordinating specialists rather than replacing them, can be the practical mechanism by which the effects of dispersed responsibility and control get mitigated, although not necessarily eliminated.
+
+-   EPC disclosure, MEES and SECR are the compliance instruments an asset manager cannot avoid. A wider set of incentive-based instruments exists alongside them but does not carry the same immediate consequences.
+
+-   Real estate investment organisations resolve responsibility for sustainability differently, some centralising it in a specialist role, others leaving it embedded within each asset manager's remit. Evidence suggests firms are spread across this range rather than converging on one model.
+
+## References
+
+Better Buildings Partnership (2026) *Tools*. Available at: https://www.betterbuildingspartnership.co.uk/tools
+
+British Land (n.d.) *Our approach to EPCs*. Available at: <https://www.britishland.com/sustainability/environment/our-approach-to-epcs/>
+
+CBRE and USGBC (2024) *Asia Pacific Real Estate Chief Sustainability Officer Survey*. Available at: <https://www.cbre.com/insights/reports/asia-pacific-real-estate-chief-sustainability-officer-survey>
+
+Chegut, A., Eichholtz, P. and Kok, N. (2014) Supply, demand and the value of green buildings. *Urban Studies*, 51(1), 22--43.
+
+Department for Energy and Climate Change (2015) *Final Stage Impact Assessment for the Private Rented Sector Regulations*. https://www.legislation.gov.uk/ukia/2015/60/pdfs/ukia_20150060_en.pdf
+
+Devine, A. and Kok, N. (2015) Green certification and building performance: implications for tangibles and intangibles. *Journal of Portfolio Management*, 41(6), 151--163.
+
+Eichholtz, P., Kok, N. and Yonder, E. (2012) Portfolio greenness and the financial performance of REITs. *Journal of International Money and Finance*, 31(7), 1911--1929.
+
+Eichholtz, P., Kok, N. and Sun, X., 2026. The impact of minimum energy performance standards on the commercial real estate market. *Nature Communications*, *17*(1), p.4038.
+
+Fuerst, F. (2015) *The Financial Rewards of Sustainability: A Global Performance Study of Real Estate Investment Trusts*. SSRN Working Paper. Available at: https://ssrn.com/abstract=2619434
+
+Fuerst, F., Van de Wetering, J. and Wyatt, P. (2013) Is intrinsic energy efficiency reflected in the pricing of office leases? *Building Research & Information*, 41(4), 373--383.
+
+Hinnells, M., Bright, S., Langley, A., Woodford, L., Schiellerup, P. and Bosteels, T. (2008) The greening of commercial leases. *Journal of Property Investment & Finance*, 26(6), 541--551.
+
+Janda, K.B., Bright, S., Patrick, J., Wilkinson, S. and Dixon, T. (2016) The evolution of green leases: towards inter-organizational environmental governance. *Building Research and Information*, 44(5--6), 660--674.
+
+Lorenz, D. and Lützkendorf, T. (2008) Sustainability in property valuation: theory and practice. *Journal of Property Investment and Finance*, 26(6), 482--521.
+
+McAllister, P. and Nase, I. (2019) The impact of Minimum Energy Efficiency Standards: some evidence from the London office market. *Energy Policy*, 132, 714--722
+
+McAllister, P. and Nase, I. (2023) Minimum energy efficiency standards in the commercial real estate sector: a critical review of policy regimes. *Journal of Cleaner Production*, 393, 136342.
+
+Read, D.C. and Sanderford, A.R. (2018) Sustaining sustainability in large real estate investment management firms. *Journal of Real Estate Portfolio Management*, 24(1), 19--33.
+
+Reichardt, A. (2014) Operating expenses and the rent premium of Energy Star and LEED certified buildings in the Central and Eastern U.S. *Journal of Real Estate Finance and Economics*, 49, 413--433.

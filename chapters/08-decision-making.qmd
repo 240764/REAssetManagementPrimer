@@ -1,0 +1,501 @@
+# Decision-Making in Corporate Real Estate Asset Management
+
+::: {.content-visible when-format="html"}
+![](../images/ch8/cover.png){.chapter-cover fig-alt="Cover page for Decision-Making in Corporate Real Estate Asset Management"}
+:::
+
+## Introduction: Why CRE Decision-Making Matters
+
+The central task of asset management of corporate real estate (CRE) is not managing buildings in isolation. It is making decisions about CRE to support the organisation's business objectives, it occupies the buildings to carry out its own operations, as distinct from property held as an investment. CRE is typically one of a firm's largest costs, with salaries generally the largest. CRE is both an asset and a liability: an asset because of its contribution to revenue creation and, if owned, as a financial asset. It is a liability because buildings deteriorate and become obsolete and, if leased, because the lease is a financial liability. Yet CRE is routinely under-represented at board level and treated as an overhead to be minimised rather than a resource to be strategically managed (Lizieri, 2003; Apgar, 2009; Stadlhofer, 2010).
+
+In real estate dealing with the 'bricks and mortar' elements is often an easy part of the job: for example; measuring, repairing brickwork, etc. What is far harder with CRE is dealing with stakeholders internally (the chief executive, finance director, operations team), and externally the likes of customers, the landlord or agent. Each individual will arrive at a particular decision through a mixture of evidence, experience, emotion and, whether they realise it or not, systematic error. Understanding how people decide, rather than how they are supposed to decide, is therefore not a soft add-on but central to real estate education and practice.
+
+Decisions on real estate have a long lifespan because of its very nature of property, such as its construction and the costs associated with it. The lifespan of CRE decisions can be as long as those of the investor, but as the function of the building is to support the core business the impact of wrong decisions on CRE can be catastrophic. It can lead to the demise of the firm, CRE was a major contributing factor in the demise of the likes of TGI Fridays and Debenhams. Therefore, a decision on a building will be assessed in the context of the business operations. An added complexity is that as O'Mara (1999, 6) pointed out, for many companies CRE decisions are only made "every three to five years", consequently, experience of the CRE decision-making process can be limited. For some, especially retailers, CRE decision-making can be a well-honed process because of the regularity of such decisions, although that has its own inherent set of risks.
+
+CRE decisions are demanding because typically they:
+
+-   operate with long time horizons -- a commitment to a building will generally outlast the business strategy that justified it;
+
+-   involve total commitments that are costly and frequently impossible to reverse;
+
+-   involve multiple stakeholders with different objectives and different degrees of influence;
+
+-   have been made with incomplete knowledge and under conditions of uncertainty about future business requirements; and
+
+-   have consequences that extend well beyond property costs, to people, operations, risk and reputation.
+
+Every decision to acquire, retain, change, expand or dispose of a property is shaped by the people making it. That includes their incomplete information, competing incentives and the predictable mental shortcuts and biases that affect everyone, however experienced. A CRE manager (CREM) who understands these influences is better equipped to recognise them and to help build processes that produce better decisions.
+
+One idea recurs throughout this chapter: decision quality is not the same as outcome quality. A decision made on the best available evidence, through a sound process, can still produce a poor outcome because circumstances change -- a market falls, a business is sold, a pandemic empties the office. Conversely, a poor decision can sometimes produce a good outcome through luck. Judging decisions solely by their outcomes rewards luck, penalises prudence and makes it very hard to learn. The aim of good CRE decision-making is not to guarantee good outcomes, which no one can do, but to make the best decision possible with the information available -- and to learn from what follows.
+
+The chapter asks three linked questions. What is distinctive about CRE decisions? How do people and organisations make decisions, and where does that process go wrong? And what does the evidence -- including research into how experienced CREM think through a real decision -- tell us about how bias shows up in practice, and what can be done about it?
+
+## 1. What Makes CRE Decisions Different?
+
+Before examining the psychology of decision-making, it is worth being clear about why CRE decisions are distinctive. CRE decisions are themselves complex and combine features that make the decision-making process unusually difficult, it is not because CRE professionals are less rational than anyone else.
+
+### 1.1 CRE is an operational resource
+
+Occupier property accommodates employees; houses production, distribution and research; provides a point of contact with customers; supports administration; and expresses the organisation's identity and culture. Hence, it exists to support the business. This is the key distinction from investment real estate, where the investor judges a building primarily by its income and capital return. An occupier will judge it by its contribution to the business, which is very hard to measure and which changes as the business changes. The sums involved are material. Cooke, Appel-Meulenbroek and Arentze (2019a, 176) found that in 2014 the mean FTSE 350 company had rent commitment to leases of £544m and freehold property book value of £797m, against mean profits of £475m.
+
+### 1.2 CRE decisions have long consequences
+
+Business change is continual, so the CRE portfolio requires continual re-evaluation. Decisions are triggered by specific events: a new business opportunity, a lease expiry, a break option, a change in the operating model, or a functional and/or locational obsolescence of the property. The resulting decision-making process is frequently set against incomplete knowledge, under time pressures, against a fluid background for the business, risks that increasingly are of a global and geopolitical nature, a growing ESG dimension and genuine uncertainty of where the business will be in the next two to three years. Yet part of what the CREM needs to do is to try and *skate to where the business will be*, in line with the approach of Christensen et al. (2001), especially the length of commitment to a property.
+
+The consequences of these decisions last a long time. Property decisions and their implementation tend to be slow (Cooke, 2002), and the gestation period of a major project can extend to years. By the time it completes, the conditions that originally justified it can have moved on, and the commitment created may outlast the strategy, the business unit and the executives that called for it.
+
+### 1.3 CRE decisions involve multiple objectives
+
+A single CRE decision rarely serves a single objective. A relocation, for example, may be expected simultaneously to reduce cost, improve business performance, manage risk, preserve flexibility, meet employee requirements, secure the right location, conserve capital, improve ESG performance and strengthen resilience. These objectives are frequently in conflict: the cheapest option is rarely the most flexible, and the location employees prefer is rarely the cheapest. As Lindholm, Gibler and Levainen (2006, 468) argue, "to add value to the firm, CREM decision-making must be linked to the strategic decision-making level of the organisation". CRE cannot be treated as a purely technical, back-office function if it is to support rather than undermine business strategy.
+
+### 1.4 CRE decisions involve multiple decision-makers
+
+Mazzarol and Choo (2003, 205) found that in smaller firms, CRE decision-making was more personal but noted that in larger firms was typically a "multi-phase; multi-person; multi-departmental and multi objective process". Greenhalgh (2008) corroborated this finding based on research on companies in the North-East of England, identifying that as smaller firms lack resources their approach tends to be less sophisticated. CRE decisions will typically involve the business unit that occupies the space, Finance, HR, Operations, IT, Legal, senior management and the board which the CREM needs to coordinate with. Each brings different information, priorities and influence, and the formal governance that larger, and particularly listed, organisations apply to significant financial commitments adds further stages. Who ultimately decides is a question this chapter returns to in Section 5. Multiple actors, objectives and stages are themselves risk factors and create more opportunities for bias (see Section 3).
+
+## 2. How People Make Decisions
+
+A useful starting point is the distinction popularised by the psychologist and Nobel laureate Daniel Kahneman between two modes of thought (Kahneman, 2011). *System 1* is fast, automatic and intuitive: the mode we use for the familiar, for example, ordering a coffee or riding a bike. It draws on accumulated experience and pattern recognition and requires almost no conscious effort. *System 2* is slower, deliberate and effortful: the mode we must engage when a problem is unfamiliar or genuinely requires detailed assessment or calculation. We apply it to decisions with high costs and/or high risk and/or long-lasting consequences.
+
+It would be a mistake to conclude that System 1 is bad and System 2 good. Both forms of thinking are useful; the issue is the choice of the appropriate mode in the circumstances. The volume of judgements a CREM is required to make daily means they cannot rely solely on System 2. Experience facilitates better more rapid judgement in say a negotiation, but, conversely, intuition is dangerous outside of prior experience, for example operating in an unfamiliar market.
+
+The difficulty is that System 1 does not switch itself off simply because a decision is important. It continues to generate fast, confident impressions in the background, and those impressions quietly shape how System 2 frames and weighs the 'rational' analysis that follows. The biases discussed in Section 3 can be understood as cases in which System 1's shortcuts intrude on a decision that deserves the scrutiny that System 2 provides.
+
+The above forms part of the subject of *Behavioural Economics*. Classical theory on decision-making assumed that individuals acted rationally and looked to maximise the benefits they received and operated with unlimited information. Herbert Simon (1955) challenged this view with the concept of *bounded rationality* with decision-makers approach being to *satisfice* rather than optimise, due to limitations on time and cognitive capacity. The identification by Tversky and Kahneman (1974) of *heuristics*, mental shortcuts, and *biases* under conditions of uncertainty that lead to systematic errors led to them showing that people evaluate outcomes as gains or losses against a reference point, not in absolute terms, and are loss averse in their approach (*prospect theory*) (Kahneman and Tversky, 1979). These form the underlying theories of what is discussed below.
+
+### 2.1 Expertise and the limits of experience
+
+For the CRE professional the important question is not whether to trust intuition but when to use it. Kahneman and Klein (2009) conclude that intuitive expertise is only reliable with a regular reliable environment where patterns exist and can be learned, feedback is quick, and mistakes clearly noticeable. For a CREM this could be a formal legal process relating to a lease, or simple building maintenance issues. Returning to a market that they worked in recently and assuming that the experience is enough to deal with a situation poses risks. Rather the CREM should be asking what the nature of my experience is, when was that experience gained, what might have changed since, and what items might I have been fortunate with outcomes last time that pose risks now. Namely am I viewing the current scenario with over confidence being anchored to circumstances that do not pertain here? Expertise does not eliminate bias; it changes the form bias takes. That is the bridge to the specific traps that follow.
+
+## 3. The Hidden Traps in CRE Decision-Making
+
+Not every poor CRE decision is caused by bias**.** Before examining the traps that distort judgement, it is important to distinguish bias from the other problems that can lead to a disappointing decision, because each requires a different response (Table 1). Treating uncertainty as if it were bias -- or bias as if it were bad luck -- leads to the wrong remedy.
+
+**Table 1: Bias and other sources of poor CRE decisions**
+
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Problem**                  **What it means**                                               **CRE example**                                                                             **Typical response**
+  ---------------------------- --------------------------------------------------------------- ------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------
+  **Bias**                     Systematic distortion in judgement                              An opening rent remains the reference point despite evidence showing the market has moved   Structured challenge
+
+  **Uncertainty**              The future cannot be known with confidence                      Future performance of the business unit taking a lease on a property                        Use scenarios and ranges with assessments and build in lease flexibility
+
+  **Incomplete information**   Relevant information is unavailable or has not been collected   Costs for a fit out when the scheme has not been finalised or fully costed                  Gather as much data as possible and make explicit range assumptions
+
+  **Complexity**               Many variables interact                                         A lease break clause with several strict compliance issues.                                 Break down into individual parts and use a structured framework (Section 6)
+
+  **Conflicting interests**    Different stakeholders seeking different outcomes               Finance wants lower cost; HR wants a location that helps retain staff                       Make objectives and decision rights explicit (Sections 5 and 6)
+  ----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+The most widely cited account of decision bias in management education is "The Hidden Traps in Decision Making" (Hammond et al., 1998). Their argument is that bad decisions can arise from a poorly designed decision *process* -- badly defined alternatives, incomplete information, badly weighted criteria -- but also from flaws in the way the human mind works, however careful the process around it. They identify six recurring traps; Table 2 sets out each trap with a CRE example and a possible safeguard.
+
+**Table 2: The hidden traps in CRE decisions**
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Trap**                                                                               **What happens**                                                                                                                                                   **CRE example**                                                                                                                                      **Possible safeguard**
+  -------------------------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------------------------------------------------------------ ---------------------------------------------------------------------------------------------------------------------------------------------------- ---------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Anchoring**                                                                          The mind gives disproportionate weight to the first number or idea it encounters, and later judgements are dragged towards it even when the anchor is arbitrary.   An opening offer to a unit becomes the reference point for the rest of the negotiation or project.                                                   Form an independent view (valuation, cost plan, comparables) before seeing or making an opening figure.
+
+  **Status quo**                                                                         Decision-makers favour the current situation, partly because change carries visible risk and inaction does not.                                                    A business renews an unsuitable lease because leaving feels riskier than staying, even though relocation would serve the business better.            Fully evaluate the 'stay' option with all its own costs and risks, not as the default.
+
+  **Sunk cost**                                                                          Past, irrecoverable expenditure is treated as a reason to continue, when only future costs and benefits are relevant.                                              Proceeding with an acquisition despite a reassessment showing higher costs because of the money already spent on design, etc.                        Ask whether the option would be chosen today if nothing had been spent. Set walk-away criteria in advance and assess based on sunk costs being ignored.
+
+  **Confirming evidence**                                                                Once a preference has formed, the mind seeks out evidence that supports it and discounts evidence that contradicts it.                                             A team that favours a particular location citing the comparables and market commentary that support it.                                              Ensure that each option is fully assessed with independent inputs on key variables.
+
+  **Framing**                                                                            The way a question is presented shapes the answer, independently of its substance.                                                                                 A lease restructuring presented as 'reducing our footprint' or as 'abandoning committed space' can produce different decisions on identical facts.   Present major proposals in more than one frame -- as a cost and as an investment, as a gain and as a loss.
+
+  **Estimating and forecasting** (comprises overconfidence prudence and recallability)   Decision-makers are overconfident based on estimates provided, especially when under pressure to commit early, and give too much weight initial data.              Finance requires a fixed fit-out cost before a scheme is designed in enough detail to cost accurately.                                               Use ranges and scenarios; compare with the outcomes of similar past projects.
+  ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Hammond et al. (1998).*
+
+These traps are hard to escape because they operate below the level of conscious deliberation and the decision-maker is unaware. They can compound one another, CREM is anchored on an opening figure may seek confirming evidence that the figure was reasonable. Cooke (2002, 372) describes a familiar CRE version: decision-makers who fix on one property and let everyone, including the future landlord, know that it is the only one they want, so that "it then becomes virtually impossible for the CREM to negotiate effectively and look at alternatives".
+
+The cost of these effects can be considerable. Lovallo and Kahneman (2003) report that over 70% of new manufacturing plants in North America close within their first decade and around three-quarters of mergers and acquisitions never 'pay off'. That is the shareholders of the acquiring company lose more than the shareholders of the acquired company gain. In addition, they found that the vast majority of efforts to enter new markets end up being abandoned within a few years. They attribute much of this to the planning fallacy, whereby decision-makers focus on the specifics of their own plan (the *inside view*) while ignoring how similar plans have performed compared to similar projects (the *outside view*). For CRE, taking the *outside view* means integrating alternatives and the preferred option.
+
+### 3.1 Countermeasures: habits worth building
+
+The first line of defence is to recognise that a situation is exactly the kind in which a specific trap is likely to operate. Several habits help.
+
+**Think like a scientist rather than an advocate.** The organisational psychologist Adam Grant (2021) argues for thinking like a scientist rather than like a prosecutor or politician. A scientist treats a current view as a hypothesis to be tested, not a position to be defended. New evidence is a reason to update their thinking; it is not a threat to be resisted. Applied to CRE established assumptions, for example space metrics are treated as provisional and reviewed regularly (at least annually). Grant also distinguishes between being anchored to *values* (the underlying goals a decision should serve) and to *opinions* (a previously stated position). A decision-maker anchored to the objective finds it far easier to change course than one anchored to what they said previously.
+
+**Test assumptions and seek disconfirming evidence.** For all options, but especially the preferred one, ask what criteria need to change for it to be the wrong choice, and then seek out that evidence. In an acquisition, check and re-check the selection criteria and floor areas before making an opening offer, and identify those factors that would justify a lower bid. If you cannot confirm that those assumptions do not apply, begin the negotiation at a lower figure.
+
+**Change professional perspective.** Drawing on the work of David Epstein (2019), deliberately look at a problem from several vantage points. Specialists tend to interpret problems through the lens of their own specialism. Therefore, they can miss risks and opportunities that fall outside their expertise. A CREM who has focussed only on technical matters, such as lease terms or dilapidations, is poorly placed to contribute to decisions relating to people, strategy and finance.
+
+**Zoom in and zoom out.** Move between the technical detail and the strategic picture. For a break clause understand the ramifications of all the wording, but also consider how the success, or not, of exercising the break affects the property and hence the whole portfolio and thereby the business itself. Remaining permanently at one altitude is itself a form of bias.
+
+These are individual habits, and because they depend on individuals noticing their own blind spots, they need to be reinforced by organisational processes -- the subject of Sections 4 to 6. Consider a check for bias:
+
++---------------------------------------------------------------------------------------------------+
+| **Bias check**                                                                                    |
+|                                                                                                   |
+| Before proceeding with a major CRE recommendation, ask:                                           |
+|                                                                                                   |
+| -   What was the first number we saw -- and is it still driving our thinking? *(anchoring)*       |
+|                                                                                                   |
+| -   What are we assuming, and which assumptions have we actually tested?                          |
+|                                                                                                   |
+| -   What would make us abandon our preferred option? *(confirming evidence)*                      |
+|                                                                                                   |
+| -   What have we already spent that should be treated as irrelevant? *(sunk cost)*                |
+|                                                                                                   |
+| -   Have we evaluated staying put as rigorously as moving? *(status quo)*                         |
+|                                                                                                   |
+| -   How would the proposal look if it were framed differently? *(framing)*                        |
+|                                                                                                   |
+| -   Are we forecasting a single future when several are plausible? *(estimating and forecasting)* |
++===================================================================================================+
++---------------------------------------------------------------------------------------------------+
+
+## 4. From Individual Judgement to Organisational Decision-Making
+
+The focus so far has been on individuals, but CRE decisions are made inside organisations. Organisations are not simply the sum of the judgements of the individual people within rather they create their own structures, hierarchies, budgets, approval processes, loyalties. Within these individual biases interact and can amplify one another. The move from 'people have biases' to 'organisations create structures in which those biases interact' is the subject of this section.
+
+### 4.1 Incomplete knowledge
+
+Argyris (1976) observed that decisions are always made with incomplete knowledge. The crucial point is that decision-makers rarely believe their knowledge is incomplete as we tend not to know what we do not know, a condition in which confirming-evidence bias thrives. In a later paper Argyris (1991) went further, arguing that "people consistently act inconsistently". An individual's principles and actual behaviour can diverge, especially with senior managers who rarely experience failure and so have had little practice in learning from it. CRE is an area which has long time horizons and problems may not materialise for several years, by which time senior managers will have moved on to other roles. It is imperative to check data and assumptions for their consistency along with the decision-making process. As Cooke (2002, 371) put it, "If cash in a downturn is king, information is queen."
+
+### 4.2 Single-loop and double-loop learning
+
+Argyris's most enduring contribution is the distinction between single-loop and double-loop learning (Figure 1). In *single-loop learning* an organisation (or individuals) notices that an outcome differs from what was expected and takes corrective action but does not examine the underlying assumptions. With *double-loop learning* it challenges the validity of whether those assumptions, and the decision process were right in the first place.
+
+**Figure 1: Single-loop and double-loop learning in a CRE context**
+
+![](../images/ch8/image2.png){width="6.102362204724409in" height="2.1473425196850395in"}
+
+*Source: author, after Argyris (1976; 1991).*
+
+A CRE example illustrates the difference. A business searching for a new headquarters adopts the space utilisation metrics it used ten-years previously on the last search. The single-loop approach is to look at the proposals based on those criteria. The double-loop response asks why the space metrics have not been reviewed in the last ten-years, what is the headcount forecast predicated on, what changes have taken place to the working practices (e.g. hybrid working) since last time and who had an interest in a larger building? Only the second approach improves the next decision. Most of the biases in Section 3 operate at the single-loop level, correcting course without asking whether the frame of reference was right.
+
+### 4.3 Decision-making is not linear
+
+Decision-making models are frequently presented as a neat sequence: problem, analysis, choice, implementation, despite real organisational decisions rarely being like that. Garvin and Roberto (2001) stress that decisions are processes that unfold over time rather than one-off events. In CRE projects can take years, the underlying variables change while the decision-making process is under way. The authors compare two approaches to decision-making: *advocacy* and *inquiry*. The *advocacy* approach reflects well-defined groups with special interests pushing one approach, in contrast *inquiry* aims to generate multiple alternatives and exchange ideas, thereby providing a collaborative approach to problem solving. Langley et al. (1995) demonstrate that real decision processes are not linear, with issues recurring, merging and being reshaped along the way. Cohen, March and Olsen's (1972) 'garbage can' model describes organisational choice as a collision of problems, solutions, participants and choice opportunities that owes as much to timing as to logic.
+
+Key is not needing the detail of each theory, rather it is the insight they provide. CRE decisions rarely move neatly from problem to analysis to decision to implementation**.** The CREM must be ready to contribute whenever, and however, the decision is being shaped -- which is often earlier, and less formally, than the governance process suggests.
+
+### 4.4 Strategy, politics and power
+
+Organisations differ in the underlying philosophy through which they make strategy, which shapes their CRE decisions. Two seemingly similar firms in the same sector can arrive at very different CRE positions because they make strategy differently, and because they carry CRE 'baggage' from decisions taken years earlier under a different strategic logic. Mintzberg et al. (2009) grouped the extensive literature on strategy formation into ten schools of thought. For teaching purposes these can be consolidated to eight, since the Design, Planning and Positioning schools share an analytical, deliberate orientation (Table 3).
+
+**Table 3: Mintzberg's schools of strategic management thought and their CRE implications**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **School**                       **Strategic approach**         **CRE implication**
+  -------------------------------- ------------------------------ ----------------------------------------------------------------------------------------------------
+  Design, Planning & Positioning   Analytical and deliberate      Planned, staged expansion or contraction of the CRE portfolio
+
+  Entrepreneurial                  Visionary, leader-driven       Property is selected to fit the personal vision (and preferences) of a dominant individual
+
+  Cognitive                        Mental and perceptual          Different individuals genuinely perceive different CRE requirements from the same underlying facts
+
+  Learning                         Emergent and adaptive          Past CRE mistakes should -- but do not always -- inform future decisions
+
+  Power                            Political and negotiated       CRE decisions are shaped, or manipulated, to suit sectional or individual interests
+
+  Cultural                         Collective and belief-driven   CRE reflects, and reinforces, the organisation's culture and workplace norms
+
+  Environmental                    Reactive                       The portfolio must flex dynamically in response to external conditions
+
+  Configuration                    Transformational               CRE evolves through step-change reconfiguration alongside the wider organisation
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Mintzberg et al. (2009).*
+
+Three schools are particularly relevant to bias in the context of CRE. In the *Entrepreneurial* school, strategy is driven by the vision of a leader, and that vision can extend to property: Steve Jobs's influence on CRE is a well-known example and includes the design of Apple's retail stores, and Apple's various headquarter buildings, including the initial work on Apple Park in Cupertino, California. The *Learning* school, being emergent and adaptive, should be the approach best able to limit bias, because it lends itself to double-loop learning. Whereas the *Power* school bias is an underlying driver. Strategy is a process of negotiation among individuals and groups with different, even competing, interests, with negotiations often taking place outside the formality of the boardroom. The lesson of the *Power* school is not that organisational politics is inherently bad. It is that different stakeholders have different interests, information and influence which is unavoidable. Finance, HR, Operations and the business units may each legitimately want different outcomes. The task is not to eliminate these differences but to bring them to the surface, decisions can then be made on the merits of the different arguments, rather than by whoever carries the most weight in (or outside) the boardroom.
+
+Blenko et al. (2010) argue that an organisation's performance is, in a direct sense, the sum of the decisions it makes and executes. Consequently, decision quality deserves deliberate management attention.
+
+## 5. Who Makes the CRE Decision?
+
+CRE literature has traditionally not explained the CRE decision-making process and who has authority. At times the default has been to treat the CREM as the effective decision-maker and at other times as if decisions emerge fully formed from a cohesive, rational corporate body. Neither picture is accurate. The CREM is the enabler, see Introduction (Section 5.2). A clearer way to think about the question is to distinguish three roles: the decision adviser; the decision owner, and the decision implementer.
+
+### 5.1 The decision adviser
+
+The CRE professional's main contribution to a major decision is as an adviser. That involves:
+
+-   identifying the issue;
+
+-   analysing CRE implications;
+
+```{=html}
+<!-- -->
+```
+-   defining the options;
+
+```{=html}
+<!-- -->
+```
+-   analysing the implications to the organisation;
+
+-   providing market intelligence;
+
+-   testing assumptions;
+
+-   quantifying consequences;
+
+-   exposing risks; and
+
+-   structuring the recommendation.
+
+During the interviews for the research on decision-making (Cooke et al., 2021a) a CREM at a UK retailer described the need for the CREM to understand the business, now and in the future, so that they apply their expertise to the business plan. Consequently, what is required is a view not just of the CRE and the technical issues but of the entire business.
+
+### 5.2 The decision owner
+
+The decision owner has the authority to commit the organisation and is accountable for the result. For major CRE commitments in large organisations this is usually the C-suite or board, albeit at times delegating to senior board members certain aspects. This reflects corporate governance obligations including financial regulations and for a listed company the listing rules for that country. Directors carry personal accountability for compliance including major financial commitments, which cannot be delegated. In the research discussed in Section 7, all nine experts attributed CRE strategy to the C-suite, with the CREM making tactical rather than strategic decisions (Cooke et al., 2021a).
+
+Decision owners may have a shorter horizon than the commitments they make. Cooke (2002, 372) noted that at that time the average FTSE 100 chief executive survived around four years in post, while CREMs tended to stay for around ten: "If they are on the way out they will not be too worried about future problems."
+
+### 5.3 The decision implementer
+
+Once a CRE decision is made, the CREM typically becomes its implementer: negotiating, acquiring or disposing, managing the project. Implementation is not a mechanical afterthought as the timing and manner of the execution can determine whether the intended benefits are achieved. A practitioner at a US corporate summed up the combined role bluntly: "they (CREM) are not decision makers, they are enablers... you can execute, but you do not make the decisions. You influence decisions at best" (interview data, Cooke et al., 2021a). It is important to distinguish between the strategy of the decision and the tactics involved in the implementation. For the former a good example is to lease a new property, that will have evolved from the general decision to find something new to selecting a short list to the preferred unit. With each stage costs, commitment and risks will be refreshed. The CREM role will go from a general view of the market, to assessing costs etc. for the short list to then acquiring the lease of the selected unit. Within the lease negotiations the CREM will have some latitude on agreeing the detailed clauses but on aspects, such as break clause wording, they are likely to need to revert for higher approval if the wording sits outside certain parameters.
+
+An important qualification is that these roles are not a fixed hierarchy. In large organisations, particularly for major strategic commitments, the CREM will often act primarily as an adviser and enabler. But the allocation of decision rights varies according to organisational structure, governance and decision scale. A CREM may have authority on tactical decisions on renewals or portfolio tactics. In a smaller firm there may be no CREM just an external advisor and therefore the roles may sit inside and outside the firm. The empirical evidence also comes from a small, if highly experienced, sample. What holds generally is that the CREM's influence lies in the quality of the options presented: a biased set of options still produces a biased outcome, even when someone else makes the final choice.
+
+### 5.4 The power of individuals
+
+Senior individuals can leave an imprint on CRE outcomes that a purely rational, needs-based model cannot explain. Mazzarol and Choo (2003) and Greenhalgh (2008) note that by the time a major property decision reaches the board, it has frequently already been substantively decided. As Greenhalgh (2008, 123) points out, "what is apparent regardless of firm size is that the behaviour, personal preferences, priorities and perceptions of key individuals will influence the final outcome of the decision-making process".
+
+Few episodes illustrate this more starkly than that of John Thain at Merrill Lynch. Brought in as chief executive at the end of 2007 to steer the firm through the financial crisis -- a mandate that included large-scale redundancies -- Thain approved a \$1.22 million refurbishment of his own office suite, including an \$87,784 rug, a pair of guest chairs at around \$87,000 and four pairs of curtains at around \$28,000 (CNBC, 2009). He negotiated the sale of Merrill Lynch to Bank of America in September 2008 and was removed by Bank of America in January 2009. The episode illustrates several of this chapter's themes at once:
+
+-   **self-interest** -- the decision-maker's own frame of reference is substituted for the organisations;
+
+-   **framing** -- what may have felt to Thain like a routine decision about an executive workspace was a glaring statement of misplaced priorities to shareholders, employees and the public;
+
+-   **power** -- the person who benefited from the decision was also the person with the authority to approve it;
+
+-   **the symbolic importance of CRE** -- office space communicates status and values far beyond its cost; and
+
+-   **governance failure** -- no process prevented a conflicted decision or exposed it before it became a reputational issue.
+
+Less dramatic examples are probably more common: cases in which a senior individual's personal requirements -- the distance from a reserved parking space to the lift, say -- become an informal site-selection criterion. Such criteria would not survive scrutiny if stated explicitly; their influence depends on their being dressed up as 'practical' or 'security' considerations. The lesson is not that senior leaders are uniquely self-interested, but that CRE -- visible, expensive and tied to daily lived experience -- is unusually fertile ground for personal preference to disguise itself as strategic necessity. An important consideration for the CREM or advisor is that individuals involved in the CRE decision-making, especially when it has a direct impact on them (e.g. an office relocation), can become emotionally embroiled. The Behavioural Economist, Richard Thaler devotes in his book *Misbehaving* (Thaler, 2016) a chapter (Chapter 28: The Offices) setting out the behaviour of the economists, scientists, etc. at the University of Chicago Booth School of Business when they moved to a new building. This amply demonstrates the way CRE can see emotion override logic.
+
+## 6. Structuring a Better CRE Decision
+
+Decision-making involves many people and whilst there may be a structure to it bias cannot be eliminated and consequently the process will be 'untidy'. What can the CRE professional do? The answer is to structure the decision-making so that key elements are made explicit and challenges to them are encouraged. Figure 2 sets out a twelve-step CRE Decision Framework. It is presented as a sequence, but in practice steps are revisited as new information emerges (Section 4.3). Established tools support individual steps: STEEPLE and SWOT analysis in establishing the context, facts and assumptions, and the Deming Plan-Do-Check-Act cycle in implementation and review (see Performance measurement, Section 3).
+
+**Figure 2: The CRE Decision Framework**
+
+![](../images/ch8/image3.png){width="6.102362204724409in" height="2.9496391076115485in"}
+
+*Source: author.*
+
+**Step 1 -- Define the problem.** What decision has to be made? The question is rarely "Which building should we choose?" More often it is something like "How should the organisation accommodate its expected workforce over the next five years while maintaining operational flexibility?" A narrowly defined problem narrows the options before any analysis has begun.
+
+**Step 2 -- Define the objective.** What benefit is the decision intended to produce, and for whom? This matters because, as Section 7 shows, experienced professionals diverge most at the level of benefits -- *why* a decision matters -- rather than on *what* the options are. If stakeholders do not agree on the objective, they will not agree on the answer.
+
+**Step 3 -- Identify decision rights.** Who recommends, who provides information, who approves and who implements? Documenting this makes it far harder for personal preference to pass silently through the process disguised as an objective criterion (Section 5).
+
+**Step 4 -- Establish facts and assumptions.** Separate what is known (lease terms, current costs, headcount) from what is estimated (future headcount, utilisation, rental growth) and from what is unknown (the outcome of a restructuring not yet announced). This simple discipline shows where the analysis is most vulnerable. Accurate portfolio data is the starting point: as one expert in Cooke, Appel-Meulenbroek and Arentze's (2021a) study put it, "contractual obligations are your baseline".
+
+**Step 5 -- Generate genuine alternatives.** Avoid a false choice between Option A and Option B when Option A is clearly the preferred outcome and Option B is there to make it look reasonable. Genuine alternatives include doing nothing, doing it later, doing less, and combinations -- a shorter renewal with breaks, for example, or a partial relocation.
+
+**Step 6 -- Define evaluation criteria.** Agree, before the options are assessed, the criteria against which they will be judged -- for example cost, flexibility, operational impact, risk, employee impact, strategic fit and ESG -- and their relative importance. Setting criteria after a preference has formed invites confirming-evidence bias.
+
+**Step 7 -- Test uncertainty.** Use scenarios, ranges, sensitivity analysis and downside analysis rather than single point forecasts and ask how each option performs if the business grows, shrinks or changes direction. As Cooke (2002) asked of the CRE strategy, has it got sensitivity analysis built in that will allow you to consider "options for a severe downturn, as well as a milder one"?
+
+**Step 8 -- Test for bias.** Apply the bias check from Section 3 to the analysis and, above all, to the preferred option.
+
+**Step 9 -- CRE recommendation.** Explain the rationale of the approach taken in drawing up the criteria and the route to the recommended option(s).
+
+**Step 10 -- Make the decision.** The decision owner decides and records the rational and key assumptions of the preferred option.
+
+**Step 11 -- Implementation.** The decision is not finished when the board approves it. Implementation decisions -- negotiating strategy, timing, sequencing -- determine whether the intended benefits are realised.
+
+**Step 12 -- Review outcome against expectation.** Compare the expected outcome with the actual outcome and ask what was learned (Section 8). A disappointing outcome does not necessarily mean a poor decision; the review should judge the decision on the information available when it was taken.
+
+The framework does not guarantee good outcomes. Its intended value is in making the decision-making *visible*, including its problem, objective, owners, assumptions, alternatives and criteria. It encourages an open collaborative environment so that others can challenge the individual aspects and the proposed decision before the commitment is made.
+
+## 7. Evidence from CRE Asset Managers
+
+The examples so far are illustrative, but a more systematic question remains. When experienced CREMs work through a real-world decision problem, what do they consider, and how much do their considerations differ? Cooke et al. (2021a) investigated this directly, providing detailed evidence of how complexity and individual perspective operate within CRE decision-making.
+
+### 7.1 Method: getting inside the decision-maker's head
+
+The study used the Causal Network Elicitation Technique (CNET), a semi-structured interview method built on Mental Representation (MR) theory (Arentze et al., 2008). Individuals facing a complex decision construct a simplified mental model of the problem, containing only the variables their working memory can accommodate and coloured by their own experience (Johnson-Laird, 1983); CNET reconstructs that model directly rather than inferring it from a questionnaire.
+
+Nine senior UK-based CRE experts, each with more than fifteen years' experience across a range of sectors, were individually presented with the same scenario. Their organisation is changing its business strategy, which requires a significant short-term reduction in leasehold CRE commitment and, in the longer term, more efficient use of space. Each expert was asked what courses of action they saw as available (*decision variables*); what factors they needed to consider that lay outside their control (*situational variables*); what they saw as the direct consequences of each action (*attribute variables*); and why those consequences mattered -- the underlying value being sought (*benefit variables*). As the scenario posed was identical, differences between their answers reflect differences in how individuals construct the same decision problem, rather than being a result differences in the scenario.
+
+### 7.2 Findings: agreement on what, divergence on why
+
+The experts were not guided in their choice of factors and between them identified 722 individual items. These were consolidated into groups of variables, as Table 4 shows. The numbers are worth pausing on: they demonstrate the complexity of a CRE decision rather than merely asserting it.
+
+**Table 4: Variables identified across nine expert interviews**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Variable type**                                    **Raw items identified**   **Consolidated to**   **Most frequently identified**
+  ---------------------------------------------------- -------------------------- --------------------- -------------------------------------------------------------------------
+  Situational (outside the decision-maker's control)   39                         7                     Business Strategy, Data, Property Market
+
+  Decision (choices available to the decision-maker)   75                         4                     Lease Event, Landlord Deal, Third Party Deal
+
+  Attribute (direct consequences of a decision)        472                        29                    Risk, IFRS 16, Cost, Lease Detail, Financial Analysis, Business Metrics
+
+  Benefit (the underlying value ultimately sought)     136                        19                    Implementation Benefits, Financial Stakeholders, Risk Reduction
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Cooke et al. (2021a).*
+
+Some variables were strikingly consistent. All nine experts identified Business Strategy and Data (accurate knowledge of the existing lease portfolio and its terms) as essential starting points. All nine identified the same three main decision options: terminating a lease through a negotiated surrender ('Landlord Deal'), operating a contractual break or lease expiry ('Lease Event'), and disposing of space to a third party by assignment or sublease ('Third Party Deal'). All nine also identified the *attribute* variables of risk, IFRS 16, cost and lease detail among the consequences. This convergence suggests a shared professional understanding of the options and their immediate consequences.
+
+As the analysis moved from attributes (what a decision does) to benefits (why it is ultimately sought), however, agreement fell away. The mean number of experts identifying each variable was highest for decision variables (x̄ = 8.25 out of a possible 9) and lowest for benefit variables (x̄ = 4.32). The researchers also found different motivational drivers at work, including self-esteem and peer recognition for CREMs, financial benefits for the C-suite (Cooke, Appel-Meulenbroek and Arentze, 2021a).
+
+The crucial finding, and one of the most important in this chapter, is that experts largely agree on what can be done but agree much less on why it matter**s.** Some of that divergence is legitimate as organisations have different priorities, and the experts drew on careers spent in many of them. But it also means that two equally expert professionals, given identical facts, can construct meaningfully different accounts of what a decision is ultimately 'for'. The remedy is to make the objective explicit, and agreed, before the options are judged (Step 2 of the framework).
+
+### 7.3 How recent experience shapes judgement: a short case
+
+One expert identified supply-chain risk twice -- the physical supply chain and the legal and contractual supply chain. No other expert mentioned either. The researchers attributed this to that individual's recent professional experience of supply-chain disruption, which was, quite literally, at the forefront of their mind during the interview. On the face of it this is a clear example of the availability heuristic -- what Hammond, Keeney and Raiffa (1998) call the recallability trap -- in which a factor becomes salient because it is easily and recently recalled rather than because it is objectively more important.
+
+## 8. Learning from Decisions
+
+If decision quality is not the same as outcome quality, organisations need a way of learning from outcomes that neither simply rewards luck nor punishes prudence. The systems, routines and governance through which decisions are framed, tested and implemented are an organisational capability that can be developed (Teece, Pisano and Shuen, 1997), but only if the organisation learns from its own experience, which requires the double-loop learning described in Section 4.2.
+
+Reeves, Levin and Ueda (2016) argue that businesses are better understood as complex adaptive systems than as predictable machines. Public companies, they note, now have a one-in-three chance of being delisted within five years which is six times the rate of 40 years earlier. They argue that resilient firms maintain diversity and modularity, expect surprise, and build feedback loops that allow them to adapt to change. The implication for CRE is direct: a CRE portfolio must be capable of adapting as the business changes. A portfolio shaped by status-quo bias, sunk-cost thinking and a handful of powerful individual preferences tends to be inflexible, over-committed to buildings and lease structures that made sense to a particular decision-maker at a particular moment. Cooke and colleagues found this *dynamic alignment capability* frequently missing from CRE portfolios, the presence of surplus leasehold property being a sign of its absence (Cooke et al., 2019a; 2019b), see Achieving Alignment Through Corporate Real Estate Asset Management 1 (Section1.4) and Corporate Real Estate Asset Management: Business Strategy and Change (Section 5). The feedback loop that builds that capability is the decision review.
+
++-----------------------------------------------------------------------------------------------------+
+| **Decision review**                                                                                 |
+|                                                                                                     |
+| After a major CRE decision questioning the key elements is important. A decision review should ask: |
+|                                                                                                     |
+| 1.  What did we expect?                                                                             |
+|                                                                                                     |
+| 2.  What actually happened?                                                                         |
+|                                                                                                     |
+| 3.  Which assumptions proved wrong?                                                                 |
+|                                                                                                     |
+| 4.  Which assumptions were reasonable at the time?                                                  |
+|                                                                                                     |
+| 5.  What should change in future decisions?                                                         |
++=====================================================================================================+
++-----------------------------------------------------------------------------------------------------+
+
+The fourth question is the most important and the most often skipped. It separates assumptions that were wrong from assumptions that were reasonable but overtaken by events -- and so separates poor decisions from bad luck. Asked routinely, these five questions turn double-loop learning from a theory into a practice.
+
+## 9. Practical CRE Decision Checklist
+
+Awareness of bias is necessary but rarely sufficient to overcome it; the traps in Section 3 operate below the level of conscious effort, which is why 'just be more careful' is such weak advice. What works better is building structural checks into the decision process itself, so that a good decision does not depend on any one individual noticing their own blind spot in the moment. The checklist below draws the chapter together.
+
+### Before the decision
+
+-   **Define the problem** -- the decision that has to be made, not the building that has already been found.
+
+-   **Agree the objective** -- record the intended benefit, not only the attribute, and test whether stakeholders genuinely agree on it while disagreements can still be resolved.
+
+-   **Separate facts from assumptions** -- and both from what is unknown.
+
+-   **Identify genuine alternatives** -- including staying, delaying and doing less.
+
+-   **Establish decision rights** -- who recommends, who is consulted, who decides and who implements.
+
+### During the decision
+
+-   **Test anchors** -- obtain independent advice (a valuation, cost plan or market comparison) before making or responding to an opening figure.
+
+-   **Challenge the preferred option** -- ask what would have to be true for it to be wrong, look for that evidence, and set walk-away criteria in advance.
+
+-   **Use scenarios and ranges** -- not single-point estimates, particularly for costs estimated before a design is advanced enough to cost reliably.
+
+-   **Consider competing stakeholder perspectives** -- build deliberately diverse input into the decision, since the risk of a shared blind spot rises when everyone in the room shares the same specialism and experience (Epstein, 2019).
+
+-   **Make the decision criteria explicit** -- and reframe the proposal, as a cost and as an investment, before it goes to the board.
+
+### After the decision
+
+-   **Monitor outcomes.**
+
+-   **Compare actual with expected outcomes.**
+
+-   **Identify the assumptions that failed** -- and those that were reasonable at the time.
+
+-   **Capture the lessons.**
+
+-   **Feed the learning into future decisions.**
+
+None of this eliminates bias entirely: nine independent, highly experienced professionals working through an identical scenario produced meaningfully different considerations (Cooke et al., 2021a). The realistic goal is not a bias-free process, which does not exist, but a process robust enough that any individual's blind spot is likely to be caught before it becomes an irreversible commitment.
+
+## Summary
+
+CRE decision-making sits at the intersection of the psychology of individual judgement and the organisational reality of how large, governed businesses decide. CRE decisions are distinctive: long-lived, hard to reverse, multi-objective and multi-party. Kahneman's two systems explain why intuitive shortcuts intrude even on decisions that deserve careful analysis, and Hammond, Keeney and Raiffa's hidden traps name the recurring ways in which they do so -- although not every poor decision is the result of bias. Inside organisations, incomplete knowledge, non-linear processes and the interests of powerful individuals shape outcomes, and the CREM is often the adviser and enabler rather than the decision owner. The evidence from experienced CREMs shows broad agreement on what can be done but much less on why it matters. The CRE professional's most valuable contribution is therefore often not a single 'right answer', but a well-structured decision whose objective, assumptions, alternatives and biases have already been tested -- and an organisation that learns from what happens next.
+
+### Five things to remember
+
+1.  **CRE decisions are business decisions.**
+
+2.  **Expertise does not eliminate bias.**
+
+3.  **Uncertainty and bias are different problems.**
+
+4.  **The CRE professional adds value by improving the decision process, not merely by selecting property.**
+
+5.  **Good organisations learn from their decisions.**
+
+## Bibliography
+
+Apgar, M. (2009) 'What Every Leader Should Know About Real Estate', *Harvard Business Review*, 87(11): 100--107.
+
+Argyris, C. (1976) 'Single-Loop and Double-Loop Models in Research on Decision Making', *Administrative Science Quarterly*, 21(3): 363--375.
+
+Argyris, C. (1991) 'Teaching Smart People How to Learn', *Harvard Business Review*, 69(3): 99--109.
+
+Arentze, T.A., Dellaert, B.G.C. and Timmermans, H.J.P. (2008) 'Modeling and Measuring Individuals' Mental Representations of Complex Spatio-Temporal Decision Problems', *Environment and Behavior*, 40(6): 843--869.
+
+Blenko, M.W., Mankins, M.C. and Rogers, P. (2010) 'The Decision-Driven Organization', *Harvard Business Review*, June: 54--62.
+
+Christensen, C.M., Raynor, M.E. and Verlinden, M. (2001) 'Skate to Where the Money Will Be', *Harvard Business Review*, 79(10): 72--81.
+
+CNBC (2009) 'Merrill Lynch CEO Thain Spent \$1.22 Million On Office', *CNBC.com*, 22 January.
+
+Cohen, M.D., March, J.G. and Olsen, J.P. (1972) 'A Garbage Can Model of Organizational Choice', *Administrative Science Quarterly*, 17(1): 1--25.
+
+Cooke, H. (2002) 'Survival Strategies for Corporate Real Estate in Uncertain Times', *Journal of Corporate Real Estate*, 4(4): 365--374.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019a) 'Adjustment of Corporate Real Estate During a Period of Significant Business Change', *International Journal of Strategic Property Management*, 23(3): 171--186.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019b) 'Is the Much-Discussed Agility of Corporate Real Estate Visible in Practice? An Empirical Study of the Relationship Between Business Metrics and Surplus Property', *International Journal of Strategic Property Management*, 23(4): 227--243.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2021a) 'Lifting the Lid on the Black Box of Corporate Real Estate Decision-Making; Dealing with Surplus Property', *Journal of European Real Estate Research*, 14(1): 100--119.
+
+Epstein, D. (2019) *Range: Why Generalists Triumph in a Specialized World*. New York: Riverhead Books.
+
+Garvin, D.A. and Roberto, M.A. (2001) 'What You Don't Know About Making Decisions', *Harvard Business Review*, 79(8): 108--116.
+
+Grant, A. (2021) *Think Again: The Power of Knowing What You Don't Know*. New York: Viking.
+
+Greenhalgh, P. (2008) 'An Examination of Business Occupier Relocation Decision Making: Distinguishing Small and Large Firm Behaviour', *Journal of Property Research*, 25(2): 107--126.
+
+Hammond, J.S., Keeney, R.L. and Raiffa, H. (1998) 'The Hidden Traps in Decision Making', *Harvard Business Review*, 76(5): 47--58.
+
+Johnson-Laird, P.N. (1983) *Mental Models: Towards a Cognitive Science of Language, Inference, and Consciousness*. Cambridge: Cambridge University Press.
+
+Kahneman, D. (2011) *Thinking, Fast and Slow*. New York: Farrar, Straus and Giroux.
+
+Kahneman, D. and Klein, G. (2009) 'Conditions for Intuitive Expertise: A Failure to Disagree', *American Psychologist*, 64(6): 515--526.
+
+Kahneman, D. and Tversky, A. (1979) 'Prospect Theory: An Analysis of Decision under Risk', *Econometrica*, 47(2): 263--291.
+
+Langley, A., Mintzberg, H., Pitcher, P., Posada, E. and Saint-Macary, J. (1995) 'Opening Up Decision Making: The View from the Black Stool', *Organization Science*, 6(3): 260--279.
+
+Lindholm, A-L., Gibler, K.M. and Levainen, K.I. (2006) 'Modelling the Value-Adding Attributes of Real Estate to the Wealth Maximization of the Firm', *Journal of Real Estate Research*, 28(4): 445--476.
+
+Lizieri, C. (2003) 'Occupier Requirements in Commercial Real Estate Markets', *Urban Studies*, 40(5--6): 1151--1169.
+
+Lovallo, D. and Kahneman, D. (2003) 'Delusions of Success: How Optimism Undermines Executives' Decisions', *Harvard Business Review*, July: 56--63.
+
+Mazzarol, T. and Choo, S. (2003) 'A Study of the Factors Influencing the Operating Location Decisions of Small Firms', *Property Management*, 21(2): 190--208.
+
+Mintzberg, H., Ahlstrand, B. and Lampel, J. (2009) *Strategy Safari: Your Complete Guide Through the Wilds of Strategic Management*. 2nd edn. Harlow: FT Prentice Hall.
+
+O'Mara, M.A. (1999) *Strategy and Place: Managing Corporate Real Estate and Facilities for Competitive Advantage*. New York: The Free Press.
+
+Reeves, M., Levin, S. and Ueda, D. (2016) 'The Biology of Corporate Survival', *Harvard Business Review*, January--February: 47--55.
+
+Simon, H.A. (1955) 'A Behavioral Model of Rational Choice', *Quarterly Journal of Economics*, 69(1): 99--118.
+
+Stadlhofer, G. (2010) 'Corporate Real Estate Performance: Contribution to Core Business Competitiveness at Global Pharmaceutical Enterprises', *Journal of Corporate Real Estate*, 12(2): 96--116.
+
+Teece, D.J., Pisano, G. and Shuen, A. (1997) 'Dynamic Capabilities and Strategic Management', *Strategic Management Journal*, 18(7): 509--533.
+
+Thaler, R.H. (2016) *Misbehaving: The Making of Behavioural Economics*. London: Penguin Books.
+
+Tversky, A. and Kahneman, D. (1974) 'Judgment under Uncertainty: Heuristics and Biases', *Science*, 185(4157): 1124--1131.

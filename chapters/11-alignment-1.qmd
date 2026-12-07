@@ -1,0 +1,749 @@
+# Achieving Alignment Through Corporate Real Estate Asset Management 1
+
+::: {.content-visible when-format="html"}
+![](../images/ch11/cover.png){.chapter-cover fig-alt="Cover page for Achieving Alignment Through Corporate Real Estate Asset Management 1"}
+:::
+
+## Introduction: Keeping the Portfolio in Step with the Business
+
+Every organisation that occupies property has a corporate real estate (CRE) portfolio, whether it is a single leased office or several thousand shops, warehouses, laboratories and factories. That portfolio exists to support the business. Buildings that are in the wrong place, of the wrong size, held on the wrong terms or configured for yesterday's way of working do not simply fail to help; they hold the business back through cost, risk and inertia. The idea that CRE should be aligned with the corporate strategy is therefore one of the foundational concepts of corporate real estate asset management (CREAM).
+
+Alignment sits behind much of what CRE managers (CREM) do day to day: acquiring space, disposing of surplus property, renegotiating leases and changing the way space is used. Yet, after more than three decades of research, there is no common view on what alignment is or how it should be achieved.
+
+This chapter introduces CRE alignment linking the occupier's business strategy with its needs for corporate real estate and the portfolio they actually have. It builds on Corporate Real Estate Asset Management: Business Strategy and Change, which explains the strategy theories and the evidence on how CRE responded to the 2007--2014 recession. It covers:
+
+-   what CRE alignment is;
+
+-   why CRE alignment is needed, including the forms of flexibility a portfolio can have;
+
+-   the alignment process, set out as a flowchart;
+
+-   the evolution of CRE alignment models, from Nourse and Roulac (1993) to Cooke and Appel-Meulenbroek (2024); and
+
+-   a practical checklist for undertaking alignment.
+
+The broader shortcomings that apply across the models are considered in the companion chapter, Achieving Alignment Through Corporate Real Estate Asset Management 2: A Critique.
+
+## 1. What CRE Alignment Is
+
+### 1.1 Three ways of seeing alignment
+
+In general management, alignment denotes a strategic fit between an organisation's resources and capabilities and the strategy it is pursuing (Brown and Blackmon, 2005). The word is frequently used loosely, with "integrate" and "meld" often treated as synonyms (Luftman and Brier, 1999). CRE researchers and practitioners have not brought in any more precision. Papers on CRE alignment have tended either to propose new models or to review earlier ones, but they rarely define CRE alignment itself (Heywood and Arkesteijn, 2017).
+
+Drawing these strands together, CRE alignment could mean one of three things:
+
+-   **Alignment as formulation.** The creation of a new CRE strategy arising from a change of business strategy. This is the default assumption in most alignment models, which ask: what should the portfolio look like?
+
+-   **Alignment as process.** Adjusting the CRE from its current state to what the business requires, in other words implementing the CRE strategy. The question here is: how do we change the portfolio from this shape to that one?
+
+-   **Alignment as both.** The formulation of the new CRE strategy and the process of its implementation. A joined-up, end-to-end process.
+
+Heywood and Arkesteijn (2017) reached a similar conclusion from a review of the literature, finding that alignment has been used to mean a strategy, a process, a degree of fit and a behaviour. They describe CRE alignment as "pluralistic and complex, being several things simultaneously" (Heywood and Arkesteijn, 2017, 155).
+
+### 1.2 Why formulation and implementation belong together
+
+It might seem obvious that alignment must include both creating a strategy and delivering it to the business, yet most models stop at formulation. As Corporate Real Estate Asset Management: Business Strategy and Change explains, Kotter attributes the success of a strategy as 10% to its formulation and 90% to its implementation (cited in Beer et al., 2005). CRE is no different, a strategy has to be designed and then put in place for it to succeed; otherwise it is just a piece of paper. Strategy in practice is also both deliberate and emergent (Mintzberg and Waters, 1985), so it will need to be adjusted during the implementation phase as circumstances change.
+
+For the purposes of this chapter, CRE alignment is therefore defined as follows:
+
+> **Definition.** CRE alignment is the continuing process of formulating a CRE strategy from the corporate strategy and implementing it, so that the portfolio, and the way it is managed, matches what the business currently needs and is capable of adjustment through the process of implementation and beyond.
+
+### 1.3 Alignment and fit
+
+Four closely related concepts are sometimes confused; Table 1 distinguishes them. Heywood and Arkesteijn's (2017) analysis of twenty alignment models is especially relevant here: they identify multiple forms of alignment, multiple objects to be aligned and relationships operating in several directions. This suggests a richer conceptual treatment than a simple corporate-strategy-to-property-strategy hierarchy.
+
+**Table 1: Alignment and fit concepts**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Concept**                          **Meaning for CRE**
+  ------------------------------------ -------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Strategic fit**                    The degree to which the CRE portfolio supports the current corporate strategy
+
+  **Alignment process**                The activities required to facilitate business requirements being translated into CRE decisions
+
+  **Implementation**                   The actual changes to property, leases, portfolio composition and management practices required to achieve alignment
+
+  ***Dynamic alignment capability***   The ability to repeat this process effectively as the business changes; for example, creating a portfolio that has frequent lease breaks and/or short-term leases
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+There can also be competing drivers to alignment. A portfolio might support a company's cost objectives while conflicting with its sustainability targets, staff preferences or resilience requirements. CRE Alignment has to balance competing and, at times, conflicting drivers, whilst those drivers are in a continual state of flux. How alignment is to be assessed also needs to be considered, for example:
+
+-   **Operational:** the extent to which space and locations meet operational requirements;
+
+-   **Financial:** the total cost and risk of property commitments relative to business performance;
+
+-   **Flexibility:** the ability to accommodate growth, contraction or changes in working practices;
+
+-   **Human:** the effect on employees, customers and operational continuity;
+
+-   **Implementation:** the time and cost required to implement a change; and
+
+-   **Environmental and social:** the energy, carbon, accessibility and wellbeing implications of the portfolio.
+
+Combining these indicators into one universal measure is unlikely to be feasible (see also Achieving Alignment Through Corporate Real Estate Asset Management 2: A Critique, Section 4, and Performance Measurement in Corporate Real Estate Asset Management, Section 3.4, Table 5).
+
+Conceptually, what the CREM is being asked to do is best explained with a sporting analogy. Taking football or hockey as the sport, it is trying to play the ball to a team-mate who is running forward, albeit not in a straight line, zigzagging and at a pace that changes. Getting the ball at the right place at the right time requires making educated assumptions on several factors. For the CREM that includes property market, existing CRE portfolio, current business strategy, how that business strategy might change and the internal dynamics of the firm. This is akin to the advice of Christensen et al. (2001), who borrowed an ice hockey maxim: "skate to where the money will be".
+
+### 1.4 Dynamic alignment
+
+Early alignment thinking treated alignment as a state: the business sets a strategy, the CRE strategy follows, the portfolio is adjusted and a new equilibrium is reached. Then (2005, 36) captured the problem with this view: "the common denominator is the need to constantly adjust to the next 'steady state' in response to external factors". As the periods between steady states have shortened, alignment has become a continual activity rather than an occasional event. Research on the alignment of information technology with business strategy reached the same conclusion, describing alignment as "a continuous journey of transformation" (Luftman et al., 1993, 205).
+
+This leads to the concept of **dynamic alignment**: the capability of a CRE portfolio to adjust smoothly and quickly as the business changes, without building up surplus space or other residual liabilities (Cooke et al., 2019a). Dynamic alignment is not the same as being aligned. A portfolio might fit the business well today but be so rigid that the next change of strategy leaves the business with property it does not need. A portfolio with the right forms of flexibility (see Section 2.3) may be slightly out of step at any moment but can be brought back into line at little cost. In a volatile business environment the second is usually the more valuable position.
+
+## 2. Why CRE Alignment Is Needed
+
+### 2.1 Business is not static
+
+Alignment is needed because businesses change, and their CRE needs change with them. The triggers can come from the business or the CRE itself (Table 2).
+
+**Table 2: Triggers for CRE change**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Source**            **Trigger**                    **Implication for CRE**
+  --------------------- ------------------------------ --------------------------------------------------------------------------------------------------------
+  **Business**          New products or services       New facilities may be required
+
+  **Business**          Different ways of operating    New ways of working in offices or a new manufacturing plant
+
+  **Business**          STEEPLE factors                Social, technological, economic, environmental, political, legal or ethical change alters requirements
+
+  **Business or CRE**   TUNA / VUCA environment        Frequent, unpredictable change requires a portfolio able to adjust
+
+  **CRE**               Lease expiry or tenant break   Opportunity to re-base rent, regear or relocate
+
+  **CRE**               Landlord break                 Need to find new premises
+
+  **CRE**               Unsuitable premises            Configuration, or image and prestige, no longer fit the business
+
+  **CRE**               Building obsolescence          Building fabric or services no longer adequate
+
+  **CRE**               Location obsolescence          Retail pitch has moved or road network makes the location less attractive
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+Business-driven change is by far the more common. New products and services may need new facilities; different ways of operating may require new ways of working in offices or a new manufacturing plant. Beyond the firm, the business environment has become increasingly turbulent, uncertain, novel and ambiguous (TUNA), and can be analysed with frameworks such as STEEPLE (see Corporate Real Estate Asset Management: Business Strategy and Change, Section 2 and Performance Measurement in Corporate Real Estate Asset Management (Table 4, Section 3.1).
+
+CRE-driven change can be just as significant, and in cases of severe disruption, such as a fire, a CRE event can itself become the driver of a wider business change. It should not be assumed that landlords are benign actors when lease expiries and breaks arise.
+
+### 2.2 The inflexibility of CRE
+
+The difficulty is that business strategy now changes frequently, while CRE is, for most organisations, an inflexible resource (Gibson and Lizieri, 1999). Leases, although shorter than they once were, still commit the occupier for years. Acquiring, fitting out and disposing of property takes months or years and often depends on the co-operation of a landlord, purchaser or sub-tenant. Accounting standards add a further layer: under IFRS 16 lease commitments sit on the balance sheet, capital expenditure on CRE needs to be written down over the appropriate number of years and unwanted leases may require provisions that reduce reported profit (Cooke, 2004).
+
+### 2.3 Forms of flexibility
+
+CRE is inherently inflexible. The task is to build flexibility into a portfolio where the business needs it. Gibson (2000) identified three forms with legal flexibility added by Cooke et al. (2019a), because a lease introduces a third party, the landlord, whose interests may conflict with the occupier's, and because planning and other regulation also constrain change. Table 3 is from Corporate Real Estate Asset Management in Context (Section 4.5) as it is worth revisiting as it draws the various elements together:
+
+**Table 3: Forms of CRE flexibility**
+
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+  **Form**          **What it means**                                        **Examples**
+  ----------------- -------------------------------------------------------- ---------------------------------------------------------------------
+  **Physical**      Capacity of the building to be reconfigured or adapted   Regular floor plates; services that allow layout change
+
+  **Functional**    How space is used by people and processes                Shared desks; hybrid working; multi-use space
+
+  **Financial**     Size and duration of the cost commitment                 Total rent commitment; owned versus leased
+
+  **Legal**         Freedom from contractual and regulatory constraint       Breaks; short terms; wide user and alienation clauses; planning use
+
+  **Locational**    Ability to relocate                                      Avoiding heavy site-specific investment
+
+  **Operational**   Ability to change use or capacity                        Adaptable industrial space; expansion land
+
+  **Portfolio**     Ability to add, release or redistribute space            Core and periphery structure; serviced space for projects
+  ------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: developed by author from Gibson (2000; 2001) with legal flexibility added by Cooke et al. (2019a).*
+
+Flexibility has a cost. Short leases and break options usually come with higher rents or smaller incentives, so the occupier must judge at the point of acquisition how much flexibility is worth paying for (Woollam, 2004). Break clauses, certainly in England and Wales, offer an exit option for an occupier, but only if the break conditions in the lease are met precisely (Cooke and Woodhead, 2008).
+
+A useful way of deciding where flexibility is needed is the *core and periphery* structure (Gibson and Lizieri, 1999). **Core** property is space the firm must control, such as headquarters and key manufacturing sites, and may be owned or held on long leases. The **first periphery** is space needed for one to five years, held on short leases. The **second periphery** is project space held on flexible, pay-as-you-go terms such as serviced offices. Alongside the operational portfolio a firm may also hold expansion space, space it is in the process of exiting, and surplus property that no longer contributes to the business. A portfolio structured in this way can flex at the periphery while protecting the core, which is the essence of dynamic alignment.
+
+### 2.4 The cost of misalignment
+
+When CRE fails to keep pace with the business, the gap falls directly on profitability and risk. Surplus space incurs cost without contributing to revenue and carries contingent liabilities, for example where an assigned lease leaves the original tenant liable on default (Cooke, 2003). Too little space, or space in the wrong place, constrains growth.
+
+The evidence suggests that many organisations have not built dynamic alignment into their portfolios. Through the financial crisis and recession of 2007--2014, CRE commitments of FTSE 350 companies continued to grow while profits fell (Cooke et al., 2019a), and 99 of 170 companies examined made a surplus property provision for unwanted leases, which in most sectors was slow to clear (Cooke et al., 2019b). This evidence is set out in Corporate Real Estate Asset Management: Business Strategy and Change (Section 5), and its implications for alignment theory are discussed in the companion critique chapter.
+
+## 3. The CRE Alignment Process
+
+### 3.1 The alignment flowchart
+
+The alignment process can be translated into a flowchart, shown in Figure 1. It reads from the bottom upwards. Alignment starts with a change to the drivers, which feed through to a need for CRE change, then to the formulation of a CRE strategy and its implementation, culminating in CRE alignment. Bear in mind that the process can start again once alignment has been achieved or indeed at any point through the process. Implicitly there are feedback loops everywhere on the diagram, they are not drawn in because there would be a dense network of arrows.
+
+![](../images/ch11/image2.png){width="6.197916666666667in" height="3.2291666666666665in" fig-alt="Figure 1: The CRE alignment flowchart"}
+
+**Figure 1: The CRE alignment flowchart**
+
+*Source: author.*
+
+### 3.2 Drivers of change
+
+Four inter-connecting drivers can be identified: business strategy, the business environment, performance metrics and the workplace, see The Changing Workplace and Corporate Real Estate Asset Management. The double-headed arrows between them in Figure 1 indicate that they influence one another; a change in the business environment, for example, may prompt a new business strategy and new performance targets. The detail of each driver is shown in Figure 2; individual elements are discussed in other chapters.
+
+![](../images/ch11/image3.png){width="6.197916666666667in" height="3.21875in" fig-alt="Figure 2: Drivers of CRE change"}
+
+**Figure 2: Drivers of CRE change**
+
+*Source: author.*
+
+**Business strategy.** The strategies a firm adopts, and the school of business thought that informs them (Mintzberg et al., 2009), shape what it requires of its CRE. Sustained competitive advantage (SCA), the resource-based view (RBV), transient competitive advantage (TCA) and blue ocean strategy are explained in Corporate Real Estate Asset Management: Business Strategy and Change (Section 4).
+
+**Business environment.** The external context, analysed through TUNA or VUCA and STEEPLE, together with economic, product life and property cycles, and reframed through scenarios of how the future might unfold (Ramirez and Wilkinson, 2016).
+
+**Performance metrics.** Business metrics, such as turnover, profit and headcount, and CRE metrics, such as tenure, commitments, floor areas and lease events. A change in either can signal the need for CRE change.
+
+**Workplace.** The changing nature of work: knowledge workers, technology, generational and demographic change, new ways of working and, for public bodies, the particular demands of the public sector.
+
+### 3.3 From the need for change to alignment
+
+When the drivers create a **need for CRE change**, the process moves to **CRE strategy formulation**. Two influences act at this stage. The first is the C-suite: research on CRE decision-making has found that it is senior directors, not the CREM, who determine CRE strategy (Cooke et al., 2021a). The second is CRE alignment models, which provide frameworks for thinking about how CRE should support the business and form the subject of Sections 4 to 7.
+
+**CRE strategy implementation** follows. It is influenced by decision-making, which also feeds back into formulation, and by techniques. Decision-making covers how the organisation and its individuals reach decisions, including their biases and preferences (see Decision-Making in Corporate Real Estate Asset Management). Techniques comprise the three core implementation activities of asset management, acquisitions and disposals (Kämpf-Dern and Pfnür, 2014), together with the tactics and negotiating skills needed to carry them out. Only when implementation has been completed does the business achieve **CRE alignment**, and because the drivers continue to change, the process then begins again.
+
+## 4. The Evolution of Alignment Models
+
+### 4.1 Roots in strategy theory
+
+CRE strategy is derived from corporate strategy, so alignment models draw on corporate strategy theory. Most rest on Porter's (1985) sustained competitive advantage or Barney's (1991) resource-based view. Both assume a relatively stable environment, and neither mentions CRE; Porter does not identify it as a support activity in the value chain (see Corporate Real Estate Asset Management: Business Strategy and Change, Section 4). Theories that assume continual change, such as transient competitive advantage (McGrath, 2013), are rarely referenced in alignment work. This matters because a model built on stable-environment theory tends to treat alignment as an occasional exercise rather than a continual one.
+
+### 4.2 Grouping the models
+
+A considerable number of CRE alignment models have been proposed since 1993. Two approaches to grouping them can be considered. The first divides them into three generations of thought:
+
+-   **First generation (1993--2004): property supporting strategy.** Nourse and Roulac (1993), De Jonge (1996), Weatherhead (1997), O'Mara (1999) and Osgood (2004). The underlying question is: what real estate strategies support the business?
+
+-   **Second generation (2004--2018): measurement and alignment frameworks.** Lindholm et al. (2006), Scheffer et al. (2006), Heywood (2011), Gibler and Lindholm (2012), Haynes (2012) and Then et al. (2014). The main question is: how can alignment be structured and measured?
+
+-   **Third generation (2018 to the present): integrative frameworks.** Heywood and Arkesteijn (2018) and Cooke and Appel-Meulenbroek (2024). These integrate earlier models into a single framework and, in the case of Cooke and Appel-Meulenbroek (2024), extend it to how an organisation continually realigns its CRE as the business changes.
+
+An alternative categorisation provides a more granular approach, grouping the models into four categories, which are discussed below:
+
+-   **Strategy-list models** identify a set of CRE strategies or added values that support business objectives: Nourse and Roulac (1993), De Jonge (1996), O'Mara (1999), Lindholm et al. (2006), Scheffer et al. (2006) and Gibler and Lindholm (2012).
+
+-   **Process frameworks** set out the stages and feedback through which CRE strategy is developed: Weatherhead (1997), Edwards and Ellison (2004), Appel-Meulenbroek et al. (2010) and Then et al. (2014).
+
+-   **Visual maps** represent the connections between the organisation and its real estate graphically: Osgood (2004) and Haynes (2012).
+
+-   **Synthesis and decision frameworks** build on earlier models or provide a method for reaching alignment decisions: Heywood and Arkesteijn (2018), Arkesteijn (2019) and Cooke and Appel-Meulenbroek (2024).
+
+Figure 3 brings the two groupings together: the four categories are shown as rows and the three generations as shaded periods, with the main lines of influence between models.
+
+![](../images/ch11/image4.png){width="6.302083333333333in" height="3.3645833333333335in" fig-alt="Figure 3: Categories and generations of CRE alignment models and their main lines of influence"}
+
+**Figure 3: Categories and generations of CRE alignment models and their main lines of influence**
+
+*Source: author (model positions approximate).*
+
+There is overlap of categories, and between 1993 and 2018 models were more often proposed afresh than developed from earlier work. Table 9, at the end of Section 7, summarises the contribution and limitation of each model.
+
+## 5. Strategy-List Models
+
+### 5.1 Nourse and Roulac (1993)
+
+For most alignment models there is a common thread back to Nourse and Roulac (1993). They identified nine strategic driving forces for a business (Table 4), from which they derived eight CRE strategies (Table 5) and, in turn, fourteen CRE operating decisions.
+
+**Table 4: Strategic driving forces**
+
+  -------------------------------------------------------------------------------------------------------------------
+  **Driving force**               **A business with this driving force defines itself by attempting to provide...**
+  ------------------------------- -----------------------------------------------------------------------------------
+  **Products and markets**        
+
+  **1. Products produced**        Its products, and products similar to existing ones
+
+  **2. Market needs**             Products and services that serve the particular needs of a segment of a market
+
+  **Capabilities**                
+
+  **3. Technology**               Products, services and markets derived from its technological expertise
+
+  **4. Production capability**    Products and services that can be produced using its production capabilities
+
+  **5. Method of sale**           Products and services that can be sold by its way of convincing customers to buy
+
+  **6. Method of distribution**   Products and services that can be sold through its distribution system
+
+  **7. Natural resource**         Products and services generated from its control and use of particular resources
+
+  **Results**                     
+
+  **8. Size and growth**          Products and services that meet new size or growth objectives
+
+  **9. Return and profit**        Products and services that will meet its targeted return or profit measures
+  -------------------------------------------------------------------------------------------------------------------
+
+*Source: redrawn from Nourse and Roulac (1993, Exhibit 1).*
+
+**Table 5: Alternative CRE strategies**
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **CRE strategy**                                                **Description**
+  --------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **1. Occupancy cost minimisation**                              Explicit lowest-cost provider strategy; signal to critical constituencies of cost-consciousness
+
+  **2. Flexibility**                                              Accommodate changing organisational space requirements; manage variability and risk associated with dramatic escalation or compression of space needs; favour facilities that can readily be adapted to multiple uses by the corporation and others
+
+  **3. Promote human resources objectives**                       Provide an efficient environment to enhance productivity; recognise that environments are important to employee job satisfaction and therefore amount to a form of compensation; seek locations convenient to employees with amenities (transport, shopping, recreation, entertainment)
+
+  **4. Promote marketing message**                                Symbolic statement of substance or some other value; form of physical institutional advertising; control the environment of interaction with the company's product or service offering
+
+  **5. Promote sales and selling process**                        High-traffic location to attract customers; attractive environment to support and enhance the selling process
+
+  **6. Facilitate production, operations and service delivery**   Seek or design facilities that facilitate making products and delivering services; favour locations and arrangements convenient to customers; select locations and layouts convenient to suppliers
+
+  **7. Facilitate managerial process and knowledge work**         Emphasise the knowledge work setting over the traditional industrial paradigm; recognise the changing character, tools and location of work
+
+  **8. Capture the real estate value creation of the business**   Real estate value resulting from demand created by customers, employees and suppliers for access, as well as space in current use; profit opportunities from the corporation's control of infrastructure valuable to others
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: redrawn from Nourse and Roulac (1993, Exhibit 2).*
+
+The underlying business theory is Porter's competitive forces. There is a logic to the list, but it is dated, for example in how technology is regarded, and a firm may pursue more than one driving force, with conflict between them. The CRE strategies would more realistically be termed site-specific operating decisions; they consider detail such as signage and are tactical rather than strategic. Risk, for instance, is treated as the risk of accidents in a building, not the larger risk that the business changes and with it the need for a property.
+
+What subsequent researchers frequently overlook is the inter-dependency Nourse and Roulac identified between corporate strategy, CRE strategy and CRE operating decisions, shown in Figure 4. The two-way flow between the three suggests an iterative process. By focusing on the driving forces and CRE strategies, many later authors missed both this inter-dependency and the objective of consistency with business strategy.
+
+![](../images/ch11/image5.png){width="6.197916666666667in" height="3.75in" fig-alt="Figure 4: Business real estate decisions in a strategic management context"}
+
+**Figure 4: Business real estate decisions in a strategic management context**
+
+*Source: redrawn and simplified from Nourse and Roulac (1993, 492).*
+
+This is probably the most cited paper on CRE alignment, yet it is titled *Linking Real Estate Decisions to Corporate Strategy* and makes no claim to be an alignment model. Rather, it seeks to increase "the likelihood that a specific real estate decision will be consistent with the enterprises' real estate strategy and thereby supports realisation of corporate business objectives" (Nourse and Roulac, 1993, 493). What is for many the cornerstone of alignment theory was written to guide the selection of a property, not the strategy for a portfolio.
+
+### 5.2 De Jonge (1996)
+
+De Jonge, at Delft University of Technology, identified seven elements of added value through which CRE could be transformed from a cost into an asset, supported by twenty-five measurable items (Table 6). The original, in Dutch, is usually accessed through Scheffer et al. (2006). The list provides useful considerations for a CRE strategy but would benefit from indicating a direction of change. Increase of flexibility does not explicitly include physical or legal flexibility, and leases are not discussed. Increase of value assumes any increase is desirable, when at times conserving value matters as much.
+
+**Table 6: De Jonge's seven elements of added value**
+
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Added value**                  **Measurable items**
+  -------------------------------- --------------------------------------------------------------------------------------------------------------------------------------------
+  **1. Increasing productivity**   Selection of location; innovative workplaces; retaining human capital
+
+  **2. Cost reduction**            Workplace costs; accommodation costs; facility costs; benchmarking; corporate finance
+
+  **3. Risk control**              Inflexibility of real estate portfolio; selection of location; value risk; working environment; environmental aspects; development process
+
+  **4. Increase of value**         Acquisition and disposal of real estate; redevelopment of real estate; market analysis
+
+  **5. Increase of flexibility**   Organisational flexibility; financial flexibility; technical flexibility
+
+  **6. Changing the culture**      Workplace innovation; communication
+
+  **7. PR and marketing**          Image; selling points; sales strategy
+  -----------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: De Jonge (1996), as presented in Scheffer et al. (2006).*
+
+### 5.3 O'Mara (1999)
+
+O'Mara's *Strategy and Place*, drawn from her dissertation and teaching of the late 1980s, identified three mindsets towards CRE (market, realising value from space; minimise costs; and strategic, regarding CRE from the perspective of company strategy) and three generic CRE strategies linked to Porter's generic strategies:
+
+-   **Incrementalism** -- ad hoc additions to the portfolio at critical junctures, reflecting high corporate uncertainty; whether this is a strategy is debatable.
+
+-   **Standardisation** -- cost control through standard designs and specifications across the organisation.
+
+-   **Value-based** -- uniformity that expresses the culture and values of the firm.
+
+The work is rooted in large North American office occupiers and carries both a scale bias and a geographical one. It assumes that "most companies make a major real estate or facility decision every three to five years" (O'Mara, 1999, 6), which is hard to sustain today. How a firm moves between strategies, and how contraction is dealt with, is not explained. One element of the book not often cited is its diagnostic framework (Figure 5), which shows the influences on CRE strategy, albeit with a uni-directional approach.
+
+![](../images/ch11/image6.png){width="6.0in" height="2.8229166666666665in" fig-alt="Figure 5: Diagnostic framework for corporate real estate decision-making"}
+
+**Figure 5: Diagnostic framework for corporate real estate decision-making**
+
+*Source: redrawn from O'Mara (1999, 191).*
+
+### 5.4 Lindholm et al. (2006) and Gibler and Lindholm (2012)
+
+These are best considered together, as the latter reviews and modifies the former. Lindholm et al. (2006) placed CRE within the firm's strategic framework, seeking to "align the facilities infrastructure with the core business, as well as drive corporate real estate initiatives relative to process, people and enabling systems" (Lindholm et al., 2006, 449). The diagrammatic representation of the strategic framework they propose (Figure 6) shows CRE outside business strategy, with no iterative feedback loop.
+
+![](../images/ch11/image7.png){width="5.197916666666667in" height="3.5in" fig-alt="Figure 6: CREM as part of the firm's strategic framework"}
+
+**Figure 6: CREM as part of the firm's strategic framework**
+
+*Source: redrawn from Lindholm et al. (2006, 453).*
+
+The part generally referenced is shown in Figure 7: seven CRE strategies derived from Nourse and Roulac lead to revenue growth or profitability growth, and both to the primary objective of maximising shareholder wealth.
+
+![](../images/ch11/image8.png){width="6.0in" height="4.135416666666667in" fig-alt="Figure 7: CRE strategy drivers"}
+
+**Figure 7: CRE strategy drivers**
+
+*Source: redrawn and simplified from Lindholm et al. (2006, 466).*
+
+The model places CRE outside business strategy, with no iterative flow between the two. CRE strategies that are interlinked, such as employee satisfaction and productivity, are not shown as such. Each strategy is allocated to either revenue or profitability, bar *increase employee satisfaction,* when many could influence both. Pursuing one may have negative consequences elsewhere: leasing rather than owning may increase flexibility but will not increase asset value.
+
+Gibler and Lindholm (2012) added environmental sustainability and adjusted some links. From a survey they concluded that CREMs pursue "complimentary real estate strategies that support the core business" (Gibler and Lindholm, 2012, 46). Yet each strategy still contributes to either revenue or profit growth, and the model, published as the Great Recession was ending, did not recognise that at times sustaining profitability, not growth, is what matters.
+
+### 5.5 Scheffer et al. (2006)
+
+Scheffer et al. (2006), building on De Jonge's work, aimed "to provide a practical measurement tool that enables corporate real estate executives to unveil the alignment between the centres of gravity among the driving forces of corporate real estate and corporate strategy" (Scheffer et al., 2006, 189). Studying Dutch firms with at least 100,000 m² of space and an autonomous CRE department, they produced a weighted scorecard matching business driving forces against De Jonge's added values (Figure 8).
+
+![](../images/ch11/image9.png){width="5.0in" height="3.40625in" fig-alt="Figure 8: Relationship between driving forces and added values"}
+
+**Figure 8: Relationship between driving forces and added values**
+
+*Source: redrawn from Scheffer et al. (2006, 193).*
+
+The model creates a scorecard with various weightings attached. Issues include whether what are stated as CRE strategies are really strategies, how the mechanics of the process operate, the lack of transparency in the allocation of points, and the unclear interplay between driving forces. A tool that cannot readily be replicated or used by a third party has limited practical value. That said, it demonstrates some of the complexity of driving forces and their effects.
+
+## 6. Process Frameworks and Visual Maps
+
+### 6.1 Weatherhead (1997)
+
+Weatherhead drew on the product life cycle (introduction, growth, maturity and decline) to consider how a business's CRE requirements change through each phase. Her work has a UK, and therefore non-US, focus, which is a useful counter to some of the other material, and she was both an academic and a practitioner. Her key contribution is to treat CRE strategy as part of corporate strategy rather than as a separate element, and to reject generic strategies: "There is no fixed combination of real estate decisions that can be held out as the ideal approach -- businesses are different and vary over time" (Weatherhead, 1997, 49). Her flowchart, however, is complex and one-directional, and CRE is linked with business strategy well through the process rather than at the start, which sits uneasily with the iterative process described in her text. The diagrammatic representation of the elements in the book does not provide a cohesive whole.
+
+### 6.2 Edwards and Ellison (2004)
+
+Edwards and Ellison's framework, subtitled *Aligning Real Estate with Business Strategy*, includes reviewing and revising feedback loops linking property characteristics, the property market, the external world, organisational objectives, strategy formulation and performance evaluation. The framework provides a link to the chapters in the book, which makes it simplistic in appearance (Figure 9). It separates formulation from implementation and shows connectivity between elements. However, business objectives appear to feed through to CRE only indirectly, via the external world and the property market, and the overarching presence of corporate strategy is missing.
+
+![](../images/ch11/image10.png){width="6.302083333333333in" height="2.6979166666666665in" fig-alt="Figure 9: Strategic property management: an analytical framework to aid strategy formulation"}
+
+**Figure 9: Strategic property management: an analytical framework to aid strategy formulation**
+
+*Source: redrawn from Edwards and Ellison (2004, 18).*
+
+### 6.3 Appel-Meulenbroek et al. (2010)
+
+Appel-Meulenbroek et al. (2010) took a step back, applying the strategic thinking map of Swayne et al. (2006) (Figure 10), which moves from strategic thinking through planning to momentum, and reviewing models to 2007. They concluded that Nourse and Roulac (1993) and Scheffer et al. (2006) were the most useful, but that alignment itself remained questionable and seemingly intuitive.
+
+![](../images/ch11/image11.png){width="6.0in" height="3.0in" fig-alt="Figure 10: Strategic thinking map"}
+
+**Figure 10: Strategic thinking map**
+
+*Source: redrawn from Swayne et al. (2006), as presented in Appel-Meulenbroek et al. (2010).*
+
+### 6.4 Then et al. (2014)
+
+Then (2005) and Then et al. (2014) took a facilities management perspective, linking business needs, facility resources, solutions and services, with feedback between the business domain and the real estate and FM domain (Figure 11). The first is high-level thinking rather than a model; the second is centred on office facilities management.
+
+![](../images/ch11/image12.png){width="5.395833333333333in" height="3.4479166666666665in" fig-alt="Figure 11: Business--RE/FM alignment model"}
+
+**Figure 11: Business--RE/FM alignment model**
+
+*Source: redrawn from Then et al. (2014, 85).*
+
+### 6.5 Osgood (2004)
+
+Osgood (2004) linked the organisation (mission and vision, customers and markets, products and services, distinctive competencies, values and culture) to real estate (quality, cost, quantity, location and technology of space, and practices for providing it) through a Venn diagram (Figure 12), with client-specific alignment at the overlap. For Osgood the aim of CRE is to provide an enabling workplace environment that supports the achievement of corporate goals. Overlapping circles recognise the complexity of the connections, but the model is office-centric, concerned with supporting rather than aligning, and lacks theoretical development.
+
+![](../images/ch11/image13.png){width="5.0in" height="2.8229166666666665in" fig-alt="Figure 12: The strategy alignment model"}
+
+**Figure 12: The strategy alignment model**
+
+*Source: redrawn from Osgood (2004, 108).*
+
+A strategy alignment map for a Fortune 1000 company (Osgood, 2004, 110) illustrates the links between organisation and CRE across five criteria (Table 7). This is less an academic piece than a showcase of what advisers have developed for clients.
+
+**Table 7: Example of a strategy alignment map**
+
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Organisation**               **Organisation strategy**                                            **Organisation measure**                                            **Real estate strategy**                                                             **Real estate measure**
+  ------------------------------ -------------------------------------------------------------------- ------------------------------------------------------------------- ------------------------------------------------------------------------------------ ------------------------------------------------------------------------------
+  **Mission and vision**         Use core brands to expand globally                                   Shareholder value up 15% over 3 years                               Develop global real estate practices and space guidelines                            Cash flow from real estate operations up 8% within 3 years
+
+  **Customers and markets**      Focus on key customer base in Europe, Australia and Asia             Global market share up 2% over 3 years                              Consolidate into regional centres of excellence with dedicated customer work areas   Occupied floor area down 10%; consistency and quality of portfolio at 80%
+
+  **Products and services**      Reorganise product development around multidisciplinary categories   Viable product launches up 10% and commercialised 3 months faster   Co-locate sales, marketing, R&D, finance and related support                         Formal planned meetings down and informal interactions up 10%
+
+  **Distinctive competencies**   Move from independent to individual contributor and team workflows   50% of groups move to individual contributor or team workflow       Create flexible floor layouts and new functionally based office standards            90% of employees satisfied with control over collaboration and concentration
+
+  **Values and culture**         Expand life--work balance initiatives                                Retention up 5% and employee satisfaction at 80%                    Provide consistent wellness, day care and related amenities                          100% of employees have access to all amenities within 3 years
+  -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Osgood (2004, 110).*
+
+### 6.6 Haynes (2012)
+
+Haynes (2012) proposed a series of nested "P"s, which also structure the CREAM textbook by Haynes et al. (2017) (Figure 13). It has the merit of a simple, cohesive graphic, but it is too neat to capture real-world complexity and the place element is office-centric.
+
+![](../images/ch11/image14.png){width="4.604166666666667in" height="3.7916666666666665in" fig-alt="Figure 13: The 'P' model of alignment"}
+
+**Figure 13: The 'P' model of alignment**
+
+*Source: redrawn from Haynes (2012, 245).*
+
+## 7. Synthesis and Decision Frameworks
+
+These frameworks can be read through the lens of dynamic capabilities, drawing on the work of Teece et al. (1997), Eisenhardt and Martin (2000) and Teece (2007). A dynamic capability provides the ability to sense both opportunities and threats, seize opportunities and, in response, reconfigure resources (see strategy and Change, Section 4.9).
+
+### 7.1 Heywood and Arkesteijn (2018)
+
+Building on an earlier review of ten models (Heywood, 2011) in which commonality was identified with 15 components, Heywood and Arkesteijn (2018) analysed fourteen graphical representations of alignment models to identify four building blocks, shown in Figure 14:
+
+-   **Block 1: Understanding corporate strategy** -- the factors that give rise to the strategy, and so the dynamics.
+
+-   **Block 2: Understanding real estate performance** -- the state of the CRE portfolio.
+
+-   **Block 3: Making real estate strategy** -- the actual making of the CRE strategy.
+
+-   **Block 4: Implementing real estate strategy** -- the change to the CRE needed to reach alignment.
+
+![](../images/ch11/image15.png){width="6.197916666666667in" height="4.0in" fig-alt="Figure 14: CRE alignment building blocks and components"}
+
+**Figure 14: CRE alignment building blocks and components**
+
+*Source: redrawn from Heywood and Arkesteijn (2018).*
+
+This is a flowchart rather than a generic model. It builds on existing work, is not tied explicitly to offices, and its broad headings allow each organisation to insert its own characteristics. Crucially, it recognises that making a CRE strategy and implementing it are separate but connected parts of alignment. Its shortcomings are that it speaks of real estate rather than CRE, no flows are shown through the blocks, and feedback is only indicative.
+
+### 7.2 Arkesteijn (2019)
+
+Arkesteijn et al. (2015) and Arkesteijn (2019) offer a different kind of contribution: a method for reaching alignment decisions rather than a description of the process. Their preference-based accommodation strategy (PAS) asks each stakeholder, such as the board, business units and the real estate team, to identify the decision variables that matter to them, to rate how much they prefer different values of each variable and to weight the variables. Alternative portfolios are then designed and tested against those preferences until one is found that delivers the highest overall preference. It was developed and tested at Delft University of Technology.
+
+PAS makes stakeholders' preferences explicit and measurable and treats alignment as a design process. It is, however, data- and time-intensive, has mainly been applied in the public and education sectors, and focuses on choosing a future portfolio rather than on implementing the move to it.
+
+### 7.3 Cooke and Appel-Meulenbroek (2024)
+
+Cooke and Appel-Meulenbroek (2024) set out to develop the Heywood and Arkesteijn (2018) framework rather than replace it, responding to the criticism that CRE researchers propose new theories instead of building on existing ones (Lizieri, 2003). They drew on corporate strategy theory, decision-making research and studies of how IT and manufacturing align with corporate strategy, with the particular objective of extending the framework into implementation. The revised framework is shown in Figure 15 and the changes are summarised in Table 8.
+
+![](../images/ch11/image16.png){width="6.197916666666667in" height="4.041666666666667in" fig-alt="Figure 15: CRE alignment framework: building blocks and components"}
+
+**Figure 15: CRE alignment framework: building blocks and components**
+
+*Source: adapted from Cooke and Appel-Meulenbroek (2024, 10).*
+
+**Table 8: Changes to the building blocks proposed by Cooke and Appel-Meulenbroek (2024)**
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Block**                                                           **Heywood and Arkesteijn (2018)**                                                                             **Cooke and Appel-Meulenbroek (2024)**
+  ------------------------------------------------------------------- ------------------------------------------------------------------------------------------------------------- -----------------------------------------------------------------------------------------------------------------------------------------
+  **1. Understanding corporate strategy**                             Business drivers and forces; internal strategic drivers; strategic triggers; corporate strategy (formation)   Business environment; internal strategic drivers; strategic triggers; corporate strategy formulation
+
+  **2. Understanding CRE (was real estate performance)**              Audit of existing real estate; assess the effect of CREM action; real estate market data/information          Audit of existing CRE; real estate market data information; CRE performance metrics (new); CRE decision variables and weighting (new)
+
+  **3. Formulating CRE strategy (was making real estate strategy)**   CRE strategy (formation); strategy integration (alignment); integration corporate functions                   CRE requirements from corporate strategy (new); CRE strategy formulation; CRE realignment plan; CRE proactive implementation plan (new)
+
+  **4. Implementing CRE strategy**                                    Actioning real estate intervention; actioning required CREM practices                                         Asset management; acquisitions; disposals; changing CRE practices
+
+  **Feedback and flows**                                              Indicative feedback between some blocks                                                                       Feedback between all blocks; explicit, numbered flows
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: Cooke and Appel-Meulenbroek (2024).*
+
+The framework uses "CRE" rather than "real estate" to emphasise the occupier perspective, shows feedback between all four blocks to reflect the iterative and emergent nature of strategy (Mintzberg and Waters, 1985), and makes the flow between sub-blocks explicit.
+
+**Blocks 1 and 2.** "Business drivers and forces", a phrase associated with Porter, becomes the broader "business environment", against which more recent theories such as TCA are framed. Block 2 becomes understanding CRE rather than just its performance. Market data, such as the value of freeholds, the likely outcome of rent reviews and the priorities of each landlord, now links the audit of existing CRE to performance metrics, which should go beyond cost per square metre to measures such as total CRE liability against profit. A new sub-block, CRE decision variables and weighting, recognises that firms and individuals seek different benefits (Cooke et al., 2021b) and that decisions are subject to bias (Hammond et al., 1998).
+
+**Block 3** becomes formulating CRE strategy. A new first step identifies the CRE requirements arising from the corporate strategy. Because it is the C-suite that determines CRE strategy (Cooke et al., 2021a), these are created by senior management with input from the CRE team and finalised by a board decision. Two new sub-blocks bridge strategy and action: a CRE realignment plan for the portfolio, which is where the presence or absence of dynamic alignment becomes visible, and a proactive implementation plan, in effect a game plan for each property. As in military strategy, no plan survives first contact intact; after the first meeting with a landlord, tactics frequently need rewriting.
+
+**Block 4** separates asset management, acquisitions and disposals (Kämpf-Dern and Pfnür, 2014), with asset management first because adapting existing property is generally preferable to acquiring new space, and adds changing CRE practices. The value of CRE lies in its contribution to operations rather than its investment value (Kenley and Heywood, 2000), so a capital receipt from a sale and leaseback is not in itself added value: it creates a long-term rental commitment that reduces future agility.
+
+The authors acknowledge that the framework is conceptual and needs testing in practice, and that risk is still to be incorporated. Its strengths and limitations are considered further in the companion critique chapter.
+
+### 7.4 The models compared
+
+Table 9 summarises the focus, contribution and principal limitation of each model discussed in Sections 5 to 7.
+
+**Table 9: CRE alignment models compared**
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Model**                                **Contribution**                                             **Principal limitation**
+  ---------------------------------------- ------------------------------------------------------------ ---------------------------------------------------------
+  **Nourse and Roulac (1993)**             Root of most models; two-way links between strategy levels   Written for a single property decision; tactical; dated
+
+  **De Jonge (1996)**                      Added values moving CRE from cost to asset                   No direction of change; leases absent
+
+  **Weatherhead (1997)**                   CRE within corporate strategy; no generic strategy           Complex, one-directional flowchart
+
+  **O'Mara (1999)**                        Three mindsets; strategic mindset widely adopted             US office and scale bias; no process of change
+
+  **Edwards and Ellison (2004)**           Feedback loops; formulation separate from implementation     Business objectives enter only indirectly
+
+  **Osgood (2004)**                        Recognises complex connections; tested with clients          Office-centric; supporting rather than aligning
+
+  **Lindholm et al. (2006)**               Links CRE strategies to shareholder wealth                   Uni-directional; strategies not interlinked
+
+  **Scheffer et al. (2006)**               Attempts to measure alignment                                Opaque scoring; hard to replicate
+
+  **Appel-Meulenbroek et al. (2010)**      Applies strategic thinking to CRE                            High-level thinking rather than a model
+
+  **Haynes (2012)**                        Simple, cohesive graphic                                     Too neat; office-centric
+
+  **Gibler and Lindholm (2012)**           Adds sustainability; empirical test                          Still either revenue or profit; growth-focused
+
+  **Then et al. (2014)**                   Feedback between business and FM domains                     Office FM-centric
+
+  **Heywood and Arkesteijn (2018)**        Synthesis of fourteen models; includes implementation        Indicative feedback only; thin implementation
+
+  **Arkesteijn (2019)**                    Makes stakeholder preferences explicit and measurable        Data-intensive; little on implementation
+
+  **Cooke and Appel-Meulenbroek (2024)**   Implementation, decision variables, full feedback            Conceptual; untested; risk not yet incorporated
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: author.*
+
+## 8. Practical CRE Alignment Checklist
+
+The checklist below follows the building blocks of Figure 15.
+
+### Understanding the business
+
+-   Is the change in corporate strategy clear, including its timescale and the confidence attached to it?
+
+-   Which drivers (business strategy, environment, metrics, workplace) have triggered the need for change?
+
+-   What scenarios should the CRE be able to accommodate, not just the central forecast?
+
+### Understanding the CRE
+
+-   Is the portfolio data complete and current: tenure, expiries, breaks and their conditions, reviews, liabilities?
+
+-   How does each property perform against business as well as cost metrics?
+
+-   Which properties are core, periphery or surplus?
+
+-   What drives each landlord, and what does the market offer for acquisitions and disposals?
+
+-   Has the firm agreed its decision variables and their weighting?
+
+### Formulating the CRE strategy
+
+-   What does the corporate strategy require of the CRE, and can the market deliver it in time?
+
+-   Has the strategy been challenged by the business units, finance and HR before board approval?
+
+-   Does the realignment plan build in flexibility for the next change, not just the current one?
+
+-   Is there a tactical plan, with alternatives, for each property?
+
+### Implementing and reviewing
+
+-   Has asset management of existing property been considered before acquisition?
+
+-   Are the risks of each disposal route, including residual liabilities, understood?
+
+-   Who monitors progress, and when will the effect on the business be reviewed?
+
+-   What has been learnt that should feed into the next cycle?
+
+## Summary
+
+CRE alignment is the process of keeping an organisation's real estate in step with what the business needs. It can be seen as the formulation of a CRE strategy, the process of implementing it, or both; this chapter has argued that it must be both, because a strategy that is not implemented is just a piece of paper. In a turbulent business environment alignment must be continual, and the capability of a portfolio to adjust, its dynamic alignment, depends on building the right forms of flexibility into it.
+
+Alignment models have developed over three decades, from lists of CRE strategies to syntheses and decision methods, but the progression has been fragmented and much of it rests on strategy theories that assume stability. The building blocks of Heywood and Arkesteijn (2018), as extended by Cooke and Appel-Meulenbroek (2024), provide a structure any organisation can use, though they still need testing in practice.
+
+### Eight things to remember
+
+1.  **CRE alignment can mean the formulation of a CRE strategy, the process of implementing it, or both; it needs to be both, as formulation accounts for only around 10% of a strategy's success.**
+
+2.  **Dynamic alignment is the capability of a portfolio to adjust smoothly as the business changes, and matters more in a turbulent environment than a perfect fit at a single moment.**
+
+3.  **Change is driven mainly by the business but sometimes by CRE events such as lease expiries, breaks and obsolescence.**
+
+4.  **Flexibility takes several forms and has a cost; the core and periphery structure helps decide where it is needed.**
+
+5.  **The alignment flowchart runs from four inter-connected drivers through the need for change, formulation and implementation to alignment.**
+
+6.  **Alignment models fall into four categories: strategy lists, process frameworks, visual maps, and synthesis and decision frameworks.**
+
+7.  **Nourse and Roulac (1993), the most cited source, was written to link a specific property decision to corporate strategy, not as a portfolio alignment model.**
+
+8.  **Heywood and Arkesteijn (2018) distilled earlier models into four building blocks; Cooke and Appel-Meulenbroek (2024) extend these into implementation and add decision variables, full feedback and the role of the C-suite.**
+
+## Bibliography
+
+Appel-Meulenbroek, R., Brown, M.G. and Ramakers, Y. (2010) 'Strategic Alignment of Corporate Real Estate', in *Proceedings of the 17th ERES Conference*, 23--26 June, Milan, Italy.
+
+Arkesteijn, M., Valks, B., Binnekamp, R., Barendse, P. and De Jonge, H. (2015) 'Designing a Preference-Based Accommodation Strategy: A Pilot Study at Delft University of Technology', *Journal of Corporate Real Estate*, 17(2): 98--121.
+
+Arkesteijn, M.H. (2019) *Corporate Real Estate Alignment: A Preference-Based Design and Decision Approach*. PhD thesis. Delft: TU Delft.
+
+Barney, J. (1991) 'Firm Resources and Sustained Competitive Advantage', *Journal of Management*, 17(1): 99--120.
+
+Beer, M., Voelpel, S.C., Leibold, M. and Tekie, E.B. (2005) 'Strategic Management as Organizational Learning: Developing Fit and Alignment through a Disciplined Process', *Long Range Planning*, 38(5): 445--465.
+
+Brown, S. and Blackmon, K. (2005) 'Aligning Manufacturing Strategy and Business-Level Competitive Strategy in New Competitive Environments: The Case for Strategic Resonance', *Journal of Management Studies*, 42(4): 793--815.
+
+Christensen, C.M., Raynor, M.E. and Verlinden, M. (2001) 'Skate to Where the Money Will Be', *Harvard Business Review*, 79(10): 72--81.
+
+Cooke, H. (2003) 'Mitigating Corporate Real Estate Liabilities by Managing Both Sides of the Landlord and Tenant Equation: The Reluctant Landlord® Scenario', *Journal of Corporate Real Estate*, 5(2): 165--172.
+
+Cooke, H. (2004) 'FRS 12: Guidance on Implementation for Corporate Real Estate Managers', *Journal of Corporate Real Estate*, 6(4): 309--324.
+
+Cooke, H. and Appel-Meulenbroek, R. (2024) 'A Multi-Disciplinary View on a Corporate Real Estate Alignment Model', *Journal of Corporate Real Estate*, 26(1): 5--20.
+
+Cooke, H. and Woodhead, S. (2008) 'Break Strategy -- The Key to Breaking Out', *Journal of Corporate Real Estate*, 10(2): 110--120.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019a) 'Adjustment of Corporate Real Estate During a Period of Significant Business Change', *International Journal of Strategic Property Management*, 23(3): 171--186.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019b) 'Is the Much-Discussed Agility of Corporate Real Estate Visible in Practice? An Empirical Study of the Relationship between Business Metrics and Surplus Property', *International Journal of Strategic Property Management*, 23(4): 227--243.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2021a) 'Lifting the Lid on the Black Box of Corporate Real Estate Decision Making: Dealing with Surplus Property', *Journal of European Real Estate Research*, 14(1): 100--119.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2021b) 'Inhibitors and Facilitators of Corporate Real Estate Dynamic Alignment', *Journal of European Real Estate Research*, 14(2): 274--295.
+
+De Jonge, H. (1996) 'De Toegevoegde Waarde van Concernhuisvesting', paper presented at the NSC Conference, Nieuwegein (cited in Scheffer et al., 2006).
+
+Edwards, V. and Ellison, L. (2004) *Corporate Property Management: Aligning Real Estate with Business Strategy*. Oxford: Blackwell.
+
+Eisenhardt, K.M. and Martin, J.A. (2000) 'Dynamic Capabilities: What Are They?', *Strategic Management Journal*, 21(10--11): 1105--1121.
+
+Gibler, K.M. and Lindholm, A.-L. (2012) 'A Test of Corporate Real Estate Strategies and Operating Decisions in Support of Core Business Strategies', *Journal of Property Research*, 29(1): 25--48.
+
+Gibson, V. (2000) 'Property Portfolio Dynamics: The Flexible Management of Inflexible Assets', *Facilities*, 18(3/4): 150--154.
+
+Gibson, V. (2001) 'In Search of Flexibility in Corporate Real Estate Portfolios', *Journal of Corporate Real Estate*, 3(1): 38--45.
+
+Gibson, V. and Lizieri, C. (1999) 'New Business Practices and the Corporate Property Portfolio: How Responsive is the UK Property Market?', *Journal of Property Research*, 16(3): 201--218.
+
+Hammond, J.S., Keeney, R.L. and Raiffa, H. (1998) 'The Hidden Traps in Decision Making', *Harvard Business Review*, 76(5): 47--58.
+
+Haynes, B., Nunnington, N. and Eccles, T. (2017) *Corporate Real Estate Asset Management: Strategy and Implementation*, 2nd edn. Abingdon: Routledge.
+
+Haynes, B.P. (2012) 'Corporate Real Estate Asset Management: Aligned Vision', *Journal of Corporate Real Estate*, 14(4): 244--254.
+
+Heywood, C. (2011) 'Approaches to Aligning Corporate Real Estate and Organisational Strategy', in *Proceedings of the 18th ERES Conference*, 15--18 June, Eindhoven, The Netherlands.
+
+Heywood, C. and Arkesteijn, M. (2017) 'Alignment and Theory in Corporate Real Estate Alignment Models', *International Journal of Strategic Property Management*, 21(2): 144--158.
+
+Heywood, C. and Arkesteijn, M. (2018) 'Analysing Fourteen Graphical Representations of Corporate Real Estate Alignment Models', *Journal of Corporate Real Estate*, 20(1): 16--40.
+
+Kämpf-Dern, A. and Pfnür, A. (2014) 'Best Practice, Best Model, Best Fit: Strategies and Models for Corporate Real Estate', *Journal of Corporate Real Estate*, 16(2): 97--125.
+
+Kenley, R. and Heywood, C. (2000) 'Corporate Real Estate Management Practice: Contrasts between Financial and Service Provision Priorities in Corporate and Government Organisations', in *Proceedings of the 16th Annual ARCOM Conference*, 6--8 September, Glasgow Caledonian University.
+
+Lindholm, A.-L., Gibler, K.M. and Leväinen, K.I. (2006) 'Modeling the Value-Adding Attributes of Real Estate to the Wealth Maximization of the Firm', *Journal of Real Estate Research*, 28(4): 445--475.
+
+Lizieri, C. (2003) 'Occupier Requirements in Commercial Real Estate Markets', *Urban Studies*, 40(5--6): 1151--1169.
+
+Luftman, J. and Brier, T. (1999) 'Achieving and Sustaining Business--IT Alignment', *California Management Review*, 42(1): 109--122.
+
+Luftman, J.N., Lewis, P.R. and Oldach, S.H. (1993) 'Transforming the Enterprise: The Alignment of Business and Information Technology Strategies', *IBM Systems Journal*, 32(1): 198--221.
+
+McGrath, R.G. (2013) *The End of Competitive Advantage: How to Keep Your Strategy Moving as Fast as Your Business*. Boston: Harvard Business Review Press.
+
+Mintzberg, H. and Waters, J.A. (1985) 'Of Strategies, Deliberate and Emergent', *Strategic Management Journal*, 6(3): 257--272.
+
+Mintzberg, H., Ahlstrand, B. and Lampel, J. (2009) *Strategy Safari: Your Complete Guide Through the Wilds of Strategic Management*, 2nd edn. Harlow: FT Prentice Hall.
+
+Nourse, H.O. and Roulac, S.E. (1993) 'Linking Real Estate Decisions to Corporate Strategy', *Journal of Real Estate Research*, 8(4): 475--494.
+
+O'Mara, M.A. (1999) *Strategy and Place: Managing Corporate Real Estate and Facilities for Competitive Advantage*. New York: The Free Press.
+
+Osgood, R.T. (2004) 'Translating Organisational Strategy into Real Estate Action: The Strategy Alignment Model', *Journal of Corporate Real Estate*, 6(2): 106--117.
+
+Porter, M.E. (1985) *Competitive Advantage: Creating and Sustaining Superior Performance*. New York: Free Press.
+
+Ramirez, R. and Wilkinson, A. (2016) *Strategic Reframing: The Oxford Scenario Planning Approach*. Oxford: Oxford University Press.
+
+Scheffer, J.J.L., Singer, B.P. and Van Meerwijk, M.C.C. (2006) 'Enhancing the Contribution of Corporate Real Estate to Corporate Strategy', *Journal of Corporate Real Estate*, 8(4): 188--197.
+
+Swayne, L.E., Duncan, W.J. and Ginter, P.M. (2006) *Strategic Management of Health Care Organizations*, 5th edn. Oxford: Blackwell.
+
+Teece, D.J. (2007) 'Explicating Dynamic Capabilities: The Nature and Microfoundations of (Sustainable) Enterprise Performance', *Strategic Management Journal*, 28(13): 1319--1350.
+
+Teece, D.J., Pisano, G. and Shuen, A. (1997) 'Dynamic Capabilities and Strategic Management', *Strategic Management Journal*, 18(7): 509--533.
+
+Then, D.S.S. (2005) 'A Proactive Property Management Model that Integrates Real Estate Provision and Facilities Services Management', *International Journal of Strategic Property Management*, 9(1): 33--42.
+
+Then, D.S.S., Tan, T.H., Santovito, R.F. and Jensen, P.A. (2014) 'Attributes of Alignment of Real Estate and Facilities Management to Business Needs: An International Comparative Analysis', *Journal of Corporate Real Estate*, 16(2): 80--96.
+
+Weatherhead, M. (1997) *Real Estate in Corporate Strategy*. Basingstoke: Macmillan.
+
+Woollam, C. (2004) 'Flexibility at Any Price? Challenging a Costly Convention on Leases', *Journal of Corporate Real Estate*, 6(1): 73--82.

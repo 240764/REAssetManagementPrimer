@@ -1,0 +1,384 @@
+# Outsourcing in Investment Real Estate Asset Management
+
+::: {.content-visible when-format="html"}
+![](../images/ch2/cover.png){.chapter-cover fig-alt="Cover page for Outsourcing in Investment Real Estate Asset Management"}
+:::
+
+## Introduction
+
+The chapter on the institutional investment landscape introduced real estate (fund, asset, property and facilities) operational management as, along with a range of inputs from typically external specialists, a four-tier hierarchy of roles, establishing that both real estate assets and real estate investors are heterogeneous. The organisational arrangements for delivering these roles are not fixed but vary between organisations and over time. It also previewed two conclusions that this chapter now develops in depth. The first is that most investors adopt some blend of in-house and outsourced delivery rather than committing wholly to one or the other. In addition, the common delegation chain running from capital provider through fund, asset and property manager to contractor creates recurring principal-agent problems.
+
+This chapter builds upon those contextual foundations and asks a more specific question. How might real estate investment organisations actually decide which functions to deliver in-house and which to procure from third parties?
+
+It examines the theoretical logic behind a bifurcated model that has dominated many UK multi-asset class institutional investment firms approach to the operational management of real estate for roughly three decades. Fund and asset management retained internally with property management being outsourced. It then turns to detailed empirical evidence on investors\' own perceived motives and problems with outsourcing, and the trade-offs involved in configuring outsourced supplier relationships. Finally, it examines recent evidence that this established model may itself be starting to move further, with implications that extend into asset management as well as property management. The chapter closes by drawing these threads together to show, what hybridity looks like in practice in the outsourcing decision specifically.
+
+**Core Content**
+
+Having read this chapter, hopefully you should have a better understanding of:
+
+-   how transaction cost economics and resource-based perspectives can help to explain why some real estate management tasks have historically been outsourced and others retained in-house.
+
+-   the bifurcated operating model adopted by many multi-asset class investment managers, and the market and organisational logic that sustained it.
+
+-   the specific principal-agent risks such as shirking, poaching, and vendor lock-in that arise in outsourced real estate management relationships, and the governance mechanisms used to manage them.
+
+-   the perceived advantages and disadvantages of outsourcing property and asset management, drawing on empirical evidence from institutional investors.
+
+-   the trade-offs involved in single-supplier versus multi-supplier outsourcing arrangements.
+
+-   recent evidence that the fund/asset management in-house, property management outsourced boundary in the investment management sector may itself be shifting, and the range of organisational responses this has produced.
+
+-   with reference to the occupier\'s parallel outsourcing decision, why the insource/outsource choice is rarely binary in practice.
+
+
+
+## Why Bifurcate? Theoretical Foundations
+
+Why might an organisation choose to keep some real estate operational management functions in-house while outsourcing others, rather than adopting a single delivery model across the board? Two complementary theoretical perspectives, both drawn from the wider organisational economics literature on the boundaries of the firm, shed some light on the question.
+
+In essence, transaction cost economics (TCE) and the resource-based view (RBV) are both concerned with the boundaries of the firm. They attempt to explain which activities organisations choose to perform themselves and which they obtain from external providers. TCE emphasises the cost and difficulty of managing transactions through markets, while RBV emphasises the protection and development of capabilities that create competitive advantage.
+
+**Transaction cost economics (TCE)** basically argues that the make-or-buy decision should turn on three task characteristics:
+
+-   *Asset specificity* refers to the degree to which the resources required to perform a task can be redeployed elsewhere without loss of value. In transaction cost economics, the term \"asset\" refers not to the real estate itself, but to the knowledge, relationships, systems or capabilities developed in order to perform a particular task. Where these resources are highly specific to one client, property, location or activity, outsourcing becomes more difficult because an external supplier has fewer opportunities to reuse them elsewhere. Examples of low asset specificity include rent collection, service charge accounting and routine maintenance coordination, where similar processes can be applied across many buildings and clients. Examples of high asset specificity include detailed knowledge of a particular estate, long-established occupier relationships, or specialist expertise in operating a complex asset type such as a shopping centre, life science campus or purpose-built student accommodation scheme.
+
+-   *Transaction frequency* refers to the extent to which *a task* is repeated. Again, it is not referring to the conventional real estate uses such as acquisitions, sales, lettings etc. So, in terms of outsourcing, frequency of task should be high, since routine, repeated transactions involving the tasks are more likely to justify the fixed costs of establishing external supplier relationships, contracts and monitoring systems.
+
+-   *Uncertainty* refers to the difficulty of specifying task requirements and measuring performance in advance. The extent to which required tasks and performance standards can be clearly specified in advance is key here should be high and uncertainty in measuring the performance of the task should be low, since well-defined tasks are easier to write contracts around and to monitor objectively.
+
+TCE provides a framework for understanding the relative attractiveness of internal and external delivery. It suggests that the costs and risks associated with alternative forms of governance will be influenced by characteristics such as asset specificity, uncertainty and transaction frequency. These characteristics affect rather than determine whether a task should be undertaken internally or outsourced. Rather, they affect the relative costs of different organisational arrangements, which must be considered alongside factors such as organisational capabilities, scale, control and strategic importance.
+
+Property management tends to score well against all three criteria. Compared to the main asset management tasks, rent collection, service charge administration and routine maintenance coordination are relatively more standardised, higher frequency, lower uncertainty tasks that can be specified in service level agreements and benchmarked across providers. Some asset management tasks, by contrast, can involve one-off, judgement-intensive decisions that are harder to specify and monitor at arm\'s length.
+
+However, as we will see with property management, routine, low-specificity activities will not necessarily be outsourced. Some organisations may retain such activities that others outsource because they already have the necessary capacity, because internal provision offers economies of scale or coordination, or because the activity generates information or capabilities that they regard as strategically valuable.
+
+**The resource-based view** offers a complementary theoretical framework, conceptualising the firm as a bundle of distinctive assets (again, skills, knowledge etc. rather than investment assets) and capabilities that can generate competitive advantage. It argues that internalisation of tasks is justified where an internal resource is valuable, scarce, difficult to replicate, and can be deployed effectively by the firm. Broadly, organisations should outsource activities that do not meet this bar, however operationally important those activities may be.
+
+Applied to real estate operational management, this framework helps to explain why many (but far from all) organisations have historically regarded asset management functions requiring market insight, negotiation skill, entrepreneurial repositioning capability as core competencies worth retaining in-house, while regarding property management as a largely commoditised, replicable function better sourced from external specialists who can achieve economies of scale across many clients. Of course, other real estate investment organisations outsource all real estate investment activities to external providers.
+
+Closely related to both perspectives is the concept of core competency, which recurs throughout the outsourcing literature. Interview-based research on institutional real estate investors finds this framing volunteered directly and repeatedly: one interviewee explained simply, \"we outsource all of our PM. PM is not to us what we would regard as core\"; another remarked that \"we just focus on the strategic part\... creating value\... that is the most important thing\" (Falkenbach et al., 2017).
+
+## The Bifurcated Model: Origins and Persistence
+
+These theoretical arguments provide one way of understanding why UK (and many international) multi-asset class investment managers converged, from the 1990s onward, on a markedly consistent operating model: fund and asset management retained in-house, property management outsourced, typically to large multi-service real estate advisory firms such as CBRE, JLL, Savills and Cushman & Wakefield, although also to independent specialist property management providers such as MAPP and Workman. This bifurcation separated strategic decision-making (fund management) and value-adding judgement (asset management) which were retained internally from routine operational execution (property management) rent collection, service charge administration, tenant liaison, maintenance coordination which were delegated externally.
+
+The persistence of this model for roughly three decades is itself notable. It is not simply that individual organisations independently reached the same TCE/RBV calculation. The pattern held so consistently across specialist real estate investment managers and broad-based multi-asset class managers alike that it came to function as something close to an industry norm for some categories of investor. This point is worth bearing in mind when we consider emerging evidence that this norm may now be fragmenting.
+
+Referring to investment management firms, one commentator observed, by 2018 \"the adoption of a wholly in-house business model by a fund manager is now effectively non-existent\" (Parker et al., 2019, 125). This reflects just how completely outsourced property management had become the default assumption within this segment of the market, even as some real estate specialist investors and most UK REITs continued to insource both functions.
+
+## Principal-Agent Risks in Outsourced Delivery
+
+The chapter on key institutional investors, assets etc. introduced the general principal-agent structure running through real estate operational management delegation. Emphasising misaligned incentives, a standard problem across many economic and non-economic exchanges, at each link in the investment chain, a principal relies on an agent who typically holds better information about the asset or task, creating scope for the agent\'s effort or behaviour to diverge from what the principal would want if fully informed. Outsourcing heightens these risks in specific, well-documented ways that are worth examining directly, since they recur throughout the evidence discussed later in this chapter.
+
+Three specific risks have been identified in the literature on property management:
+
+-   **Shirking** describes under-investment by the third party (external) provider in the outsourced service. For instance, a managing agent may rely on the client\'s service charge to fund third party delivery of a specialist task rather than maintaining its own in-house expertise, effectively pushing its own responsibilities onto the client\'s budget.
+
+-   **Poaching**, or information leakage, involves the misuse of client information. Because large third-party providers typically serve many clients simultaneously, they may have visibility of a client\'s rent review timetables, lease expiries and strategic plans that raises confidentiality and conflict-of-interest concerns, particularly where the same provider also acts for a competing investor in the same market.
+
+-   **Vendor lock-in** describes the risk that switching costs such as accumulated portfolio knowledge, embedded IT systems, transferred staff make it costly for a client to change provider even where service quality has deteriorated.
+
+Against these costs, arm\'s-length contractual governance can also strengthen accountability relative to an informal internal reporting line. Formal service level agreements, key performance indicators, and penalty and bonus structures allow clients to specify performance expectations explicitly and to enforce them in ways that can be harder to achieve with an internal colleague.
+
+Interviewees in one study of institutional investors made this point directly: outsourcing meant \"it is much easier to go after performance and deliverables when you\'ve got an arms-length relationship than when it\'s not arms-length. That\'s the key difference\" (Falkenbach et al., 2017). Outsourcing, in other words, can *increase* formal accountability even as it introduces new agency risks of its own --- a double-edged feature of market-based governance, and a more specific illustration of the general principal-agent theme carried forward from the chapter on key institutions, tasks etc.
+
+## Who Insources? Who Outsources? Evidence from Practice
+
+Task characteristics alone do not fully explain observed patterns of insourcing and outsourcing; investor characteristics, discussed in general terms in the chapter on key assets, investors etc., matter substantially too. A recurring empirical finding is that geographically or sectorally concentrated, real estate specialist organisations are considerably more likely to insource, while diversified, multi-asset class investors are considerably more likely to outsource. However, consistent with the heterogeneity theme, exceptions exist at both ends.
+
+Organisations that insource tend to share several characteristics:
+
+-   Their portfolios are geographically concentrated, facilitating a centralised operational platform and enabling deep sub-market knowledge that is genuinely difficult for outside providers to replicate. This is the high asset specificity condition that TCE predicts should favour internal delivery.
+
+-   Alternatively, they specialise in a particular real estate sector where similarly deep, hard-to-replicate expertise is not available.
+
+-   Their portfolio size, focus and structure tend to be relatively stable over time and they are able to invest in the fixed costs required to manage a relatively fixed portfolio.
+
+-   Critically, the organisation regards close relationships with occupiers as central to its business model and brand, not merely as one asset class among several.
+
+UK examples illustrate the pattern well. Traditional landed estates such as Grosvenor and Cadogan Estates, with concentrated central London holdings, mostly deliver property and asset management in-house, citing the need to build and protect customer relationships and to curate carefully the character of an estate that they have controlled for centuries.
+
+Nearly all major UK REITs such as Landsec, British Land, SEGRO, Great Portland Estates, Derwent London, Hammerson, Shaftesbury Capital insource asset and property management. Great Portland Estates, for example, states in its annual report that a close relationship with occupiers is vital to its success, and that managing all aspects of its portfolio in-house allows it to refine continually its understanding of what occupiers want (see Fick, 2015 for a discussion of the US REIT context). Specialist real estate operator-investors such as Tishman Speyer and Brookfield make similar arguments, framing in-house property management, leasing and development capability as a core source of competitive advantage and de-risking rather than a cost to be minimised.
+
+Organisations that outsource tend to share the opposite characteristics:
+
+-   They are diversified across sectors and/or geographies with limited concentration in any one location. As a result, a centralised in-house operational platform is harder to justify.
+
+-   Their portfolio composition and scale can often change in response to strategic and tactical allocation decisions or capital flows, making a variable cost outsourced model more attractive than a fixed cost internal team.
+
+-   Their primary business focus lies elsewhere e.g., multi-asset class investment management, insurance, pension provision. Property management is not regarded as central to organisational identity or competitive advantage.
+
+Multi-asset class investment managers such as M&G, Aberdeen, Federated Hermes, L&G and Aviva fall into this category in the UK market, as do most specialist real estate investment managers when serving segregated mandate clients. Notably, though, the largest of these specialist managers (CBRE Global Investors, LaSalle Investment Management, AEW) generally retain asset management in-house even while property management is delivered by third party providers, since asset management judgement is regarded as one of their core value propositions to clients.
+
+The boundaries are not always clean, however, and they are not static. The Crown Estate is a good illustration of both points at once. Despite owning a similarly concentrated central London portfolio to Grosvenor and Cadogan Estates, the Crown Estate outsourced property management for its Regent Street and St James\'s holdings to JLL in 2019 under a white-labelled arrangement (Regent Street Management Direct), while retaining asset management in-house.
+
+In 2024, however, the Crown Estate reversed this arrangement, bringing London property management back in-house and transferring the former JLL team to the Crown Estate (see Grecenko, 2024). A mandate that might, at the time it was signed, have looked like a settled long-term arrangement had within five years been judged no longer to serve the organisation\'s needs.
+
+British Land\'s much longer history with its Broadgate Estates subsidiary shows the same underlying point playing out over decades rather than years. Broadgate Estates was established as an external subsidiary to deliver property management for its Broadgate project and subsequently expanded to serve third-party clients as well. However, the third-party business was eventually sold to Savills while British Land brought its own portfolio\'s management back in-house (see Marten, 2018). So, arrangements considered settled can be revisited as competitive and relationship pressures shift, whatever timescale they operate on.
+
+Exceptions and edge cases of this kind are, in short, common, and any typology of who insources and who outsources should be read as a description of tendencies rather than a set of fixed rules.
+
+The Crown Estate\'s Regent Street holdings add a further point worth noting, because they show that the insource/outsource question examined in this chapter is analytically distinct from the question of capital ownership structure introduced in the chapter on key assets, institutions etc. Since 2010, much of the central London portfolio has been held through the Regent Street Partnership, a joint venture in which Norges Bank Investment Management (Norway\'s sovereign wealth fund) has progressively acquired stakes in individual properties (typically 25%, rising to 50% in some cases) alongside the Crown Estate\'s retained interest.
+
+Norges obtains investment exposure without taking on any operational role, placing it close to the \"indirect real estate investor\" end of the ideal-typical roles identified in the chapter on investors, assets etc. The Crown Estate, meanwhile, continues to act as asset manager, and now also property manager, on behalf of the partnership as a whole, including Norges\' share. This is a useful reminder that \"who owns the capital\" and \"who delivers the management\" are separate organisational choices that can, and often do, vary independently of one another.
+
+Bringing the theoretical and empirical material together, a useful checklist for approaching the insource/outsource decision in a specific case draws together the considerations raised throughout this chapter and the chapter on key institutions, assets, etc.
+
+-   How **critical** is the function to organisational performance?
+
+-   Is it a genuine **core competency** in the resource-based sense?
+
+-   Does the organisation have the internal **capability and capacity** to deliver it, including headcount constraints?
+
+-   Does insourcing fit the organisation\'s **culture**?
+
+-   How much internal **coordination** does value creation require, and how **complex** is the portfolio?
+
+-   What are the relative **financial costs**, and how important is cost **flexibility**?
+
+-   How important is **control** of the customer relationship as a source of competitive advantage?
+
+-   Are occupiers the organisation\'s principal **clients**?
+
+-   To what extent are the relevant assets **core versus specialised** i.e., how high is asset specificity in TCE terms?
+
+-   How **geographically concentrated** is the portfolio?
+
+-   Are **credible third-party providers** actually available in the market or sector?
+
+-   What is the risk of becoming **overly dependent** on a single supplier?
+
+-   How important is **customisation** versus standardisation?
+
+-   How important is **competitive tension** between rival providers?
+
+-   How important is **corporate branding** of the asset or portfolio to the investor\'s identity?
+
+In many cases, no single criterion may be decisive. The insource/outsource decision in practice reflects a weighing of several of these considerations simultaneously, and different weightings can produce different, equally rational, outcomes for different organisations.
+
+While the traditional distinction between asset management and property management remains useful, it could be argued that the characterisation of property management may be somewhat caricatured as a routine administrative function requiring little judgement. Many property management activities are technically complex, commercially significant and highly dependent on professional judgement. Decisions concerning maintenance priorities, service charge recovery, contractor selection, lease interpretation, occupier relations and regulatory compliance frequently require managers to balance competing objectives under conditions of uncertainty.
+
+Although asset managers typically occupy the more senior role within the investment management hierarchy, many decisions are effectively co-produced with property managers. Property managers possess relationships with, and detailed knowledge of, occupiers, buildings, contractors and local market conditions that is often unavailable to asset managers. Their operational experience and insights may therefore play an important role in shaping leasing strategies, capital expenditure programmes, maintenance plans and other asset-level decisions. The relationship is consequently better characterised as a collaborative and iterative process, in which operational experience informs strategy and strategic decisions influence operational activity, than as a simple hierarchy.
+
+## Motives and Problems: Evidence from Institutional Investors
+
+The most detailed empirical evidence on institutional investors\' own perceptions of outsourcing property management comes from a study of fifteen senior real estate professionals interviewed across the UK, the Netherlands and Finland (Falkenbach et al., 2017). Their findings are broadly consistent with the wider business process outsourcing literature but contain several findings specific to the real estate context that are worth examining in detail.
+
+On outsourcing structures, the study identified two broad contractual models:
+
+-   In **\"Model A,\"** the investor retains direct contractual relationships with individual service providers (cleaning, security, maintenance contractors), with the outsourced property manager coordinating but not contracting directly. This preserves investor control over service providers but increases the investor\'s coordination burden.
+
+-   In **\"Model B,\"** the outsourced property manager holds the contractual relationships with service providers directly, acting as a single point of contact for the investor. This reduces the investor\'s coordination burden but transfers a degree of control to the property manager.
+
+Interviewees adopting Model A generally cited a desire to retain direct control and oversight of service delivery. Several also described a broader trend toward consolidating the number of property managers used, moving from many small local suppliers toward fewer, larger, more capable national or regional providers. This was partly to reduce the internal burden of managing multiple relationships, and partly because larger providers offered stronger negotiating leverage and broader specialist capability.
+
+On motives, four themes dominated:
+
+-   **Flexibility and risk transfer** emerged repeatedly. Outsourcing allows investors to convert fixed operational costs into variable ones, absorbing fluctuations in portfolio size and composition without the burden of hiring and firing internal staff. This can be a particularly valuable attribute for investors whose portfolios change materially in response to acquisitions, disposals or shifts in strategic allocation across sectors.
+
+-   **Accountability and quality control**, discussed earlier, was cited as a genuine advantage of arm\'s-length relationships.
+
+-   **Focus on core competency** was, as in the wider outsourcing literature, one of the most consistently cited motives, closely tied to a desire to keep headcount low and concentrate internal resources on investment and asset management activities regarded as the organisation\'s value-adding function.
+
+-   **Access to specialist expertise and quality improvement** was also prominent. Large third-party providers were seen as better able to retain specialists in areas such as sustainability, health and safety, and building services, and to bring innovation and best practice learned across a wide client base. Albeit several interviewees noted, with some scepticism, that this expected benefit did not always materialise in practice, since the providers\' own business models (fee compression, staff turnover) sometimes undermined their ability to deliver genuinely proactive, innovative service.
+
+Notably, and perhaps counterintuitively, cost savings did not emerge as a primary driver of outsourcing decisions in this research. Almost every respondent explicitly stated that cost reduction was not the intended or achieved outcome, and several observed that driving fees down too aggressively risked compromising service quality.
+
+Part of the explanation is structural. In a UK market where full-repairing-and-insuring (FRI) leases predominate, a substantial share of property management cost is recoverable from tenants through the service charge. Theoretically, if self-managed, service charge provision can be a profit rather than a cost centre. As a result, outsourcing does not straightforwardly reduce the landlord\'s own cost base in the way that outsourcing an internally-funded function typically would.
+
+This finding is corroborated by the wider practitioner literature and is an important corrective to a common assumption that outsourcing is primarily a cost-cutting exercise. The recurring theme in the interview research was rather the trade-off between cost and service quality, with several respondents explicitly stating a preference for paying a market-level fee in return for better performance rather than driving down price.
+
+On problems, the study\'s findings align closely with the theoretical treatment of principal-agent risk discussion earlier, but add texture:
+
+-   **Loss of customer relationship and reduced flexibility of resource deployment** were frequently cited. Investors described being unable to redeploy resource informally to projects requiring extra attention once a formal contract was in place. Several were concerned about the loss of the \"eyes and ears\" function that in-house staff had previously provided supplying early warning of tenant dissatisfaction or emerging problems, which some felt was now delayed or lost entirely in the reporting chain.
+
+-   **Staff turnover in the property management sector** emerged as a recurring and specific concern. Interviewees widely perceived the sector as low margin and low status producing high staff churn that damaged continuity of service and frustrated occupiers who found themselves repeatedly re-explaining their circumstances to new contacts.
+
+-   **Data and IT system control** was another recurring theme. Investors were divided over whether property managers should use the investor\'s own systems (preserving data control and easing any future change of provider) or the provider\'s systems (allowing the provider to achieve economies of scale in technology, provided processes could be standardised across the provider\'s client base rather than customised for each client, which several respondents observed undermined the promised efficiency gains).
+
+## How Many Suppliers? Configuring the Outsourced Relationship
+
+A further, distinct organisational decision concerns not whether to outsource but how many third-party providers to engage. A single-supplier arrangement can offer some advantages:
+
+-   economies of scale in procurement and delivery,
+
+-   streamlined and consistent communication and reporting,
+
+-   a single point of accountability,
+
+-   consistency of service standards across the portfolio, and
+
+-   stronger negotiating leverage with the supplier due to the scale of the mandate.
+
+Against this must be weighed some risks
+
+-   high switching costs and consequent dependency,
+
+-   vulnerability to supplier underperformance in the absence of competitive pressure,
+
+-   lack of resilience should the supplier fail or be acquired,
+
+-   the likelihood that no single provider offers best-in-class capability across every sector and geography in a diversified portfolio,
+
+-   and less scope for learning and knowledge exchange between providers.
+
+A multi-supplier arrangement can reduce these trade-offs offering several advantages.
+
+-   It maintains competitive tension between providers,
+
+-   gives access to specialist expertise in different markets or sectors,
+
+-   reduces concentration risk.
+
+-   allows performance benchmarking across providers,
+
+-   and makes it easier to replace an underperforming supplier without disrupting the whole portfolio.
+
+But its costs include
+
+-   more complex coordination,
+
+-   greater risk of inconsistent reporting, systems and service levels across the portfolio,
+
+-   potentially higher aggregate management costs,
+
+-   the need for greater internal resource to manage multiple relationships,
+
+-   and the risk that suppliers compete destructively rather than collaborate constructively.
+
+Practitioner commentary and recent industry discussion suggest that some larger institutional investors have converged, in practice, on an intermediate solution of several suppliers. This quantity is thought to strike a workable balance. This is a good illustration of how organisational solutions in this field rarely sit at either extreme of a spectrum, and of how \"optimal\" configurations continue to be actively debated and revised within the industry, rather than settled once and for all.
+
+## Is the Established Boundary Shifting? Further Unbundling of Real Estate Asset Management
+
+The bifurcated model for multi-asset class real estate investment management firms described above (fund and asset management in-house, property management outsourced) has held fairly consistently among UK multi-asset class investment managers for roughly three decades. There are signs that the established boundary may be shifting again, with the boundary between what is kept in-house and what is delegated externally moving upward to encompass elements of asset management as well as property management, although the extent and durability of this change remain uncertain.
+
+Several structural pressures appear to be driving this shift.
+
+-   In the UK, a decline of large, diversified balanced real estate funds, historically the vehicles supporting sizeable in-house asset management teams spanning office, retail, industrial and residential sectors, has been driven by a combination of factors. These include a shift among defined benefit pension schemes toward liability-driven investment strategies, the transition from defined benefit to defined contribution pension provision, and the revival of fixed income as an attractive alternative to core, illiquid real estate following the end of the \"cheap money\" era that followed the global financial crisis.
+
+-   More fundamentally, the underlying problem seems to be one of specialist knowledge rather than simply one of demonstrating expertise to investors. A small generalist team of perhaps two or three fund managers is unlikely to be able to provide, in-house, the depth of sub-sector knowledge that 20+ distinct real estate subsectors demand (the \"nichification\" already introduced in the chapter on institutions, assets etc.), where a generation ago three or four broad sectors would have sufficed. This is a straightforward resource-based-view problem. The knowledge required is rare and hard to replicate, and a small team cannot plausibly hold it across so many niches simultaneously.
+
+-   A related driver is the need for repositioning expertise. Structural change in sectors such as shopping centres and offices has increased demand for active, entrepreneurial interventions by real estate asset managers. Early evidence suggests generalist investment managers are increasingly responding by outsourcing this capability to specialist platforms rather than building it internally, reflecting the same underlying constraint. The depth of expertise required now exceeds what a generalist team can plausibly maintain across many subsectors simultaneously.
+
+-   Fee compression and cost pressure, echoing the broader \"Vanguardization\" of the investment management sector driven by growing investor expectations of low, transparent fees, has also pushed multi-asset class investment managers toward restructuring how real estate management costs are borne. In some cases, this can involve shifting asset management costs from the manager\'s own income statement (as employee costs) to fund-level expenses (as third-party fees), a change that can leave headline management fees broadly stable while altering where operational costs actually fall.
+
+-   Finally, the changing competitive landscape, in which global alternative asset managers such as Blackstone, Brookfield, KKR and Apollo integrate capital raising, investment and operational execution within large multi-sector platforms, has intensified competitive pressure on multi-asset class investment managers with smaller portfolios of real estate asset under management. This tends to reinforce the case for partnering with, or acquiring, specialist operating capability rather than attempting to build it from scratch internally.
+
+Several distinct, non-mutually-exclusive organisational responses to these pressures can be identified.
+
+-   The first, most incremental, is gradual internal capacity withdrawal, where in-house asset management headcount is allowed to decline through natural staff turnover, often combined with extended property management mandates in which existing property management suppliers absorb additional, more asset-management-like responsibilities for assets that tend to require less management. This approach avoids the reputational and organisational disruption of formal redundancy programmes, but risks a gradual, hard-to-reverse loss of institutional knowledge and the departure of an organisation\'s expertise amid uncertainty.
+
+-   The second is deliberate, structured outsourcing to specialist asset management providers. Recent UK examples include M&G\'s mandating of the retail specialist REIT NewRiver to asset manage part of its retail park and shopping centre portfolio, and a broadly parallel mandate to CBRE\'s Sovereign Centros platform (a specialist retail asset management business operating semi-autonomously within CBRE following acquisition) for a separate mixed-use portfolio (see Norman, 2022, NewRiver, 2023). These arrangements are structured as capital-light, fee-generating partnerships for the specialist provider, and as a way for the multi-asset class investment management firm to access deep sector-specific operational expertise without building it internally.
+
+-   A third, more distinctive pattern is what might be termed \"outsource externally, then internalise the provider.\" Royal London Asset Management\'s engagement of Shoreline Partners in 2022 to provide asset management for its healthcare portfolio, followed by RLAM\'s acquisition of Shoreline in 2025 and the subsequent launch of a healthcare REIT, illustrates how outsourcing can function not as a permanent settlement but as a capability-testing phase that precedes internalisation (see Baba, 2025). This is consistent with theoretical perspectives from strategy and organisational economics that treat outsourcing and inter-firm alliances as a form of real option, allowing firms to access and evaluate specialist capability before committing to internalise it (or not). The resulting structure, an arm\'s-length investment vehicle substantially funded by the parent group, built around internally originated specialist expertise, may be best understood as a layered hybrid rather than either conventional outsourcing or conventional insourcing.
+
+-   A fourth pattern is the platform partnership, or operating-partner model, in which the investment manager acts principally as capital provider while a specialist operating partner handles asset and property management. M&G\'s long-standing partnership with the logistics specialist M7 Real Estate (Project King, subsequently rebranded the Active Growth Logistics Partnership) is a well-established UK example. Norges Bank Investment Management\'s joint venture with Prologis and the Canada Pension Plan Investment Board/GIC-backed Scion Student Communities platform illustrate similar structures internationally. These partnerships blur the boundary between asset and property management, with the operating partner typically responsible for both, and have proven particularly durable in highly operationally intensive sectors such as purpose-built student accommodation and the residential private rented sector.
+
+It is worth pausing on the word \"platform\" itself, since it is used in at least two distinct senses across this chapter and the wider industry and conflating them risks confusion. It tends to be hard to find good definitions in this context.
+
+Earlier in this section, \"platform\" was used loosely to describe the specialist third-party providers (Sovereign Centros, M7 Real Estate) or advisory firms that generalist multi-asset class management firms outsource to or partner with who are, essentially, an established supplier of scale. Within institutional real estate development and investment practice, however, particularly in build-to-rent (BTR) and purpose-built student accommodation (PBSA), \"platform\" is more typically used in a fuller organisational sense. It describes vertically integrated structures that raise capital, provide development capability, and deliver operational management across a portfolio of assets, enabling scalable delivery in segments characterised by high coordination requirements, operational intensity, and asset illiquidity.
+
+Greystar, one of the largest operators in institutional rental housing globally, describes itself in exactly these terms, as a \"leading, fully integrated real estate platform offering expertise in investment management, development, and management of rental housing properties globally\" explicitly emphasising the integration of investment management, development and construction, and property management within a single organisation operating across many institutional clients\' portfolios (see Greystar, 2026). In this usage, \"platform\" denotes an organisational structure that bundles capabilities generalist investors cannot easily replicate, rather than a digital marketplace connecting buyers and sellers. However, although data and digital systems are increasingly emphasised by these organisations as a further source of competitive advantage alongside operational scale and specialist expertise, the use of the term tends to be distinct in the real estate sector.
+
+A central conclusion of this emerging literature is that these approaches are not mutually exclusive, sequential stages, or competing models between which a firm must choose once and for all. A single multi-asset class investment management firm may deploy several of them simultaneously across its portfolio, calibrated to the management intensity of different assets and sectors. This is basically the same underlying concept introduced in the chapter on key investors, assets etc., now applied to the asset management boundary rather than only to the property management boundary.
+
+For predictable, low intervention, low tenant interaction assets, internalised asset management supported by outsourced property management may remain entirely adequate. For operationally intensive, specialist sectors such as healthcare, PBSA, BTR, or life sciences, effective delivery of operational management tasks seems to increasingly require access to scalable specialist operating platforms that most generalist multi-asset class managers cannot economically replicate in-house.
+
+## A Parallel Decision: The Occupier\'s Perspective
+
+Another chapter introduced the occupier\'s perspective on real estate management in general terms. It is worth returning to briefly here, because the occupier\'s own outsourcing decision, developed in the corporate real estate management (CREM) literature, mirrors the investor-side arguments examined throughout this chapter.
+
+Occupiers deciding whether to insource or outsource their own facilities and property management functions weigh essentially the same considerations as investors such as the ability to focus internal resources on core business activities and potential cost reduction, against the risk of reduced service quality and the agency costs associated with an external provider managing space bound up with the occupier\'s own operations, staff experience and brand (Gibler and Black, 2004).
+
+Just as investors worry about losing the tenant relationship when property management is outsourced, occupiers worry about losing control over the employee and customer experience their premises deliver, to an intermediary that, in one influential formulation, may bring \"a dissimilar caring attitude\" than an in-house team with a direct stake in the outcome (Le Bon and Hughes, 2009). Both concerns point to the same underlying principle carried through this chapter. The case for insourcing strengthens wherever a function is closely bound up with an organisation\'s core relationships and identity and weakens wherever it is genuinely commoditised.
+
+This convergence is precisely why recent UK commentary from investor-side practitioners has begun to question whether the conventional outsourced property management model adequately serves the occupier relationship it ultimately depends on. Bill Hughes of Legal & General Investment Management argued publicly in 2018 that the common presumption in favour of outsourced property management \"is no longer fit for purpose,\" since introducing an intermediary between owner and occupier can produce a managing agent that lacks the alignment, motivation or skillset to serve occupiers\' needs effectively --- a criticism that echoes, from the investor side, exactly the concern CREM researchers have raised about occupiers\' own outsourcing decisions.
+
+## Hybridity in the Outsourcing Decision
+
+The chapter institutions, assets etc. established that blended and hybrid arrangements are the empirical norm in real estate management generally. This chapter has shown, in more granular detail, what that hybridity actually looks like once attention turns specifically to the outsourcing decision.
+
+This hybridity operates at four distinct levels:
+
+-   **The contractual model.** Even within a fully outsourced property management function, the Model A/Model B distinction discussed above shows that \"outsourced\" does not necessarily mean a single, uniform loss of control. An investor can outsource execution while retaining direct contractual relationships with underlying service providers, or delegate that layer too.
+
+-   **The supplier count.** A previous section above showed that the choice is not just outsource-or-not but how many providers to engage, with most large investors seeming to converge on an intermediate number rather than either extreme.
+
+-   **The organisational boundary itself.** It was also shown that the boundary between insourced and outsourced functions is not only blended across functions at a point in time but may be staged over time. Outsourcing arrangements can function as capability-testing phases ahead of eventual acquisition and internalisation, as in the RLAM/Shoreline case, or as platform partnerships that deliberately blend asset and property management within a single operating relationship, as in the M7/M&G and Prologis/Norges examples.
+
+-   **The asset itself, calibrated to management intensity.** The same organisation may run an entirely different insource/outsource configuration for a predictable, single-let logistics asset than for an operationally intensive healthcare or student accommodation scheme.
+
+This should inform how you approach case studies and problems. Rather than asking \"should this organisation insource or outsource?\" as though a single, portfolio-wide answer were being sought, it is generally more productive to ask a more granular set of questions:
+
+-   Which specific tasks, for which specific assets, are we discussing?
+
+-   What does the theory suggest about the asset specificity and definability of those tasks?
+
+-   What does the organisation\'s business model and culture suggest about where it perceives its core competitive advantage to lie?
+
+-   How mature and capable is the relevant third-party supply market?
+
+-   How does the answer differ across sub-portfolios or asset types within the same organisation?
+
+-   How might the answer change as market conditions, portfolio composition, or the organisation\'s own strategy evolve?
+
+**Key Points**
+
+-   This chapter examines how real estate investment organisations decide which fund, asset, property and facilities management functions to deliver in-house and which to buy in from third parties. It builds on the roles and tasks set out in the chapter on key institutions, tasks, assets etc., and on its themes of heterogeneity, change and hybridity.
+
+-   Transaction cost economics and the resource-based view give complementary explanations for the bifurcated model that dominated UK multi-asset class investment management for roughly three decades.
+
+-   Tasks with low asset specificity, high transaction frequency and low uncertainty suit market-based governance (outsourcing). These are largely property management tasks.
+
+-   Tasks that draw on scarce, hard-to-replicate internal capability, and are a genuine source of competitive advantage, suit hierarchical governance (insourcing). These are largely asset management tasks.
+
+-   This logic helps explain why real estate specialists mostly insource while diversified multi-asset class investors mostly outsource. Consistent with the heterogeneity theme, there are notable exceptions on both sides.
+
+-   Outsourcing turns the general principal-agent risks from the chapter on key institutions, assets etc. into specific, well-documented problems: shirking, poaching and information leakage, and vendor lock-in.
+
+-   Arm's-length contractual governance can also strengthen accountability compared with informal internal reporting.
+
+-   Evidence from institutional investors shows that the main perceived benefits of outsourcing property management are flexibility, risk transfer, focus on core competency and access to specialist expertise.
+
+-   Cost reduction is, somewhat counterintuitively, rarely the main motive.
+
+-   The main concerns in practice are loss of the customer relationship, loss of informal coordination, and staff turnover in the third-party supply chain.
+
+-   How many suppliers to engage is a separate organisational choice. Most large investors converge on an intermediate number that balances competitive tension against coordination cost.
+
+-   Recent evidence suggests the bifurcated boundary may itself be shifting. Some multi-asset class investment managers are extending market-based and hybrid governance into asset management tasks previously seen as core.
+
+-   The pressures behind this shift include the decline of diversified balanced funds, growing sector specialisation, fee compression and competition from global alternative asset managers.
+
+-   Emerging responses include incremental capacity withdrawal, deliberate structured outsourcing, "outsource-then-acquire" strategies and platform partnerships.
+
+-   These responses are not mutually exclusive. They form a toolkit that firms can use at the same time across different parts of a portfolio, calibrated to how management-intensive the assets are.
+
+-   Occupiers make a parallel decision about whether to insource or outsource facilities and property management, and it echoes the investor-side view.
+
+-   The case for insourcing strengthens wherever a function is closely bound up with an organisation's core relationships and identity. It weakens wherever the function is, or can be, commoditised.
+
+## References
+
+Baba, R. (2025) *RLAM brings healthcare real estate specialist in-house to drive £1bn investment.*\
+<https://realassets.ipe.com/news/rlam-brings-healthcare-property-manager-in-house-to-drive-1bn-investment/10131304.article>
+
+Falkenbach, H., Jylhä, T., Levy, D., McAllister, P. and Remøy, H. (2017) Outsourcing property management? An evaluation of the rationales and motivations. *SSRN Electronic Journal*. doi: 10.2139/ssrn.3339252.
+
+Fick, D. (2015) *Challenging REIT Property Management Orthodoxy*. Johns Hopkins Carey Business School. Available at: https://www.cpexecutive.com/media/pdfs/REIT-Whitepaper.pdf
+
+Gibler, K. and Black, R. (2004) Agency risks in outsourcing corporate real estate functions. *Journal of Real Estate Research*, 26(2), 137--160.
+
+Greystar (2026) *Global Real Estate Services*. Available at: <https://www.greystar.com/business>
+
+Grecenko, E. (2024) *Crown Estate takes on JLL London property management team.* <https://www.estatesgazette.co.uk/news/crown-estate-takes-on-jll-london-property-management-team/>
+
+Le Bon, J. and Hughes, D.E. (2009) The dilemma of outsourced customer service and care: Research propositions from a transaction cost perspective. *Industrial Marketing Management*, 38, 404--410.
+
+Marten, E. (2018) *Savills acquires British Land's third-party property management portfolio.* <https://quoteddata.com/2018/05/savills-acquires-british-lands-third-party-property-management-portfolio/>
+
+NewRiver (2023) *Annual Report and Accounts 2023*. Available at: https://www.nrr.co.uk
+
+Norman, P. (2022) M&G shakes up asset management with trio of appointments. *CoStar*. Available at: https://www.costar.com/article/830204297/mg-shakes-up-asset-management-with-trio-of-appointments
+
+Parker, D., Moss, A., McNamara, P. and Goodchild, R. (2019) Fund management. In: MacGregor, B., Schulz, R. and Green, R. (eds) *Routledge Companion to Real Estate Investment*. Abingdon: Routledge.

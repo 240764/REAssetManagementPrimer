@@ -1,0 +1,87 @@
+project:
+  type: book
+  output-dir: _book
+  # Google Search Console verification (copied to the site as-is)
+  resources:
+    - googleb93a4b5631639b32.html
+
+book:
+  title: "Real Estate Asset Management: A Primer"
+  author:
+    - name: Pat McAllister
+      affiliations:
+        - name: "Department of Real Estate and Planning, University of Reading"
+    - name: Howard Cooke
+      affiliations:
+        - name: "Department of Real Estate and Planning, University of Reading"
+  date: "2027-01-01"
+  publisher: "Department of Real Estate and Planning, University of Reading"
+  site-url: https://240764.github.io/REAssetManagementPrimer/
+  repo-url: https://github.com/240764/REAssetManagementPrimer
+  repo-actions: [edit, issue]
+  downloads: [pdf]
+  search: true
+  # Shown at the foot of every page
+  page-footer:
+    left: "Pat McAllister and Howard Cooke · Department of Real Estate and Planning, University of Reading"
+  # Link previews when pages are shared (LinkedIn, Teams, Slack etc.)
+  open-graph: true
+  twitter-card: true
+  chapters:
+    - index.qmd
+    - part: "Investment Real Estate Asset Management"
+      chapters:
+        - chapters/01-iream-in-context.qmd
+        - chapters/02-outsourcing.qmd
+        - chapters/03-active-management.qmd
+        - chapters/04-environmental-performance.qmd
+        - chapters/05-transaction-execution.qmd
+    - part: "Corporate Real Estate Asset Management"
+      chapters:
+        - chapters/06-cream-in-context.qmd
+        - chapters/07-business-strategy-and-change.qmd
+        - chapters/08-decision-making.qmd
+        - chapters/09-performance-measurement.qmd
+        - chapters/10-changing-workplace.qmd
+        - chapters/11-alignment-1.qmd
+        - chapters/12-alignment-2-critique.qmd
+        - chapters/13-building-owner.qmd
+    - chapters/14-conclusion.qmd
+
+filters:
+  - wide-tables.lua
+
+# Chapters are numbered automatically; section numbers inside each
+# chapter (1., 1.1 ...) are written into the text, so Quarto leaves them alone.
+number-sections: true
+number-depth: 1
+
+format:
+  html:
+    theme:
+      light: cosmo
+      dark: darkly
+    css: styles.css
+    toc: true
+    toc-depth: 3
+    smooth-scroll: true
+    reference-location: margin
+    lightbox: auto        # click an image (e.g. a cover) to enlarge it
+  pdf:
+    pdf-engine: xelatex
+    documentclass: scrreprt
+    papersize: a4
+    geometry: [margin=25mm]
+    toc: true
+    toc-depth: 1
+    colorlinks: true
+    lang: en-GB
+    include-in-header:
+      text: |
+        % Number chapters only; section numbers are already in the text
+        \setcounter{secnumdepth}{0}
+        % Sideways pages for the widest cash-flow tables
+        \usepackage{pdflscape}
+
+lang: en-GB
+date-format: "MMMM YYYY"   # matches the covers: "January 2027"

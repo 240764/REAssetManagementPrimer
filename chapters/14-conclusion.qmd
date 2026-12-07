@@ -1,0 +1,147 @@
+# Conclusion {.unnumbered}
+
+::: {.content-visible when-format="html"}
+![](../images/ch14/cover.png){.chapter-cover fig-alt="Cover page for Conclusion"}
+:::
+
+This primer has looked at real estate asset management from two directions. Chapters 1-5 took the perspective of institutional investors and the organisations that manage real estate on their behalf. Chapters 6-13B took the perspective of the corporate occupier, for whom real estate is an operational resource rather than an investment. The two parts ask different questions of the same buildings. Yet many of the same themes have run through both, and it is worth stepping back to identify them, to look at where the two perspectives meet, and to be clear about what has been left out.
+
+-   **Delegation.** In many real estate investment organisations, operational management is organised through a long chain of principals and agents: beneficiaries, trustees and clients, fund managers, asset managers, property and facilities managers, brokers, valuers, lawyers, surveyors and other specialists. Particularly where third-party providers are used, each link creates a potential gap between the interests of the party delegating the work and those of the party doing it. Occupiers face a version of the same problem inside the firm. Strategic decisions about the portfolio are usually taken by the board or senior executives, while the corporate real estate manager advises, informs and implements, often through outsourced providers managed by a small in-house team.
+
+-   **Information.** Real estate information tends to be dispersed, partly private and costly to collect, and valuable information is often held by whoever is closest to a building, a transaction or a market. Much of the work of asset management consists of getting that information to the people with the authority to act on it, and much of the risk lies in that information being missed, misinterpreted, delayed or used in someone else's interest. For occupiers, the hardest information to obtain can often be about the business itself - where it is heading, how much space it will need and for how long. Property commitments routinely outlast the business strategies that justified them.
+
+-   **Judgement and decision-making.** The value of an asset depends not only on its current income but on what can be done with it. Whether in estimating the scope for active management, the return from an environmental improvement or the price to bid for an acquisition, the asset manager is often required to make judgements about a specific asset for which published, average evidence is only a starting point. Chapters 6-13 looked more closely at how such judgements are made. Decisions are shaped by mental shortcuts, organisational politics and the preferences of powerful individuals as well as by analysis, and expertise may not remove bias. Uncertainty and bias are different problems, and a well-structured decision process can help with both even when it cannot guarantee a good outcome.
+
+-   **Organisation.** The same activities can be organised in very different ways, in-house or outsourced, centralised or embedded, by specialists or by generalists, and each arrangement has its own trade-offs. Because investors, and the assets they hold, are so varied, firms are spread across a range of models rather than converging on a single best practice. The same is true of occupiers, whose CRE functions range from traditional in-house property teams to small intelligent client units overseeing outsourced providers, and, at least in prospect, to functions that manage real estate alongside human resources and technology.
+
+-   **Measurement.** It can be difficult to measure the value created by good property management, by active intervention, by environmental improvement, or by good advice on an acquisition. Most returns are measured using valuations rather than transaction prices, attributing performance to management rather than to the market (Geltner, 2003) requires a counterfactual that is never observed, and value-adding work often depresses returns before it improves them. For occupiers the problem is harder still, because the value of real estate lies in its contribution to the business rather than in the property. Occupier measurement remains dominated by cost and space ratios, which capture efficiency but say little about effectiveness, productivity or flexibility. Where value cannot be measured with confidence, it also can be difficult to reward it, and organisations tend to manage what they can measure. When a measure becomes a target, people may improve the measure at the expense of the purpose it was meant to serve.
+
+-   **Alignment and flexibility.** Chapters 6-13 were organised around the idea that an occupier's real estate should be kept in step with its business. Because businesses change faster than buildings, leases and planning consents, what matters is less a perfect fit at one moment than the capability of the portfolio to adjust, its dynamic alignment. The evidence suggests that this capability is often missing.
+
+## Where the two perspectives meet
+
+The two halves of the primer are bound together by the lease. Where an occupier leases its space, the investor's income is the occupier's cost, and the value of a let investment depends on the occupier's ability and willingness to keep paying the rent. Every empty building is a reminder that the tenant brings real value to a property.
+
+Many of the transactions discussed in this primer are therefore the same transaction seen from opposite sides. A rent review, a break, a lease expiry, a regear, a surrender or a sale and leaseback is an opportunity for active management to an investor and an opportunity to realign the portfolio to an occupier. Both sides may do better when they understand what drives the other. Occupiers should recognise that investors are not a homogeneous group and that funding structures, tax and portfolio balance can make or break a deal.
+
+The balance between the two has also been shifting. Since the recession of the early 1990s, in the UK, occupiers' demand for flexibility has eroded the long institutional lease and established a market where short leases, serviced space and co-working are prevalent. The flexibility that an occupier values is income risk to an investor, and parties have to bear or share risk typically through less certain income streams for the investor and higher rents for more flexibility for the tenant if they want to avoid the cost of surplus space that it cannot exit. Environmental performance increasingly links the two as well, as investors look to the obligations occupiers accept in their leases to support their own sustainability commitments.
+
+## Trade-offs
+
+Almost every decision examined in this primer has involved a trade-off, and there is rarely a single correct answer. Cost, quality, time, risk, return and control are the most familiar. Several others have recurred.
+
+-   **Time and thoroughness.** Faster screening and shorter due diligence save cost and can win deals, but they can also transfer risk to the buyer.
+
+-   **Control and flexibility.** In-house teams can give more control and act as the owner's 'eyes and ears'. Outsourcing turns fixed costs into variable ones that can track the size and composition of the portfolio.
+
+-   **Depth and breadth.** Specialist teams can bring depth in one type of task and generalist, portfolio-based asset managers can bring knowledge of the whole asset. The choice between specialist buyers and combined buying and managing roles is a version of this trade-off.
+
+-   **Standardisation and customisation.** Standard processes, reports and IT systems can offer economies of scale, but heterogeneous assets and clients may sometimes need something tailored.
+
+-   **Competition and cooperation.** Competitive tension between suppliers can help control cost and improve quality. Long relationships are also more likely to build trust and asset-specific knowledge.
+
+-   **Accountability and knowledge exchange.** Arm's-length contracts tend to make it easier to pursue poor performance but can weaken the informal flow of information on which active management depends.
+
+-   **Efficiency and effectiveness.** For occupiers, less space and lower cost per square metre are easy to measure and to reward, but a workplace that costs less and makes collaboration harder, or deters staff, may be a false economy.
+
+-   **Flexibility and commitment.** Shorter leases, breaks and serviced space let an occupier follow its business, but flexibility usually costs more, and the cheapest portfolio is not necessarily the least risky. It can also conflict with resilience and with long-term investment in sustainability.
+
+-   **Ownership and leasing.** Owning gives an occupier more control over its buildings and their use. Leasing frees capital and makes exit easier. A sale and leaseback raises capital and can lift reported performance in the short term, but tends to fix a long commitment and reduce flexibility.
+
+## Incentives
+
+The primer has repeatedly found arrangements that reward something other than what the principal actually wants. Incentive arrangements in real estate are usually designed to solve one problem, and in solving it they may create another. Some common examples on the investment side, including several not discussed in earlier chapters, are set out below.
+
+-   **Management fees based on assets under management or gross asset value** link the manager's income to the size and value of the portfolio. They may also encourage the manager to gather and hold assets, to be reluctant to sell or return capital, and to use debt to increase gross assets under management.
+
+-   **Fees or performance measured against valuations** allow regular, low-cost measurement where there are no prices. They may also put pressure on valuers, and focus attention on what moves the valuation rather than on the underlying cash flow.
+
+-   **Performance fees above a hurdle rate** are meant to reward outperformance. They may also encourage extra risk-taking, especially when the fee looks out of reach, and the timing of sales to crystallise the fee.
+
+-   **Acquisition and disposal fees** pay for the work of transacting but may encourage turnover for its own sake.
+
+-   **Contingent, ad valorem brokerage fees** mean the client pays only for success but give the broker a reason to encourage the client to bid enough to win.
+
+-   **Property management fees that are set as a percentage of rent or service charge** are simple and rise with workload but give little reason to control recoverable costs.
+
+-   **Headcount and cost targets** aim at a lean organisation but may move costs to the fund or to suppliers rather than reduce them and leave too little time for active management.
+
+Occupiers have their own versions. Cost-reduction targets for the CRE function can be met by giving up flexibility or the quality of the workplace. Reporting pressures can favour transactions, such as a sale and leaseback, that improve this year's figures while fixing a commitment for decades. And because buildings carry status, the preferences of senior individuals can shape decisions about headquarters as much as any business case.
+
+Two points are worth adding. First, these are potential distortions. As the chapter on transaction execution found for brokers, evidence on how much they actually affect outcomes is often limited or mixed, and repeat business, reputation and expert clients can do much to contain them. Principals also sometimes encourage these arrangements because they suit their own interests.
+
+Second, incentives and measurement cannot be separated. Holmström and Milgrom (1991) showed that when some parts of a job are easy to measure and others are not, strong rewards for the measurable parts can draw effort away from the rest. A property manager judged mainly on rent collection and service charge reconciliation, which are easy to observe, may neglect the harder-to-observe work of spotting and reporting opportunities, one of the barriers to active management identified in the chapter on active investment real estate asset management. In the same way, a CRE team judged on cost per square metre may neglect the harder-to-measure contribution of the workplace to the business.
+
+## Governance
+
+Where incentives cannot be relied on to align the interests of owners and managers, governance can be the other main line of defence. Much of it can be read as a set of controls on one risk in particular: that the asset manager, or the fund manager above it, performs poorly or acts in its own interest rather than the owner's. Several layers of control recur.
+
+-   **Mandates and investment guidelines** set out what the manager may and may not do, such as the sectors, lot sizes, leverage and risk profile it may pursue.
+
+-   **Delegated authority limits** set the value or type of decision an individual may take alone, above which approval is needed, for example for a letting, a capital project or an acquisition.
+
+-   **Business plans and budgets** for each asset are agreed in advance, so that performance can be monitored against them and departures explained.
+
+-   **Investment committees** check that a proposal has been properly prepared and that its assumptions can be justified, as described in the chapter on transaction execution.
+
+-   **Independent valuation, audit and compliance** provide checks that do not depend on the manager's own account of performance.
+
+-   **Investor oversight** works through fund boards or advisory committees, reporting requirements, key-person clauses, and the right to review, re-tender or remove the manager.
+
+-   **Co-investment** gives the manager a stake in the outcome alongside the investors, as in the joint ventures with operating partners discussed in the chapter on transaction execution.
+
+-   **Service level agreements and key performance indicators** play a similar role one step further down the chain, for outsourced property and facilities managers.
+
+Governance has costs of its own. Each approval adds time and administration, and layers of sign-off may discourage the entrepreneurial action on which active management depends. Because outcomes are hard to measure, governance also tends to focus on process. As one respondent quoted in the chapter on transaction execution put it, the investment committee's role is "not to judge whether a deal is good or bad", but to check that everything that should have been considered has been. How much governance is enough is effectively another trade-off.
+
+In occupier organisations, the equivalent concern is less that a manager acts in its own interest than that a large, long-lived and hard-to-reverse commitment is made on weak foundations. CRE decisions are infrequent, so few people in the organisation have much experience of them, and they involve several parties with different objectives. Chapters 6-13 therefore stressed the decision process itself: setting out the objective, testing assumptions and alternatives, checking for bias, and reviewing decisions afterwards so that the organisation learns from them.
+
+## Organisation design
+
+The primer has identified organisational choices at several levels - whether to insource or outsource; how many suppliers to use; whether the owner or the property manager holds the contracts with service providers; whether asset management is organised by portfolio or by function; whether to use specialist buyers or combine buying with managing; whether sustainability expertise is centralised or embedded; and whether to own assets directly or through joint ventures and platforms. Occupiers make comparable choices about where the CRE function sits, how much of it is outsourced, and whether real estate is managed separately or together with other corporate resources such as people and technology.
+
+These choices interact. Outsourcing property management changes the information an asset manager receives, and so the opportunities for active management that are noticed. Separating buying from managing changes who bears the consequences of an over-optimistic appraisal. A design that looks sensible one dimension at a time may work less well as a whole. Often there may be no single best design: what fits depends on the organisation's strategy, the mix and management intensity of its assets, its scale and its culture.
+
+Nor are designs chosen in isolation. Organisations in the same field tend to come to resemble one another, partly through imitation, professional norms and the expectations of clients (DiMaggio and Powell, 1983). The near-universal adoption of the bifurcated model among UK multi-asset class investment management firms may reflect this as much as any careful weighing of costs and benefits.
+
+Designs also change. There is emerging evidence that the growing number of niche sub-sectors is leading some multi-asset class investment managers to outsource elements of asset management to specialist providers, to acquire specialist managers, or to invest through operating platforms that combine capital, asset management and property management for a particular sector. In operationally intensive sectors in particular, this shifts the investor's role from managing assets towards selecting, structuring and overseeing the partner that manages them. The evidence so far comes largely from a small number of UK cases, and changing designs has its own costs in lost knowledge, departing staff and disrupted relationships. Any particular design is therefore best treated as provisional.
+
+## Theory and evidence
+
+Both parts of the primer have drawn on theories that were not developed with real estate in mind. Transaction cost economics, the resource-based view and principal-agent theory help explain how investors organise real estate management. Most models of CRE alignment rest on theories of sustained competitive advantage and the resource-based view, although, as Chapters 6-13 pointed out, these theories do not mention real estate and assume a more stable business environment than most organisations now face. The evidence on which both parts rely is also thin in places: much of it comes from a small number of studies, interviews and UK cases, and many of the CRE alignment models have been tested only lightly against practice, mostly for offices.
+
+## What this primer has left out
+
+A primer of this length cannot cover everything an asset manager does, and some omissions are deliberate because the material belongs in other modules. It is still worth naming them, because in practice they take up a large share of an asset manager's time.
+
+-   **Cash flow modelling and appraisal.** Asset managers can spend a great deal of time building and maintaining discounted cash flow models: underwriting acquisitions, updating annual business plans, testing whether to hold or sell, appraising capital expenditure, and comparing lease deals. Occupiers use similar models to compare leasing with owning, staying with relocating, and one set of lease terms with another. The chapters have referred to these models without explaining how to build them or how sensitive their conclusions are to the assumptions.
+
+-   **Valuation.** Asset managers need valuation skills to price a rent review, a surrender premium or a bid, and to evaluate the external valuations on which fund values, performance measurement and often fees depend.
+
+-   **Development.** Major refurbishment and redevelopment are in substance development projects and need development skills: viability appraisal, obtaining planning consent, managing a design team and building contract, controlling cost, programme and quality, and managing letting risk on completion, while also managing existing tenants and neighbours. Occupiers face comparable demands when they build, fit out or relocate.
+
+-   **Finance, tax and fund structures.** Debt, hedging, the structuring of investment vehicles and tax are largely fund management matters and were touched on only briefly. On the occupier side, the accounting treatment of leases and surplus property was mentioned where it affects decisions, but corporate finance and lease accounting were not examined in depth.
+
+-   **Law and regulation in depth.** Landlord and tenant law, planning law, health and safety and building safety regulation have appeared throughout as specialist inputs rather than as subjects in their own right. Building safety, in particular, has become a substantially larger responsibility for owners of residential buildings in the UK since the Grenfell Tower fire.
+
+-   **Leasing and marketing.** Lease events have featured repeatedly, and Chapters 6-13 examined the occupational options available to occupiers and the transactions through which they acquire and dispose of space. Letting strategy and marketing from the landlord's side, however, have not been examined as a discipline.
+
+-   **Data and technology.** Property management systems, data ownership and analytics, and workplace technologies such as occupancy sensors and integrated workplace management systems, were mentioned only in passing, although they are becoming central to how information flows through the delegation chain, how space is used and how performance is measured.
+
+-   **Running operational assets.** In hotels, student accommodation, self-storage and similar assets, the asset manager oversees an operating business, which draws on hospitality, customer service and operations management skills beyond the scope of this primer.
+
+-   **Facilities and workplace management.** Chapters 6-13 considered what the workplace is for and how it is changing, but the design, operation and servicing of workplaces are specialist fields in their own right.
+
+-   **The public sector.** Public bodies both occupy property to deliver services and hold property let to others for income. They combine the two perspectives in this primer, but face distinctive objectives, accountability and constraints that have not been covered here.
+
+Taken together, these themes suggest that real estate asset management is best understood as both a set of technical tasks and a problem of organisation, involving the coordination of specialist knowledge, information and incentives across a network of participants, in order to make and implement good decisions about assets that are heterogeneous, durable and relatively illiquid. For investors, those decisions serve an investment objective; for occupiers, they serve a business whose needs will change during the life of almost every commitment it makes. No individual, and few organisations, can hold all of that specialist knowledge in depth. The distinctive skill of the asset manager tends to lie in knowing which knowledge a decision requires, where to find it, how to judge the quality of advice that they often cannot fully check, and how to make sure that the people providing it have reasons to act in the owner's or the organisation's interest. For the corporate real estate manager, it also lies in understanding the business well enough to translate its strategy into property decisions, and in communicating with people whose expertise lies elsewhere. This may be where operational alpha is likely to be found, and where a portfolio that enables rather than constrains a business is built.
+
+It is perhaps worth ending on a more positive note. Much of this primer has focused on the difficulties of real estate asset management, such as imperfect information, conflicting incentives, measurement challenges, biased judgement and the absence of universally correct answers. This reflects the realities of practice, but many practitioners are attracted to the field for precisely the same reasons. Real estate asset management combines investment management with operational management in ways that are unusual within the wider investment sector. Through acquisitions, disposals, leasing decisions, development, sustainability initiatives and operational interventions, asset managers can shape financial outcomes directly, working with occupiers, lenders, advisers, contractors, investors and public authorities, and drawing on finance, valuation, law, building technology and property operations. Corporate real estate asset managers, for their part, shape the places where organisations make products, serve clients and collaborate, and so have a direct influence on how well those organisations work. As markets continue to specialise, working patterns change and the field continues to evolve, sector-specific knowledge is likely to matter more, and the arrangements described in this primer are best viewed as a snapshot. It is that combination of breadth, judgement and tangible consequences that many practitioners seem to find stimulating and professionally rewarding.
+
+**References**
+
+DiMaggio, P.J. and Powell, W.W. (1983) The iron cage revisited: institutional isomorphism and collective rationality in organizational fields. *American Sociological Review*, 48(2), 147--160.
+
+Geltner, D. (2003) IRR-based property-level performance attribution. *Journal of Portfolio Management*, 29(5), 138--151.
+
+Holmström, B. and Milgrom, P. (1991) Multitask principal-agent analyses: incentive contracts, asset ownership, and job design. *Journal of Law, Economics, & Organization*, 7 (special issue), 24--52.

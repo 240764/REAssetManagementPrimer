@@ -1,0 +1,604 @@
+# Transaction Execution in Investment Real Estate Asset Management
+
+::: {.content-visible when-format="html"}
+![](../images/ch5/cover.png){.chapter-cover fig-alt="Cover page for Transaction Execution in Investment Real Estate Asset Management"}
+:::
+
+## Introduction
+
+Other chapters in this primer have concentrated on what happens to a real estate asset while it is owned. This chapter turns to the two events that bracket every period of ownership - buying the asset in the first place and selling it at the end. It is tempting to treat acquisition and disposal as the domain of the fund manager, and so as lying outside the scope of real estate asset management altogether.
+
+In practice, the boundary is less clear. Investment performance at the level of a real estate portfolio can usefully be thought of as the product of four broad drivers.
+
+-   **Portfolio strategy** determines the target allocation to sectors, regions and risk profiles.
+
+-   **Stock selection**, and just as importantly stock rejection, determines which specific assets are bought and sold to implement that strategy.
+
+-   **Transaction execution** determines how efficiently, at what cost and at what price those decisions are implemented.
+
+-   **Operational management**, the subject of most of this primer, determines what then happens to the assets while they are held.
+
+The first two are generally the responsibility of fund managers. The third is where asset managers tend to be closely involved. In many investing organisations, real estate asset managers are responsible for the process of acquisition and disposal of assets.
+
+It is also quite common, however, for organisations to separate the roles, and to split acquisitions and disposals from other asset management activities by employing specialist transaction teams. Neither model is obviously superior, and the trade-offs involved, discussed below, are revealing about the relationship between buying an asset well and managing it well. As the chapter on active management argued, the scope for active management is largely determined by the optionality embedded in an asset. Much of that optionality is identified, priced and, in effect, bought at the point of acquisition.
+
+A second reason for the asset manager's involvement is that buying and selling real estate is a complex, costly and slow process compared to trading in equity and bond markets. There is no central exchange. Each asset is different. The information needed to evaluate it is dispersed, partly private and expensive to collect. Transactions typically require extensive technical and legal due diligence. Most transactions also involve at least one, and in the UK usually two, brokers acting as intermediaries. Each of these features creates what might be termed operational risk in the transaction process. This is the risk that an acquisition or disposal is mis-priced, delayed, aborted or executed on poorer terms than it might have been. Controlling that risk is a recurring concern of investing organisations.
+
+A brief note on terminology. The terms "agent" and "broker" are used interchangeably in this chapter. Broker is more widely used in the United States and in the academic literature, agent in UK practice (McAllister, 2020). This creates an unavoidable ambiguity, since "agent" also has a specific meaning in the principal-agent theory discussed in other chapters. Where the distinction matters, it is made explicit.
+
+**Core Content**
+
+Having read this chapter, hopefully you should have a better understanding of:
+
+-   why the ability to find, evaluate, buy and sell assets effectively is a determinant of real estate investment performance, alongside portfolio strategy, stock selection and operational management.
+
+-   liquidity as a multi-dimensional concept, its main measures, and why transaction activity is not the same thing as liquidity.
+
+-   how the time taken to transact creates risk for real estate investors.
+
+-   the main stages in the acquisition and disposal of a commercial real estate asset, and the roles of the different participants in an investing organisation's 'buying centre'.
+
+-   the purpose of due diligence, the main categories of operational risk in a transaction, and why transactions are delayed, re-priced or aborted.
+
+-   the main methods of sale, brokerage models and fee structures found in national real estate markets, with particular reference to the UK.
+
+-   principal-agent problems that arise in the relationship between investors and their brokers, and the mechanisms that may limit them.
+
+-   the ethical issues raised by common brokerage practices, and the difficulty of distinguishing unethical from simply commercial behaviour.
+
+-   how joint ventures, platforms and partial interests change what is being bought, and the governance and exit issues they raise.
+
+## Liquidity: Concepts and Measures
+
+Real estate investors are exposed to relatively high levels of liquidity risk compared to investors in equity and bond markets. Liquidity is, however, a notoriously slippery concept. Keynes described it as "partly vague", and economists have repeatedly concluded that there is no single, universally accepted definition (Devaney et al., 2016). For present purposes, liquidity can be understood as being concerned with the time and costs associated with exchanging cash for specific assets, or vice versa, at prevailing market prices. Liquidity risk arises from uncertainty about when a sale will be agreed and completed, and about how much will be paid or received for the asset in question.
+
+Two distinctions are helpful at the outset.
+
+-   **Trading and funding liquidity.** Trading liquidity concerns the transfer of assets. Funding liquidity concerns the ability to raise capital (Brunnermeier and Pedersen, 2009). This chapter is concerned with the former.
+
+-   **Structural and cyclical liquidity.** Direct real estate is structurally illiquid relative to listed equities, because investors' capital is locked in for long periods. It is also cyclically illiquid, in the sense that the ease of selling varies with market conditions. In extreme cases, liquidity can break down altogether, leaving no buyers at all as investors exit a sector (Meyer et al., 2013).
+
+It is also worth emphasising that direct real estate is not simply a less liquid version of a listed share. As Cheng, Lin and Liu (2013, p. 675) put it, "private assets are not just less liquid than security assets; they are less liquid in a different way". There is no continuous market price at which an asset can be sold immediately. Each sale requires a buyer to be found, a price to be negotiated and a transaction to be executed, and each of these steps takes time and costs money.
+
+### **Dimensions of liquidity**
+
+Research for the Investment Property Forum identified several distinct dimensions of liquidity in commercial real estate (Investment Property Forum, 2004):
+
+-   the rate or volume of turnover, or transactions, in a market;
+
+-   the time taken to transact;
+
+-   the costs associated with transacting, both formal costs such as fees and taxes and the less visible costs of acquiring and evaluating information;
+
+-   the impact of a decision to transact on the price of the asset and on the prices of similar assets; and
+
+-   uncertainty about the price or return that will actually be achieved at the time the decision to transact is made.
+
+These dimensions are related but distinct. A market can have high turnover but long transaction times, or low formal transaction costs but considerable uncertainty about achievable prices. Different investors may also care about different dimensions. An open-ended fund that may need to meet unit redemptions at short notice will be particularly concerned about time to transact. A long-term investor with stable liabilities may be more concerned about the costs of transacting and the price impact of selling a large asset.
+
+### **Measuring liquidity**
+
+In practice, the liquidity of direct real estate markets is usually gauged using a small number of observable measures.
+
+-   **Transaction volume**, the number or value of transactions in a period, is the simplest and most widely available measure.
+
+-   **Turnover** is the proportion of the stock in a sector or location traded during a period. It allows markets of different sizes to be compared, but requires an estimate of the size of the stock, which is often not available.
+
+-   **Holding periods** capture the length of time between an asset being bought and later being sold.
+
+-   **Transaction costs** include brokerage, legal and other fees and transfer taxes, as well as less easily quantified search costs.
+
+-   **Time to transact** is the length of time taken to complete a sale or purchase, including time on the market.
+
+Several of these measures are closely linked. Devaney et al. (2016) illustrate the point with a simple example. Suppose a market contains 1,200 properties, each worth £1 million, and 120 of them are sold each year. Transaction volume is £120 million, and turnover is 10 per cent. If each property is equally likely to be sold, the probability that any given asset is sold in a year is 10 per cent, and the average holding period is ten years. In reality, of course, properties differ in quality, location and ownership, and so in how likely they are to be sold and how long it takes to sell them.
+
+### **Liquidity is not the same as transaction activity**
+
+A recurring empirical finding is that transaction volumes and turnover are pro-cyclical in that they tend to be high when real estate markets are performing strongly and low when returns are weak or negative. It is tempting to read low transaction activity as a sign of illiquidity. However, Fisher et al. (2004) drew an important distinction between liquidity and transaction frequency. Volumes may be low not because assets are difficult to sell, but because owners prefer to hold them at current prices. The low transaction frequency of UK retail warehouses in the 1990s, for instance, almost certainly reflected their attractiveness to owners rather than any difficulty in selling them.
+
+Devaney et al. (2016) extend this point by suggesting that it may be useful to think separately about liquidity from the perspective of sellers and buyers.
+
+-   In a market dominated by long-term investors with strong demand for assets, institutional-grade real estate may be liquid from a seller's point of view, because buyers are plentiful, but illiquid from a buyer's point of view, because few owners want to sell. The result is what is sometimes described as "frustrated capital".
+
+-   Conversely, in a market with more active, shorter-horizon owners and weak investor demand, the same grade of asset may be illiquid for sellers but liquid for buyers.
+
+This helps to explain a finding that might otherwise seem surprising. Many major cities regarded by investors as highly liquid have below-average turnover rates, perhaps because assets there are treated as long-term holdings, while assets in second- and third-tier cities are treated as more cyclical or "rotational" plays (Devaney et al., 2016).
+
+### **Holding periods**
+
+Holding periods are not in themselves a measure of liquidity, but they influence how often assets come to the market and may themselves be influenced by liquidity. Collett, Lizieri and Ward (2003) found that holding periods for UK institutional real estate fell from around twelve years for assets bought in the early 1980s to below eight years for assets bought in the mid-1990s, and that they were affected by market conditions. Owners may shorten an intended holding period to take advantage of a strong market or delay a disposal until a weak market recovers.
+
+Cheng, Lin and Liu (2010) develop the idea of an optimal holding period. Long holding periods spread the costs of transacting, and the risks associated with the marketing period, over more years, but expose the investor to more price uncertainty. The optimal holding period balances these risks, and should, all else being equal, be shorter where price volatility is higher and longer where transaction costs are higher or marketing periods longer.
+
+## Time to Transact and Transaction Costs 
+
+### **Why time to transact matters**
+
+Unlike a listed share, a real estate asset cannot be sold at a known price at a moment of the owner's choosing. The process of transacting has several stages, each potentially lengthy and uncertain. Investment Property Forum (2004) identified six:
+
+-   a strategic decision to sell real estate, or real estate in a particular sector;
+
+-   a decision to sell a particular asset;
+
+-   a pre-marketing stage in which the asset is prepared for sale;
+
+-   marketing, or search on the buyer's side, up to agreement of a price;
+
+-   due diligence; and
+
+-   settlement, or completion.
+
+Real estate investors therefore face uncertainty not only about the price they will receive, but about how long it will take to find a buyer and execute the transaction. Lin and Vandell (2007) explain why this matters. The arrival of potential buyers is not within the seller's control, and neither is the price each is prepared to pay. A seller must wait not only for buyers to appear, but for one whose bid is acceptable. During that period, the asset remains exposed to changes in market prices. Because the length of the period is itself uncertain, there is an additional source of risk, which Lin and Vandell term *marketing period risk*. Returns calculated after the event, from the price and date actually achieved, do not capture this uncertainty, so the risk faced by an investor at the point of deciding to sell is greater than the risk implied by historic returns.
+
+### **Transaction costs**
+
+The heterogeneity of real estate assets, and the private and decentralised nature of the markets in which they are traded, generate relatively high transaction costs. These include search, legal, tax and administration costs. Transfer taxes, which are almost universally paid by the buyer, are generally the largest element of direct transaction costs (Devaney et al., 2016). Search costs are harder to quantify, but are potentially substantial, particularly in unfamiliar markets. Higher transaction costs encourage longer holding periods, and so reduce transaction activity.
+
+The largest tangible component of non-tax transaction costs is brokerage fees. In the UK, a buyer's agent typically receives a fee of up to 1 per cent of the purchase price if the investor successfully acquires an asset, and nothing if the bid is unsuccessful, while sellers' agents' fees are typically around 0.5 per cent of the sale price (Devaney et al., 2016). Monitoring transactions of more than \$10 million, Real Capital Analytics estimated that UK commercial real estate transaction volumes averaged around £60 billion per annum over 2015--2019. Assuming brokerage fees of 1--1.25 per cent for buyers' and sellers' agents combined, this implies annual fee income for the brokerage sector in the region of £600--750 million (McAllister, 2020). By international standards, however, the UK is a relatively cheap and fast market in which to trade: ad valorem brokerage fees are low; transaction times tend to be amongst the fastest; and turnover rates are relatively high (Devaney et al., 2017, 2019).
+
+## Why Real Estate Assets Are Bought and Sold
+
+Assets are sold for a variety of reasons, which are only partly within the control of the asset manager.
+
+-   **Projected poor performance.** The most straightforward reason is a judgement (usually based on a cash flow model) that an asset is likely to underperform its market or benchmark over the expected holding period.
+
+-   **Strategic and tactical asset allocation.** A change in the target allocation to a sector or region, whether as part of long-term strategy or a shorter-term tactical tilt, may require assets in that sector or region to be sold.
+
+-   **Portfolio restructuring.** Organisations may focus on specific regions, sectors or lot sizes. Assets that no longer conform to the portfolio's intended shape are more likely to be sold.
+
+-   **Completion of a business plan.** As the chapter on active asset management noted, some investors undertake intensive active management primarily to reposition an asset for sale. Once the value-adding intervention has been completed, and the asset has moved from a value-added toward a core profile, it may be worth more to a lower-risk investor than to its current owner. Some vehicles, such as closed-ended funds, also have limited lives that force disposals at particular times.
+
+-   **Unsolicited offers.** In some cases, an attractive unsolicited offer may be received, for instance from a special purchaser such as a neighbouring owner for whom the asset has particular value.
+
+-   **Liquidity requirements.** Open-ended funds may be required to liquidate assets to match unit redemptions, regardless of the manager's view of the assets' prospects.
+
+The decision to sell is usually reached through a sequence of progressively narrower questions.
+
+-   Should the organisation sell real estate at all? This is typically answered at the level of multi-asset allocation.
+
+-   Should it sell real estate in a particular sector or region?
+
+-   Should it sell this particular asset?
+
+-   Can it sell this particular asset? Is its title clean, are its leases documented, is its physical condition understood, and is its information assembled in a form that a buyer's due diligence will accept?
+
+The first two questions usually sit with the fund manager. The third and fourth typically involve the asset manager, who is likely to know more than anyone else about the asset's prospects and its problems.
+
+Once the decision to sell has been taken, a pre-marketing period typically follows in which the asset is prepared for sale, agents and solicitors are instructed, a data room is assembled, and any outstanding issues that would otherwise surface in the purchaser's due diligence are, where possible, resolved in advance. This is an underrated part of the asset manager's role. Problems resolved before marketing are problems a purchaser cannot use to re-negotiate the price after terms are agreed.
+
+Acquisitions are, in principle, the mirror image of disposals: assets are bought because they are expected to meet the investor's return requirements; to fit the target portfolio structure; or to offer optionality that the buyer believes it can exploit better than the seller. In practice, as the next section discusses, acquisitions are also shaped by the amount of capital an organisation needs to invest, and by the timing of inflows of that capital.
+
+## The Acquisition Process and the 'Buying Centre'
+
+The acquisition of a commercial real estate asset by an institutional investor typically proceeds through a sequence of stages.
+
+-   **Target identification and search.** Target sectors and regions are selected, asset-specific investment criteria are set (lot size, yield, covenant strength, unexpired lease term), and these requirements are communicated to agents, who then "introduce" investment opportunities.
+
+-   **Analysis and evaluation.** Opportunities are screened, and those that survive are appraised and underwritten in detail.
+
+-   **Bid or price agreement.** A price is agreed through negotiation or a bid is submitted.
+
+-   **Execution and approval.** The acquisition is approved by an investment committee and, depending on the mandate, by the client or chief executive.
+
+-   **Due diligence and completion.** Legal and technical due diligence is carried out, contracts are exchanged, and the transaction is completed.
+
+Much of what is known about how this process works in practice in the UK comes from an interview study of eleven major UK investing organisations carried out for the Investment Property Forum in 2005 (Gallimore, Hughes and McAllister, 2006; McAllister, Hughes and Gallimore, 2008). Several features stand out.
+
+### **Screening**
+
+The first is the speed with which most opportunities are rejected. The large majority of assets introduced to an institutional investor are discarded at an initial screening stage, usually at a regular meeting of fund managers. Three broad criteria were used.
+
+-   **Fit.** Some assets failed to meet specific, factual requirements set by the client or by the existing composition of the portfolio, such as lot size, sector, location or lease pattern.
+
+-   **House view.** Others were rejected on the basis of the organisation's view of the performance prospects of different locations, supplemented by the accumulated experience of the fund managers.
+
+-   **Tacit knowledge.** A third group was rejected simply because the asset "felt" wrong, most often because it was judged to be mis-priced.
+
+Given the volume of opportunities and the finite resources available to investigate them, rapid rejection is a rational way of allocating effort. It is also, however, the point in the process at which individual judgement is least constrained and where the cognitive biases identified in behavioural finance are most likely to operate. Several interviewees expressed considerable confidence in their ability to recognise mis-pricing without a full appraisal ("I intuitively know what's fairly priced and what's not"), a confidence that is consistent with the overconfidence documented more widely in studies of expert judgement (Tversky and Kahneman, 1974). It is not possible to know how many good opportunities are rejected in this way, since the counterfactual is never observed.
+
+### **"The buying centre"**
+
+The second feature is that acquisition decisions are almost never made by one person. The organisational buying literature uses the concept of a *buying centre* to describe the decision-making unit that forms around a significant purchase, whose members take on the roles of users, buyers, influencers, deciders and gatekeepers (Webster and Wind, 1972).
+
+Property acquisition fits this description well. After initial screening,
+
+-   A transaction specialist or asset manager typically sources the opportunity and prepares the initial appraisal.
+
+-   Researchers and/or strategists may supply the organisation's house view of market prospects.
+
+-   External agents may supply market intelligence and advice.
+
+-   The asset manager who will manage the asset, if a different person, may be consulted on its prospects.
+
+-   The fund manager, whose fund it is, often controls the key appraisal assumptions and makes the decision.
+
+-   An investment committee, usually comprising senior fund managers and the head of research, typically checks that due process has been followed and that the assumptions can be justified.
+
+-   Clients with non-discretionary mandates may also need to approve.
+
+As one respondent put it, "the idea of IC is not to judge whether a deal is good or bad, it's just to check that the fund manager has considered everything that should have been considered" (Gallimore, Hughes and McAllister, 2006).
+
+This layering of informal consultation and formal approval is, in effect, a set of controls on operational risk. Joint decision-making makes it difficult for any single individual to bias an acquisition decision consistently away from organisational policy.
+
+### **Transaction specialists or asset managers?**
+
+The study also found a clear division between organisations that used specialist buyers and those that combined acquisition with asset management. Each approach had its advocates.
+
+-   **Specialist buyers.** Advocates emphasised speed of response, concentration on sourcing, and the time needed to cultivate relationships with agents: "If you're trying to be competitive out there buying in the market, you can't play at it. You have to have people dedicated to doing that."
+
+-   **Combined roles.** Advocates emphasised the risk control benefit of making buyers live with the consequences of their own purchases: "if they're buying a dog, they've got to manage it...they can't just spin it out and leave someone else to deal with their mess" (interviewees quoted in Gallimore, Hughes and McAllister, 2006).
+
+This trade-off connects directly to the principal-agent problems discussed in other chapters. A specialist buyer who never has to manage what they buy faces a version of the moral hazard problem in that the costs of an over-optimistic appraisal fall on someone else. Some organisations tried to mitigate this by including the asset manager in the buying centre, although their influence could be muted because asset managers may be perceived as systematically pessimistic, perhaps understandably so, since they are the ones who will be judged against the budget the appraisal assumes.
+
+A further finding is worth emphasising because it connects to the discussion of organisational barriers to active management. Where roles were combined, respondents reported that acquisition pressure crowded out asset management. One acquisition and asset manager whose role was nominally divided equally between the two reported that "it's been 80/90% on the buying side and unfortunately 10/20% on the asset management". The resource constraints identified as a barrier to active management may therefore vary with the investment cycle, becoming most severe precisely when the market is most buoyant, and capital is most plentiful.
+
+## Due Diligence and Execution Risk
+
+Once a price has been agreed, the buyer (asset manager or specialist) carries out due diligence to verify that the asset is what it appears to be. Real estate transactions require extensive technical and legal due diligence that is relatively costly and time consuming, and most of the checks must be completed before any money is exchanged. The scope is wide. Guidance produced for lenders by the Commercial Real Estate Finance Council Europe (n.d.) gives a sense of its range, and the main categories can be summarised as follows.
+
+-   **Surveys and site investigations.** These may include measured, structural and condition surveys; topographical and boundary surveys; historic use, contamination and site investigation reports; asbestos and other deleterious materials surveys; archaeological and ecology surveys; and, depending on location, unexploded ordnance, railway and tunnel searches.
+
+-   **Title and legal matters.** These include ownership and boundaries and any disputes; easements, wayleaves, rights of light and restrictive covenants; licences and existing occupational arrangements; listed building, conservation area and scheduled monument designations; building regulations approvals; and any planned public works or possible compulsory purchase.
+
+-   **Planning.** Particularly where development is contemplated, this includes existing permissions and conditions, and assessments of matters such as flood risk, traffic, heritage, noise and air quality.
+
+-   **Site services.** The adequacy and capacity of power, gas, water, drainage and telecommunications infrastructure.
+
+-   **Leases and income.** The terms of the leases, the rent roll, arrears, the covenant strength of the tenants, and any disputes.
+
+Due diligence connects to several other chapters. Many of the matters it examines are the same features that the active asset management chapter identified as sources of optionality, or constraints on it e.g., restrictive covenants, rights of light, planning consent and lease terms. Due diligence is, in this sense, a point at which the active management potential of an asset is verified.
+
+Environmental due diligence has also evolved. In the 1990s, the principal concern was contaminated land and the liabilities that a purchaser might unwittingly acquire. Today, the energy performance of a building, its compliance with Minimum Energy Efficiency Standards, and its expected capital expenditure to meet tightening standards are also routine considerations and can bear directly on price and on the availability or cost of debt finance.
+
+### **What can go wrong?**
+
+Between agreement of terms and completion, a transaction is exposed to a range of what Devaney et al. (2016) describe as "liquidity shocks".
+
+-   **The market changes**, for instance through a downturn that leads the purchaser to re-think the price.
+
+-   **The purchaser's circumstances change**, for example if funding is withdrawn.
+
+-   **The asset changes**, for example if a tenant becomes insolvent.
+
+-   **New information emerges** through due diligence, such as a title or legal problem, physical defects, or disputes and arrears.
+
+The result may be an abortive transaction, a delayed transaction, a change in transaction price, or some combination. The longer the transaction takes, the greater the exposure to these risks, which is one reason why sellers often place considerable weight on a buyer's ability to execute reliably. Highly motivated buyers can also shorten due diligence by examining the asset less thoroughly, which transfers risk rather than removing it.
+
+### **How long does it take?**
+
+Early work for the IPF, based on case studies of three funds, found a median time to sell of around 27 weeks, with due diligence and settlement together accounting for around ten weeks of this (Investment Property Forum, 2004). Later work by Devaney and Scofield (2014), drawing on data from nine major investors on 303 purchases and 280 sales over 2004--2013, found a median time to buy of 15 weeks and a median time to sell of 19 weeks, with substantial variation around these figures. Table 5.1 summarises the median durations they reported for each stage.
+
+**Table 5.1: Median duration of transaction stages, UK commercial real estate (days)**
+
+  --------------------------------------------------------------------------------------
+  **Stage**                                                **Sales**     **Purchases**
+  -------------------------------------------------------- ------------- ---------------
+  Marketing (sales) or introduction (purchases) to price   42--49        31
+
+  Price to instruction of solicitors                       0             2
+
+  Instruction to exchange of contracts                     39            37.5
+
+  Exchange to completion                                   10            7
+  --------------------------------------------------------------------------------------
+
+*Source: Devaney and Scofield (2014).*
+
+Medians for individual stages cannot simply be added to give a median for the whole process, but the pattern is clear enough. Once a price is agreed, around five to six weeks are typically spent on due diligence and legal work before contracts are exchanged, and completion follows quickly thereafter.
+
+By international standards, the UK is fast. A survey of practitioners across 26 national markets found that transactions typically took between three and six months, and that it was unusual for them to be completed in less than two to three months (Devaney et al., 2016). Average total times to transact ranged from 12.5 weeks in Japan to 39 weeks in Kuwait, with a mean of 22 weeks. The UK, at 14 weeks, was among the quickest, alongside Japan and Spain, and the most transparent markets in the sample (the UK, the USA, Australia, France and the Netherlands) generally had relatively short times to transact.
+
+Two cautions are worth noting. First, the UK survey figure is shorter than the 19 weeks found by Devaney and Scofield (2014) from actual transactions, consistent with evidence that practitioners' estimates tend to understate how long transactions actually take (Scofield, 2013). Second, respondents in most markets reported that, while most transactions completed within a few weeks of the typical period, a substantial minority took significantly longer. It was the quality and length of the process, rather than the method of sale, that most clearly distinguished more transparent from less transparent markets.
+
+## Methods of Sale, Brokerage Models and Fees
+
+### **Methods of sale**
+
+In the UK institutional market, assets are usually sold either "on-market" or "off-market".
+
+-   **On-market** transactions typically involve an informal tender, commonly termed "best bids". Interested buyers submit written bids by a specified date and time. The seller does not have to accept the highest bid, or any bid, and the buyer's offer is not legally binding until contracts are exchanged after due diligence (McAllister, 2020). This non-binding informal tender is the most common method of sale for institutional-grade property in the UK.
+
+-   **Off-market** transactions involve discreet, one-to-one negotiation in which a buyer is offered an exclusive opportunity to acquire an asset without competitive bidding. These typically occur where the buyer is a special purchaser, or where the seller does not want the market to know that it is selling or at what price.
+
+-   **Targeted marketing** blurs the distinction in that a small number of potential buyers may be invited to bid without the asset being widely marketed.
+
+Choosing between these approaches involves a trade-off that the asset manager and the selling agent must judge case by case. Wider marketing may increase competition and price, but also increases time, cost and the risk that an asset that fails to sell becomes visibly "tired".
+
+Internationally, Devaney et al. (2016) found an almost binary distinction between markets that typically sell prime offices by best bids and those that use private negotiation through intermediaries.
+
+-   Best bids were the typical method of sale in just over half of responses (52 per cent), predominantly on a non-binding basis (45 per cent), as in the UK, Germany and South Korea.
+
+-   Private negotiation accounted for most of the remainder (43 per cent), usually through an intermediary (33 per cent), as in Spain, France and India.
+
+-   There was no discernible difference between developed and developing markets, although local culture clearly mattered. In some Middle Eastern markets, for example, transactions were typically negotiated directly between principals with little professional input.
+
+### **Brokerage models**
+
+Brokerage arrangements also vary considerably between markets. Devaney et al. (2016, 2017) identify a small number of common models, summarised in Table 5.2.
+
+**Table 5.2: Dominant brokerage models in international commercial real estate markets**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Brokerage model**                                  **Markets**
+  ---------------------------------------------------- ---------------------------------------------------------------------------------------------------------
+  One broker, representing the seller only             Australia, Bulgaria, Kuwait, Mexico, Nigeria, Russia, Singapore, South Africa, South Korea, Sweden, USA
+
+  Two brokers: one for the buyer, one for the seller   Netherlands, Poland, Romania, Spain, UK
+
+  One broker, representing both parties                China, Hong Kong
+
+  No broker                                            UAE (Dubai), Ghana
+
+  Mix of models                                        Brazil, France, Germany, India, Japan, Panama
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Devaney et al. (2016, 2017).*
+
+The most common arrangement internationally is a single broker acting for the seller. Buyers' brokers were not considered essential in many markets.
+
+### **What do brokers do?**
+
+In contrast to this variety of models, the package of services brokers provide was strikingly similar across markets. Table 5.3 reports the services that survey respondents said sellers' and buyers' brokers typically provide.
+
+**Table 5.3: Services typically provided by brokers (percentage of respondents)**
+
+  -----------------------------------------------------------------------------------------------------------
+  **Sellers\' brokers**                   **%**   **Buyers\' brokers**                                **%**
+  --------------------------------------- ------- --------------------------------------------------- -------
+  Conducting negotiations with buyers     97      Providing information to support asset evaluation   90
+
+  Advice on indicative asking price       95      Sourcing/finding assets for the buyer               87
+
+  Advice on marketing strategy            95      Support in due diligence                            87
+
+  Sale agreement negotiations             92      Conducting price negotiations                       84
+
+  Marketing (brochures, data room etc.)   90      Purchase agreement negotiations                     80
+
+  Advice on method of sale                89      Advising on bidding level                           77
+
+  Support in due diligence                89      Providing a valuation of the asset                  71
+
+                                                  Advising on sources of finance                      31
+  -----------------------------------------------------------------------------------------------------------
+
+*Source: Devaney et al. (2016).*
+
+Put more simply, the two sides expect different things.
+
+-   **Sellers** expect their brokers to advise on the most likely buyers, the best approach to marketing, the likely price, the terms of sale, and the reliability of potential buyers in completing.
+
+-   **Buyers** expect their brokers to tell them what is on the market, or better still what will soon be on the market or is being sold discreetly, who else is bidding, what the seller's preferences are, and how to price and bid.
+
+-   **Both** expect their brokers to mediate if problems emerge in due diligence, to get the deal "over the line".
+
+Brokers may also instigate transactions that would not otherwise have happened, through what is sometimes termed "creative agency": matching an owner who had not considered selling with a buyer who has an unmet requirement.
+
+Why do asset managers need intermediaries? The need for them stems from three features of real estate markets: heterogeneity, information asymmetry and spatial fixity (Devaney et al., 2016). From a micro-economic perspective, Chan (1983) showed that where information is asymmetric and search is costly, intermediaries that produce information about the quality of assets can prevent a "lemons" problem from emerging and improve allocative efficiency.
+
+From a network perspective, Scofield (2018) characterises commercial real estate brokers as spanning "structural holes" between relatively disconnected buyers and sellers. Both views imply that brokers add value by reducing search and information costs. Both also imply that brokers hold information that their clients do not, and that the value of this information can be captured by the brokers themselves. It is this second implication that later sections below discuss.
+
+### **Brokerage costs**
+
+A second striking uniformity is in how brokers are paid. Across nearly all markets in the sample, brokerage fees were ad valorem, that is, calculated as a percentage of the transaction price. This was the typical method for 92 per cent of responses on sellers' brokers and 65 per cent on buyers' brokers, with fixed or mixed fees somewhat more common for buyers' brokers. Most markets reported sellers' fees of between 0.5 and 1.5 per cent, with the UK among those at 1 per cent or less (Devaney et al., 2016). The near-universality of ad valorem fees is notable given that there is little obvious relationship between the price of an asset and the cost of the service provided. As discussed below, it also has consequences for brokers' incentives.
+
+### **First past the post**
+
+One convention of the UK market deserves particular attention because so much else follows from it. When a selling agent on behalf of an asset manager markets an asset, it circulates details to other agents who then "introduce" the asset to potential buyers. There is a widely observed convention that the first agent to introduce an asset to a buyer will act as that buyer's agent, and be paid a fee, if the buyer acquires it. For a buyer's agent, earning a fee therefore depends on two pieces of information: that an asset is for sale; and the identity of the most likely buyer. Agents who hear first have what is effectively a front-running advantage (McAllister, 2020).
+
+The convention has obvious costs for investors. Some resent being obliged, albeit informally, to retain an agent simply because they reached the telephone first, and may be left with an adviser they would not have chosen. Some large investors have therefore moved away from it, retaining preferred agents, or recognising an introduction with a nominal fee while instructing someone else to advise. Technology has changed the mechanics, if not the substance. Systems such as Propex allowed investors to log and manage the large number of introductions they receive, and one broker described how news of a sale instruction could reach five buyers "in ten minutes" via WhatsApp (McAllister, 2020). Predictions that electronic platforms would make buyers' agents redundant have, however, so far not been borne out.
+
+## Brokerage as a Principal-Agent Problem
+
+The relationship between an investor and its buying agent is a particularly clear example of a principal-agent problem. The investor's problem lies in how buying agents are paid. Two features of the typical UK fee create incentives that may diverge from the client's interests.
+
+-   **The fee is contingent.** Because the agent is paid only if the transaction happens, the agent has an incentive to encourage the client to bid enough to win.
+
+-   **The fee is ad valorem.** Because the fee is a percentage of the price, the more the client pays, the more the agent earns.
+
+One fund manager summed up the problem precisely: "Fundamentally the agents working for us are paid on the deal being done not on the advice they give us, which doesn't seem quite right. And they're paid a percentage of the end price, so they're almost incentivised to get us to pay more than we should" (McAllister, Hughes and Gallimore, 2008). The practice of encouraging a client to pay more than they otherwise would is known in the market as "ramping".
+
+There is some wider evidence that such incentives can affect outcomes.
+
+-   In the US residential market, Levitt and Syverson (2008) and Rutherford, Springer and Yavas (2005) found that agents selling their own homes achieved higher prices than when selling similar homes for clients, consistent with commission structures leading agents to advise clients to sell too quickly, too cheaply or with too little effort.
+
+-   Graff and Webb (1997) attributed persistently poor returns in some US office submarkets to agency costs arising from incentives to acquire assets and to overbid.
+
+-   In the US commercial market, Ling, Naranjo and Petrova (2018) found that buyers who used brokers paid significantly higher prices, which they attributed to brokers persuading clients to end their search too early.
+
+-   However, Ling et al.'s findings have not been replicated, and other studies of commercial transactions have found either no systematic price effects of brokerage (Hardin, Johnson and Wu, 2009) or effects in the opposite direction (Devaney and Scofield, 2017).
+
+The evidence on outcomes is, in short, inconclusive and inconsistent. Why might the problem be less severe in practice than the incentive structure suggests?
+
+McAllister, Hughes and Gallimore (2008) found that UK institutional investors were well aware of their agents' incentives ("Of course there is a bias --- most agents will talk the ERV up"), and identified three counterweights, which can be summarised as three Rs.
+
+-   **Repeat business.** Agents who push clients into poor acquisitions risk losing future instructions. Following Axelrod (1984), the "shadow of the future" may prevail over the short-term incentive to secure a single fee. Investors deliberately concentrated their business on agents they trusted.
+
+-   **Reputation.** The UK investment market is small, and word travels quickly. As one agent put it, "it takes a decade to build a reputation and two minutes to lose it". Investors reported that trusted agents sometimes advised them not to buy, which reassured them that the advice was not driven purely by the fee.
+
+-   **Revelation.** Institutional investors are expert clients, many of them former agents, who check agents' assumptions against their own evidence and run their own appraisals. The risk that biased advice will be detected is correspondingly high. Consistent with Sharma (1997), a professional agent is less likely to behave opportunistically when the principal has access to the relevant knowledge.
+
+McAllister, Hughes and Gallimore (2008) concluded that, for UK institutional buyers, the operational risks arising from reliance on external agents should not be overestimated. They also noted two important limitations of that conclusion.
+
+-   The counterweights depend on the client being expert and on the relationship being long-term. Less experienced domestic investors, and overseas investors without established relationships or detailed local knowledge, may not benefit from them to the same extent.
+
+-   The conclusion was reached in a buoyant market in which the pressure on investors to buy may itself have masked any distortion caused by agents' incentives. Without a counterfactual, it is not possible to know.
+
+## Broker Networks, Reciprocity and Ethics
+
+The principal-agent analysis of the previous section focuses on a single relationship between an investor and its agent. McAllister (2020) argues that the more interesting, and more troubling, issues arise from the relationships *between* agents, and from the way the UK brokerage market is structured.
+
+### **The value of brokers' private information**
+
+In a double-brokered market in which agents act for buyers in one transaction and for sellers in the next, the selling agent accumulates information that is valuable to others: that an asset is about to be sold; who is seriously interested; what the seller's priorities are; and how much each bidder has offered. Because there is little specialisation between buying and selling, this information can be traded between agents in exchange for similar information in future transactions. The British real estate investment market has developed its own vocabulary for this exchange of information.
+
+-   An **early** is advance notice, from a selling agent to a favoured buying agent, that an asset is about to be offered for sale. Under first past the post, a genuine early allows the buying agent to introduce the asset to the most likely buyer before anyone else has the opportunity.
+
+-   The **inside track** is private information potentially exchanged by seller's agent on the seller's price expectations and preferences, and on the identity and level of interest of competing bidders.
+
+-   The **last call** (also "last shout" or "landing lights") is the practice of the seller's agent telling a favoured bidder, after other bids have been received, what price they need to offer to secure the asset.
+
+-   **Double dipping** (or dual agency) is the practice of different individuals in the same firm acting for both the seller and a buyer in the same transaction.
+
+-   **Ramping** involves the buyer's agent encouraging their client to bid more than they otherwise would.
+
+In return for earlies, inside tracks and last calls, sellers' agents may receive a range of reciprocal favours.
+
+-   Similar information in future transactions.
+
+-   Instructions for "incremental advice" i.e., further work.
+
+-   Very rarely, if at all, cash.
+
+As one investor put it, "It's effectively money although not cashable at that point in time... Friendship and mates is generally how it works" (McAllister, 2020).
+
+This system can lead to what McAllister (2020) describes as broker rigging, in which an early is given on condition that the buying agent introduces the asset to the buyer the selling agent expects to win, and the sale becomes "more akin to a stage-managed performance rather than a fully competitive sale process". One broker interviewed was candid about this: "You'll line it up. That happens all the time ... It's in the interest of our client to get the best advisor on board." The competitive tender that a seller believes it is running may therefore be, at least in part, choreographed.
+
+### **Some grey areas**
+
+It would be easy to read this account as a catalogue of misconduct. It is perhaps more interesting, and more useful, to recognise how difficult many of these practices are to judge. Consider each in turn.
+
+-   **Lining up a buyer.** A seller wants a buyer who will complete without chipping the price, and a buyer wants an experienced adviser. Lining up the "right" agent with the "right" buyer can reduce execution risk for both and may increase the price. Who is harmed?
+
+-   **Sharing information.** Exchanging market intelligence and gossip is normal business practice in every market. At what point does it become a breach of a client's confidence?
+
+-   **Ramping.** One broker argued that "ultimately the market will determine the level. You're just trying to get your client to that level". If the client would otherwise lose the asset to a higher bidder, has the agent served them badly?
+
+-   **Recommending a particular buyer.** Advising a seller which bidder is most likely to complete is an essential part of the service. It can also be a way of favouring a buyer whose agent will return the favour.
+
+-   **The last call.** This is harder to defend. The favoured buyer may have been prepared to pay more if they had not known the highest bid so far. It is difficult to see how the seller benefits, but easy to see how the seller's agent may, through the reciprocal favour they can later expect.
+
+-   **Double dipping.** This was the subject of considerable concern in the central London market in the early 2010s, and has largely been addressed through self-regulation.
+
+-   **Cash payments.** Not surprisingly, these are rarely, if ever, reported. That may reflect their rarity, or simply that they are the practices least likely to be disclosed to a researcher.
+
+Ethical behaviour has been described, in a remark attributed to the conservationist Aldo Leopold, as doing the right thing when no one else is watching, even when doing the wrong thing is legal. The difficulty in real estate brokerage is that the line between illegal, unethical, unprofessional and simply commercial conduct is often unclear, and is better thought of as a spectrum ranging from fairly harmless market gossip to criminal bribery.
+
+McAllister (2020) also emphasises that brokers are not the only participants. Principals, both buyers and sellers, frequently encourage or collude in these practices in their own interest, for instance by seeking the inside track or a last call. The persistence of the market structure is likely to reflect the fact that enough principals and agents believe their interests are served by it.
+
+### **Regulation**
+
+Regulation of UK investment agency is largely professional and self-regulatory, led by the RICS.
+
+-   In 2014, growing disquiet among investors about double dipping and multiple introductions by the large multi-service firms led to a public intervention by a prominent investor, Nick Leslau, who warned that "the same firm cannot act for a seller and multiple buyers at the same time".
+
+-   A group of senior investment agents responded quickly, and under the auspices of the IPF a protocol on open market investment agency was produced (Investment Property Forum, 2014).
+
+-   In 2017, the RICS followed with a Professional Statement on conflicts of interest in investment agency (RICS, 2017). Dual agency is now banned, and multiple introductions are acceptable only where they are disclosed to clients and supported by information barriers.
+
+The episode suggests that recognising a specific problem and setting unambiguous expectations of professional behaviour can change practice. Whether the same approach could address the last call and the other practices described above, which are harder to observe and harder to police, remains an open question.
+
+## Joint Ventures, Platforms and Partial Interests
+
+The discussion so far has focused primarily on the acquisition and disposal of whole assets. Although these remain important, institutional investors increasingly use a wider range of transaction structures. Such arrangements allow investors to gain or reduce exposure without necessarily acquiring or disposing of complete ownership of an asset. The main forms tend to be.
+
+-   **Joint ventures.** Two or more parties own an asset or portfolio together, usually through a special purpose vehicle, under an agreement that sets out how capital is contributed, how returns are shared and how decisions are made. A common form pairs a capital partner, such as a pension fund or sovereign wealth fund, which provides most of the equity, with an operating partner, which provides a smaller share of the equity together with local knowledge and management capability.
+
+-   **Consortia.** A small group of investors combine to acquire an asset or portfolio that would be too large, or too concentrated a risk, for any one of them to hold alone. Each investor typically has a larger say in decisions than it would as an investor in a pooled fund.
+
+-   **Recapitalisations.** An existing owner brings new equity into an asset, portfolio or vehicle, often to fund further investment, to reduce leverage, or to return capital to existing investors, while retaining an interest itself.
+
+-   **Platform investments.** An investor acquires, or commits capital to, a business that combines a portfolio of assets, a pipeline of future acquisitions or developments, and a management team, rather than acquiring assets one at a time.
+
+-   **Partial stake sales.** An owner sells a share, for example 50 per cent, of an asset or portfolio, reducing its exposure while retaining a continuing interest and, often, the management role.
+
+These structures also connect directly to the organisational themes explored in the chapter on outsourcing. In many cases, the transaction concerns not only the purchase of an asset but also the acquisition of access to specialist management capability. A pension fund investing through a logistics platform, a build-to-rent operating platform or a purpose-built student accommodation platform may be buying real estate exposure, access to a flow of future acquisitions and access to operational expertise that it does not possess internally. The transaction therefore becomes simultaneously a capital allocation decision and a governance decision. In some cases, the principal asset being acquired is not a building but access to a management capability, development pipeline or operational platform.
+
+This trend is particularly evident in the operationally intensive sectors where income depends on the ongoing operation of a business within the building rather than simply on letting space under a lease. In these sectors, investors increasingly separate the provision of capital from operational delivery, in a way that echoes the long-standing separation of hotel ownership from hotel operation. The question is no longer simply "which asset should we buy?" but also "through what structure should we own it, and who should manage it?"
+
+### **Governance, alignment and exit**
+
+The last point connects these structures to the principal-agent problems discussed throughout this primer. A joint venture with an operating partner is, in one sense, a response to the outsourcing problem. Rather than paying a third party a fee to manage its assets, the capital partner makes the manager a co-owner. But the relationship remains one of delegation, and it brings its own agency problems. A number of issues can be identified in terms of transacting and liquidity.
+
+-   Due diligence extends beyond the asset to the partner: its track record; its management team and the risk of losing key individuals; its own financial strength; and the terms of the agreement itself.
+
+-   A minority or joint interest can be less liquid than a whole asset. It can only be sold subject to the partner's rights, the pool of potential buyers is smaller, and a partial interest may trade at a discount to its share of the underlying value. The flexibility of entering through a partial interest may therefore be paid for with reduced flexibility on exit.
+
+-   These structures blur the boundaries of the management hierarchy. Where a capital partner invests through an operating platform, the asset management, and often the property and operational management, of the underlying assets sits with the operating partner. The capital partner's own role shifts from managing assets to selecting, structuring and overseeing the partner who manages them. For the asset manager, the relevant skills become less about intervening in individual buildings and more about negotiating governance, monitoring performance and managing a relationship, which is to say, the coordinating role that this primer has repeatedly identified as central to real estate asset management.
+
+## Key Points
+
+-   The ability to find, evaluate, buy and sell assets effectively is a determinant of real estate investment performance, alongside portfolio strategy, stock selection and operational management. Asset managers are often closely involved, although some organisations use specialist transaction teams.
+
+-   Liquidity is multi-dimensional. It encompasses turnover, time to transact, transaction costs, price impact and uncertainty about the achieved price (Investment Property Forum, 2004). Direct real estate is not just less liquid than listed securities but illiquid in a different way (Cheng, Lin and Liu, 2013).
+
+-   Assets are sold because of expected poor performance, changes in allocation, portfolio restructuring, completion of a business plan, unsolicited offers or the need to meet redemptions. The asset manager's role includes preparing an asset so that it *can* be sold.
+
+-   Acquisition decisions are made within a 'buying centre' of fund managers, transaction specialists, asset managers, researchers, agents and investment committees. This limits individual bias, but not necessarily collective optimism under market pressure (Gallimore, Hughes and McAllister, 2006).
+
+-   Extensive technical and legal due diligence is required before completion. Transactions may be delayed, re-priced or aborted. The UK is among the fastest markets internationally (Devaney and Scofield, 2014; Devaney et al., 2016).
+
+-   Methods of sale and brokerage models tend to vary; fee structures do not. The UK typically uses non-binding best bids and a double-broker model, but most markets use a single seller's broker. Ad valorem fees are close to universal with the percentage paid varying (Devaney et al., 2016, 2017).
+
+-   Buying agents paid on completion and in proportion to price have an incentive to encourage overbidding. For expert UK institutional investors, repeat business, reputation and the risk of revelation appear to limit this risk (McAllister, Hughes and Gallimore, 2008).
+
+-   Reciprocal exchange of information between brokers, through earlies, inside tracks and last calls, can turn a competitive sale into a choreographed one. Many practices are difficult to classify as clearly unethical, and principals often collude in them (McAllister, 2020). Self-regulation has addressed double dipping. Other practices remain harder to observe and police.
+
+```{=html}
+<!-- -->
+```
+-   Investors increasingly transact through joint ventures, platforms and partial stakes. These buy access to management capability as well as assets.
+
+## References {#references-1}
+
+Axelrod, R. (1984) *The Evolution of Co-operation*. New York: Basic Books.
+
+Brunnermeier, M.K. and Pedersen, L.H. (2009) Market liquidity and funding liquidity. *Review of Financial Studies*, 22(6), 2201--2238.
+
+Chan, Y.S. (1983) On the positive role of financial intermediation in allocation of venture capital in a market with imperfect information. *Journal of Finance*, 38(5), 1543--1568.
+
+Cheng, P., Lin, Z. and Liu, Y. (2010) Illiquidity, transaction cost, and optimal holding period for real estate: theory and application. *Journal of Housing Economics*, 19(2), 109--118.
+
+Cheng, P., Lin, Z. and Liu, Y. (2013) Liquidity risk of private assets: evidence from real estate markets. *Financial Review*, 48(4), 671--696.
+
+Collett, D., Lizieri, C. and Ward, C. (2003) Timing and the holding periods of institutional real estate. *Real Estate Economics*, 31(2), 205--222.
+
+Commercial Real Estate Finance Council Europe (n.d.) *Guidelines for Due Diligence on Real Estate in the UK*. London: CREFC Europe.
+
+Devaney, S., Livingstone, N., McAllister, P. and Nanda, A. (2016) *Unravelling Liquidity in International Commercial Real Estate Markets*. London: Investment Property Forum.
+
+Devaney, S., Livingstone, N., McAllister, P. and Nanda, A. (2017) Institutional convergence in real estate markets: a comparative study of brokerage models and transaction costs. *Journal of Real Estate Literature*, 25(1), 169--188.
+
+Devaney, S., Livingstone, N., McAllister, P. and Nanda, A. (2019) Capitalization rates and transaction activity in international office markets: a global perspective. *Global Finance Journal*, 42, 100469.
+
+Devaney, S. and Scofield, D. (2014) *Time to Transact: Measurement and Drivers*. London: Investment Property Forum.
+
+Devaney, S. and Scofield, D. (2017) Do 'foreigners' pay more? The effects of investor type and nationality on office transaction prices in New York City. *Journal of Property Research*, 34(1), 1--18.
+
+Fisher, J., Gatzlaff, D., Geltner, D. and Haurin, D. (2004) An analysis of the determinants of transaction frequency of institutional commercial real estate investment property. *Real Estate Economics*, 32(2), 239--264.
+
+Gallimore, P., Hughes, C. and McAllister, P. (2006) *Property Stock Selection: Organization, Incentives and Information*. London: Investment Property Forum.
+
+Graff, R. and Webb, J. (1997) Agency costs and inefficiency in commercial real estate. *Journal of Real Estate Portfolio Management*, 3(1), 19--37.
+
+Hardin, W., Johnson, K. and Wu, Z. (2009) Brokerage intermediation in the commercial property market. *Journal of Real Estate Research*, 31(4), 397--420.
+
+Investment Property Forum (2004) *Liquidity in Commercial Property Markets*. London: IPF.
+
+Investment Property Forum (2014) *Protocol on Open Market Investment Agency: Conflicts of Interest*. London: IPF.
+
+Levitt, S.D. and Syverson, C. (2008) Market distortions when agents are better informed: the value of information in real estate transactions. *Review of Economics and Statistics*, 90(4), 599--611.
+
+Lin, Z. and Vandell, K. (2007) Illiquidity and pricing biases in the real estate market. *Real Estate Economics*, 35(3), 291--330.
+
+Ling, D.C., Naranjo, A. and Petrova, M.T. (2018) Search costs, behavioral biases, and information intermediary effects. *Journal of Real Estate Finance and Economics*, 57(1), 114--151.
+
+McAllister, P. (2020) Can brokers rig the real estate market? An exploratory study of the commercial real estate sector. *Journal of Property Research*, 37(3), 254--288.
+
+McAllister, P., Hughes, C. and Gallimore, P. (2008) Principal-agent issues in asset acquisition: UK institutions and their investment agents. *Journal of Property Research*, 25(4), 269--283.
+
+Meyer, T., Cornelius, P., Diller, C. and Guennoc, D. (2013) *Mastering Illiquidity: Risk Management for Portfolios of Limited Partnership Funds*. Chichester: John Wiley and Sons.
+
+RICS (2017) *Conflicts of Interest: UK Commercial Property Market Investment Agency*. RICS Professional Statement, 1st edition. London: RICS.
+
+Rutherford, R.C., Springer, T.M. and Yavas, A. (2005) Conflicts between principals and agents: evidence from residential brokerage. *Journal of Financial Economics*, 76(3), 627--665.
+
+Scofield, D. (2013) Time to completion liquidity in commercial real estate investment: 2000--2008. *Journal of European Real Estate Research*, 6(1), 34--47.
+
+Scofield, D. (2018) Global cities, local practices: intermediation in the commercial real estate markets of New York City and London. In *Global City Makers*. Cheltenham: Edward Elgar.
+
+Sharma, A. (1997) Professional as agent: knowledge asymmetry in agency exchange. *Academy of Management Review*, 22(3), 758--798.
+
+Tversky, A. and Kahneman, D. (1974) Judgment under uncertainty: heuristics and biases. *Science*, 185, 1124--1131.
+
+Webster, F.E. and Wind, Y. (1972) A general model for understanding organizational buying behavior. *Journal of Marketing*, 36(2), 12--19.

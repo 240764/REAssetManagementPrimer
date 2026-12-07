@@ -1,0 +1,485 @@
+# Corporate Real Estate Asset Management: Business Strategy and Change
+
+::: {.content-visible when-format="html"}
+![](../images/ch7/cover.png){.chapter-cover fig-alt="Cover page for Corporate Real Estate Asset Management: Business Strategy and Change"}
+:::
+
+## Introduction: Why Business Matters to CRE
+
+Corporate real estate (CRE) exists for one reason: to support the business that occupies it. A headquarters building, a distribution warehouse or a network of shops has no purpose for an occupier other than enabling the firm to make, sell or deliver what it does. It follows that anyone working in CRE, whether as an in-house manager, an adviser to occupiers, or a landlord trying to understand a tenant, needs to understand how businesses think, how they set their direction and how they respond to change.
+
+A useful way to remember this is the occupier's version of the old property mantra. For an investor the three most important things are location, location and location. For a corporate occupier they are business, business and business, with location perhaps coming a distant fourth. The CRE strategy should flow from the business strategy, not the other way round. When the business changes direction, its property needs change with it; when the property cannot change, it becomes a drag on the business.
+
+> **Why this matters in practice**
+>
+> **Acting for an occupier.** Understanding the business strategy provides the context for every property recommendation. Advice that ignores where the business is heading is likely to be wrong, however technically sound it is.
+>
+> **Acting for a landlord.** Knowing what a tenant's business is trying to achieve helps frame proposals, particularly for lettings, lease re-gears, and surrenders, and it will materially help get a deal across the line.
+>
+> **Running a business.** Whether it is a property consultancy or any other firm, anyone who leads a business needs a clear strategy, and that requires an understanding of the theory behind it.
+
+This chapter is not intended to turn a real estate course into a business degree. It aims to give enough grounding in business strategy and business change to understand why occupiers make the property decisions they do, and why those decisions so often turn out to be difficult to reverse. It begins with what strategy is, contrasts the business environment before and after 2000, and reviews four theories of strategy. The second half turns to change: shortening product life cycles, economic cycles and large-scale events such as Covid-19, what research shows about how CRE responds to business change, and finally property cycles.
+
+The underlying question here is: what must a CRE manager (CREM) understand about the business to translate business strategy into property decisions? A simple expression of the process is a causal chain: business activity → people, customers, goods, equipment and technology → activities performed → demand for space → portfolio and transaction decisions. In practice, that requires a reasonably good understanding of the drivers of the business and its strategy.
+
+## 1. What Is Strategy?
+
+### 1.1 Defining strategy
+
+Strategy has strong military connotations, and much of the early literature, especially from the late nineteenth century, drew on military analogies. Military and business strategy share some features, but military strategy generally works over a shorter timeframe and within a wider political strategy. Business strategy concerns where the management of the firm wishes to take it, consistent with the goals and mission of the firm. It needs to be distinguished from the business model for the firm. Strategy concerns where and how the firm chooses to compete, whereas the business model focusses on how it creates, delivers and captures value.
+
+Two definitions of strategy are helpful. Rumelt sees a good strategy as having "an essential logical structure\... the kernel. The kernel of a strategy contains three elements: a diagnosis, a guiding policy and a coherent action" (Rumelt, 2012, 7). Put simply: what does an analysis of the firm and its environment show; what direction of travel would work; and what needs to be done to get there? Tovstiga emphasises choice under uncertainty: "Strategy is about making appropriate choices about why, where and how to compete. Decisions of this type are invariably being made under conditions of incomplete information in increasingly complex contexts" (Tovstiga, 2015, ix). The point about incomplete information is important for CRE, because property decisions usually commit the firm for far longer than the information on which they are based remains reliable.
+
+Strategy does not appear from nowhere. It is the product of analysis of the business, its markets and its competitors. A frequent starting point is the use of analytical frameworks; both SWOT analysis (strengths, weaknesses, opportunities and threats) and STEEPLE (social, technological, economic, environmental, political, legal and ethical) are examined in Performance Measurement in Corporate Real Estate Asset Management (Table 4, Section 3.1). It is essential to be clear that the progression: strategy formulation → strategy implementation → achievement of success must not be assumed. As will be discussed below strategy is a 'messy' process, and for the CREM that complicates the process of determining the corporate real estate strategy for the firm and implementing it.
+
+### 1.2 The constituent parts of strategy
+
+Mintzberg et al. (2009) reviewed a very large body of strategy literature and grouped it into ten 'schools of thought' (see Decision-Making in Corporate Real Estate Asset Management, Section 4.4). Their work illustrates how complex the subject is, and they identified several features common to strategy, whichever school it comes from:
+
+-   **It concerns both the organisation and its environment.** The firm does not sit outside its environment; it is part of it. The environment encompasses the physical environment along with the business and economic environments the firm operates in.
+
+-   **Its substance is complex**, with many interlinking elements. This comprises finance, HR, operations, legal and the business units, all of which have different objectives. For CRE, this list needs to include the current property portfolio and the marketplace, including available properties.
+
+-   **It affects the overall welfare of the organisation.** Getting strategy wrong can harm a business or kill it (for example Kodak -- see below).
+
+-   **It involves both content and process.** A strategy is more than the idea; it includes its implementation.
+
+-   **It is not purely deliberate.** It is frequently assumed that strategies are planned and that implementation faithfully follows that plan. Mintzberg and Waters (1985) highlighted that rather than being fixed long-range plans strategies emerge through successive decisions arising from the need for the strategy to flex as change happens. For CRE this can be driven by changes to the business or the property market.
+
+-   **It exists on different levels** and within different parts of the organisation.
+
+-   **It involves various thought processes**, because different people think different things (see Decision-making chapter).
+
+The point about different levels deserves emphasis. A firm is not a single cohesive entity. There will be a strategy for the company as a whole, and separate strategies for business units, product lines and functions such as marketing, human resources, finance and CRE. These different strategies should be complementary, but with many departments and people pulling in different directions there is always a risk of conflict. The CRE strategy is just one of these, and ideally it should be woven into the others rather than standing apart.
+
+> **Kodak: when strategy goes wrong**
+>
+> Kodak was for decades the leading manufacturer of photographic film. It developed one of the first digital cameras yet largely disregarded the potential of digital photography to replace its core business. The company eventually needed Chapter 11 protection in the United States (broadly similar to a Company Voluntary Arrangement in the UK) to restructure. Employment in its home city of Rochester, New York, fell from around 86,000 to about 2,000. Property businesses are not immune: a firm that commits heavily to one sector and stays too long can suffer in the same way.
+
+### 1.3 Formulation and implementation
+
+Strategy does not just happen. Trying to draw the different threads together with all their complexity can be a significant challenge in itself. Producing a strategic plan is not the end as strategy has two parts: formulation and implementation (Kotter, cited in Beer et al., 2005). A successful strategy is often said to be 10% formulation and 90% implementation, yet attention invariably focuses on formulation. Without implementation a strategy is simply a concept. This distinction matters a great deal for CRE. Deciding that a business needs fewer, better offices is formulation; actually, exiting the surplus buildings, which may be held on long leases with landlords who have no incentive to cooperate, is implementation. As later sections show, it is in implementation that CRE so often struggles.
+
+A strategy ideally needs to be developed by means of an iterative process, rather than a simple top-down edict. Those at the 'top', the board or C-suite, are not all-seeing of the organisation. There is a hierarchy: corporate strategy → business-unit strategy → functional strategies (including CRE) → portfolio strategy → asset, location, lease and transaction decisions. Coherence needs to exist at each level but through the process trade-offs will be needed. For example, a business will always have a limited amount of capital it can invest in any particular year, trade-offs need to take place based on specific priorities. Is an office building refurbished internally or are the funds allocated to new manufacturing equipment. Melding these factors into a cohesive strategy is not a simple technical challenge, but also an organisational one, and explains why achieving dynamic alignment is so difficult.
+
+## 2. Understanding the Business Environment
+
+The business environment is continuously adjusting. Changes may not be immediately apparent and will only emerge over time, and at times there may be a state of flux, such that only with hindsight will trendlines be seen. Various shifts began to emerge in the 1990s that really only became clear after the turn of the millennium. There was no sudden change across the various factors, but it is convenient to use 2000 as the point of contrast between the relatively predictable environment that existed prior to that and the post 2000 period with increased discontinuity and disruption arising from technology, globalisation, financialization and others.
+
+### 2.1 The pre-2000 world
+
+Up to 2000 much strategic thinking reflected a relatively stable, industrial world. There were economic downturns and property crashes, but the environment was broadly benign. The years leading up to the late 2000s were described by Mervyn King, then Governor of the Bank of England, as the 'NICE' decade: non-inflationary consistent expansion.
+
+In that world business changed slowly, by evolution rather than revolution. Strategy was typified by long and formal processes of development; the American conglomerate GE, for example, ran an annual strategic planning process that took twelve months, so the next cycle started as soon as the last finished. Much thinking still rested on Frederick Taylor's scientific management of the late nineteenth century, which broke work down into its individual elements and organised them as a production line. Technology changed slowly, and product life cycles were long, partly because retooling machinery for new products was slow and expensive.
+
+### 2.2 The post-2000 world
+
+The uncertainty surrounding the millennium, when it was feared that computer systems would fail as the date changed (the 'Y2K' problem), was in some ways symbolic. Since then, technology which was already accelerating took a series of leaps and its adoption has become almost universal, across all ages. Change has become continual rather than occasional; technology has become a significant disruptor, as the iPhone demonstrated; and innovation is increasingly expected to be disruptive, doing things differently rather than simply doing them better (Christensen et al., 2015). Strategy can no longer be separated from the environment in which the firm operates. It needs to be iterative, emergent and adaptive (Mintzberg et al., 2009).
+
+This fluid environment poses many challenges for organisations not least in strategy formulation and its implementation. Consequently, various frameworks have been developed to assist. Scenario planning (Ramirez and Wilkinson, 2016) is one and emerged through the 1950s and 1960s, being especially useful for industries with significant risks and change profile. Royal Dutch Shell, the energy multinational, was a leading proponent because of the volatility of the oil market and the inherent risks in oil extraction and processing. Scenario planning seeks to identify a small number of plausible futures and then for each looks at the possible consequences, which for CRE would be property locations, space design, lease profile etc. Ramirez and Wilkinson (2016), both with backgrounds in scenario planning at Royal Dutch Shell, created the acronym TUNA:
+
+-   **Turbulence**: actual or expected change, felt in the way turbulence is felt by an aircraft and its passengers.
+
+-   **Uncertainty**: prediction is difficult.
+
+-   **Novelty**: events not previously experienced.
+
+-   **Ambiguity**: different people interpret the same event differently and reach different conclusions.
+
+The acronym forms the basis as to how the scenarios are examined and risks established. An important part of the process is the reframing of the underlying assumptions as well as the changes to strategy that arise.
+
+A similar acronym from the US military, VUCA, describes an environment of volatility, uncertainty, complexity and ambiguity. Donald Rumsfeld, then US Secretary of Defense, attracted some scorn in 2002 for observing that "there are known knowns ... there are known unknowns ... But there are also unknown unknowns" (Rumsfeld, 2002); with hindsight, his point can be regarded as sound. A global pandemic was a known unknown: the possibility was understood in broad terms even if the details were not. The real problems come from unknown unknowns, which Taleb (2007) termed 'black swan' events. Europeans assumed all swans were white until black swans were found in Australia; the unknown unknown, once it occurs, changes everything. To assess and understand disruptive factors, frameworks such as STEEPLE can be of assistance. For CRE it is a useful tool for a CREM to develop concepts and options for the CRE strategy as well as for assessing individual property choices.
+
+Table 1 summarises the contrast between the pre- and post-2000 periods.
+
+**Table 1: Business environment before and after 2000**
+
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Feature**               **Pre-2000**                                             **Post-2000**
+  ------------------------- -------------------------------------------------------- ----------------------------------------------------------------------------------------------
+  **Pace of change**        Slow, evolutionary                                       Continual, often disruptive
+
+  **Strategy process**      Long, formal, planned (3--5-year plans)                  Iterative, emergent and adaptive
+
+  **Underlying model**      Taylor's scientific management; the production line      Networks, platforms and knowledge
+
+  **Technology**            Changes slowly                                           A disruptor in its own right
+
+  **Product life cycles**   Long (7--25 years)                                       Short (months to a few years)
+
+  **Environment**           Relatively stable and predictable                        Turbulent, uncertain, novel and ambiguous (TUNA)
+
+  **Implication for CRE**   Secure space on long leases (15 -- 25 years) or own it   Short leases (\< 5 years) or flexible occupation to provide a *dynamic alignment capability*
+  ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: adapted from Mintzberg et al. (2009), McGrath (2013) and Ramirez and Wilkinson (2016).*
+
+## 3. How Change Affects Business and Demand for Space
+
+### 3.1 The life cycle of products and services
+
+Every product or service has a life cycle. It is introduced, adopted by early users, becomes mainstream, is copied by competitors, competition grows, and the product is replaced by the next generation. What has changed is the speed of change. In the 1960s a typical life cycle ran for 15 to 25 years; by the 1980s it was 7 to 10 years; since 2000 it can be anything from three months to three years, as illustrated graphically in Figure 1. The iPhone illustrates the point: since its launch in 2007 a new model has been released almost every year.
+
+![](../images/ch7/image2.png){width="6.145833333333333in" height="2.2083333333333335in" fig-alt="Product and service life cycles before and after 2000"}
+
+**Figure 1: Illustrative view of product and service life cycles before and after 2000**
+
+*Source: author.*
+
+For CRE the implication can be stark. A product that lasts three years may have a different set of facility requirements to the product that preceded it. That could arise from the different equipment used in the process or it could be that the existing production line needs to continue to run whilst the new lines are created. Therefore, they cannot occupy the same space. It is quite possible that where the product is made and stored is leased for a term of ten years. Such a mismatch between the time horizon of the business and the time horizon of its property commitments is at the heart of many CRE problems.
+
+### 3.2 Changing business models
+
+It is not only new firms that change. Established businesses have transformed their models, and with them their CRE. Apple changed how we use computers, listen to music, take photographs and use phones. Amazon changed how we buy books, then almost everything else, and how data is stored. Airbnb changed how people go on holiday.
+
+> **Selling outcomes, not products**
+>
+> **Rolls-Royce** used to sell engines for aircraft and ships; it now sells power, with engines supplied on contracts that charge for the hours they run. Its workforce now looks more like laboratory staff than engineers in overalls, and its CRE has changed accordingly.
+>
+> **Volvo** used to sell cars. It still sells some, but increasingly it sells miles through leasing arrangements, together with a lifestyle and an image. Cars themselves have become more about electronics and software than engines and steel.
+
+### 3.3 Economic cycles
+
+In the business environment, the broader economy and the real estate market there are discussions of cycles. It is arguable whether the term economic cycle is a correct description of peaks and troughs of economic activity when the drivers to those peaks and troughs vary continually. Using the term loosely to simply describe the pattern and not the underlying causes can be useful.
+
+For economic cycles their causes are outside the scope of this book, but their effects are not. Different cycles have different drivers. From 2000 different trigger events have pushed the economy into decline. The NICE decade ended abruptly with the global financial crisis of 2007--08; which was followed immediately by the Great Recession, introduced a period of volatility for UK business that lasted until around 2014. Recovery from the Great Recession was complicated in the UK by the effects of the Brexit vote, and arguably those consequences are still being felt in 2026. Section 5 looks at how occupiers' CRE responded to the period 2007 to 2014.
+
+### 3.4 Large-scale events: Covid-19
+
+In terms of immediate impact, Covid-19 was the largest shock to the UK economy for generations. In 2020 UK output fell by around 10%, a figure later revised to around 11%: the steepest annual fall in more than 300 years, followed by a bounce-back as restrictions were lifted (House of Commons Library, 2021). It is worth keeping the pandemic in an historical context. From early 2020 to August 2022 deaths from Covid-19 have been assessed at circa 6.4m, representing circa 0.1% of the world's population. That compares with 70-85m deaths in the Second World War (circa 3%) and 75m to 200m (circa 25%) arising from the Black Death (1346-1353).
+
+It can be argued that the impact on the economy and the property market arose not from the deaths but from the lockdowns that governments imposed. The impact varied greatly by business sector with retail, leisure and hospitality hit hardest because of the inability to trade for many businesses; in contrast, manufacturing saw relatively little impact. For offices, the consequences are still playing out. At the time many predicted the end of the office, but as the role of the office has been clarified those early views have been revised. Research with UK corporate real estate managers found an acceleration towards hybrid working: some changes, such as working from home and portfolio rationalisation, may prove permanent, while others are temporary (Fiorentino et al., 2022). Many firms have sought to increase office attendance and reduce the extent of hybrid working in response to concerns about productivity, connectivity, collaboration, culture, learning and creativity. Flexible space was seen as poorly aligned with the office's role as a hub but is likely to remain important for short-term solutions to demand shocks, rapid market entry, project teams and access to desks in multiple locations (Cooke et al., 2022).
+
+Taking a broader perspective organisations can experience shocks arising from geopolitical events, such as trade wars, disruption to logistical supply chains as well as ESG factors, mergers and acquisitions (M&A), disinvestment strategies, outsourcing of elements of the business, restructuring, etc. The lesson for CRE is not that either the pandemic or the Great Recession was unique but that shocks of this kind, whether known unknowns or genuine black swans, will continue to occur. A property portfolio that cannot adjust relatively quickly to them will hamper the business.
+
+## 4. How Strategy Creates Corporate Real Estate Implications
+
+This section reviews main theories of strategy and two more recent developments. The first two, sustained competitive advantage (SCA) and the resource-based view (RBV), were developed in the stable pre-2000 world. They remain the theories most often cited in CRE literature, in particular that which discusses the alignment of CRE with business strategy. SCA's focus is on industry and the competitive position, whereas RBV extends the theory by regarding resources as heterogeneous, not homogenous, namely resources can in themselves provide competitive advantage.
+
+The second two reflect the post-2000 environment, with transient competitive advantage (TCA) propounding that a business needs to renew its strategy continually because of the changing environment. The emphasis with blue ocean strategy (BOS) is that business should seek new market areas where there is no competition currently. Each approach has a different core idea and with it how CRE is incorporated. Table 2 at the end of the section summarises them and their implications for CRE.
+
+### 4.1 Sustained competitive advantage
+
+Michael Porter's theory of sustained competitive advantage (Porter, 1985) has been enormously influential and widely adopted by firms and business schools for some forty years. It builds on Taylor's ideas by assuming that the better a firm manages the individual elements of its business compared with its competitors, the greater its competitive advantage over time. Porter analysed the competitive forces in an industry and introduced the value chain, which divides the firm into primary activities (inbound logistics, operations, outbound logistics, marketing and sales, and service) and support activities (firm infrastructure, human resource management, technology development and procurement). The better a firm manages its value chain, the greater its margin and its advantage.
+
+From this, Porter identified three generic strategies, the choice depending on the competitive environment:
+
+-   **Cost leadership**: become the lowest-cost producer, doing it cheaper than anyone else.
+
+-   **Differentiation**: offer a product that is different or unique in the industry and cannot easily be challenged.
+
+-   **Focus**: target a narrow segment, either on cost or on differentiation, where there are few challengers.
+
+In essence the approach is about finding imperfections in the market to exploit. It is better suited to manufacturing than to services, and it assumes stability: "Industry structure is relatively stable but can change over time as an industry evolves" (Porter, 2004, 7).
+
+A question for any CRE student is: where is the property in the value chain? The answer is that it is not there. CRE might sit within support activities, or arguably within firm infrastructure, but Porter does not mention it, probably because his work focused on large US manufacturers who owned their property. This creates a paradox. Sustained competitive advantage is the business theory most frequently cited in CRE alignment literature (for example, Nourse and Roulac, 1993), yet the theory itself does not reference CRE at all (Cooke et al., 2019b).
+
+### 4.2 The resource-based view
+
+Jay Barney identified an important weakness in Porter's thinking. Sustained competitive advantage implicitly assumes that resources are homogeneous: that every firm has access to the same resources on the same terms. Barney (1991) argued instead that resources are heterogeneous between firms and that these differences are themselves a source of competitive advantage. If one firm can buy its steel more cheaply, buy a better product or hold less stock than its rivals, it has an edge.
+
+Barney's resource-based view (RBV) explicitly includes both tangible resources (raw materials, foodstuffs, people and CRE) and intangible resources (knowledge, management talent, procurement skill, and the way the firm manages its property). Acquiring, bundling and leveraging resources creates and maintains value (Hamel and Prahalad, 1989), which implies controlling resources by buying them or guaranteeing their supply.
+
+### 4.3 What these theories mean for CRE
+
+Neither sustained competitive advantage nor RBV explicitly mentions CRE, although both are cited as the basis for CRE alignment models (Nourse and Roulac, 1993; Gibler and Lindholm, 2012). Both are primarily geared to large firms, especially those using natural resources, and both assume stability: the business evolves slowly, consequently change to CRE is infrequent. Under these theories CRE is a resource to be secured, either owned or held on long leases, typically 25 years in the UK in the 1970s and 1980s, and changes to the portfolio are rare. This is reinforced by the focus on manufacturing in the USA with high levels of ownership.
+
+The difficulty is what happens when change does occur. Securing resources means committing financial resources, usually immediately. If demand for the product disappears, or a cheaper way of producing it emerges, the firm may be left with a large liability of stockpiled raw materials or CRE. Building up physical resources works well for firms that need materials but can become a weakness for firms when change happens and agility is needed. This is especially the case for CRE and how the structure of a portfolio can create inertia and inhibit realignment of the business because the CRE portfolio cannot change (Cooke et al., 2019a). In other words, resources can turn into liabilities because of a lack of a dynamic alignment capability for the CRE portfolio.
+
+### 4.4 Transient competitive advantage
+
+Rita McGrath (2013) took sustained competitive advantage and RBV and adjusted them for an environment in which short-term, continual change has become the norm. Her central argument is that competitive advantage is no longer sustained, rather it is now transient. Any advantage is quickly copied or overtaken, so the firm must continually move on to the next one. Christensen et al. (2001) borrowed an ice hockey maxim to make the same point: firms need to "skate to where the money will be", not to where it is now. The same advice applies to a CRE portfolio.
+
+The key features of transient competitive advantage are:
+
+-   **A continuous loop of change**, with the business constantly reacting to its environment.
+
+-   **No five-year plan**; perhaps a one-year horizon at most.
+
+-   **Frequent adjustment**, with regular small changes rather than infrequent large ones.
+
+-   **Smooth 'shape shifting'** of the business is important; without it the business risks disruption.
+
+-   **Avoiding a build-up of resources that inhibit agility.** Stability comes instead from intangible attributes such as culture and leadership (McGrath, 2013).
+
+> **Marks & Spencer and Zara**
+>
+> For decades Marks & Spencer worked around twelve months ahead of each season, manufacturing and stockpiling clothing ready for its stores. Being so well prepared meant carrying the risk of the wrong product, or the wrong sizes, in the wrong place. Zara, by contrast, designs and manufactures in short runs and rapid distribution; a design that fails can be withdrawn and one that succeeds can be repeated. Marks & Spencer's accumulated resources became liabilities, something it eventually recognised. It has evolved to become a very different company over the last couple of decades on the operational side. However, the CRE portfolio has not been able to evolve as quickly because of its very long leases and therefore it has continued to carry the weight of property decisions taken over the previous decades.
+
+### 4.5 Blue ocean strategy
+
+Blue ocean strategy (Kim and Mauborgne, 2015) could be regarded as a more radical response to change. Kim and Mauborgne describe established markets as 'red oceans', where firms constantly attack each other in pursuit of an edge and the water is red with blood. 'Blue oceans' are uncontested market spaces where, at least initially, there are no competitors; rather than beating the competition, the competition becomes irrelevant. That is because a new demand has been created or new and creative ways of meeting existing demand are found. As the market is uncontested, the firm is less constrained in pricing. That does not create a monopoly, and in practice there is usually some alternative, even if it is inferior, but it provides space for the firm to operate without immediate competition, at least for a period of time.
+
+Commonly cited examples include Apple with the iPod (2001) and iPhone (2007) creating new functionality, merging a phone and a music player, and with the addition of iTunes downloading of music. Netflix with delivering films initially by post, rather than visiting a store, and then downloading and avoiding the physical transmission of DVDs. Finally, Airbnb provided a new way of delivering a bed for the night, without owning any hotels themselves.
+
+The essential point is that blue ocean strategy envisages a revolution in approach, not the evolution of one aspect of an existing business. It applies to the whole concept, not to individual elements.
+
+### 4.6 Beyond disruption
+
+More recent work by Kim and Mauborgne (2023) developed their thinking by distinguishing between two forms of market creation. **Blended disruption** redefines an existing industry problem and solves it, as blue ocean strategy does. It creates new markets but, in doing so, often destroys existing ones. Each step in portable music, from cassette to CD player to MP3 player to smartphone, effectively killed the previous technology. Similarly, Netflix's approach to delivery led to the failure of Blockbuster and with it the closure of circa 9,000 stores and loss of some 60,000 jobs.
+
+In contrast, **Nondisruptive creation** identifies and solves a brand-new problem, or creates a new opportunity outside existing industry boundaries. Examples include microfinance (Grameen Bank) providing funds to people with very little cash, and Post-it Notes, which turned a weak adhesive into a peelable sticky note. Nondisruptive creation does not destroy existing competitors; it creates jobs without eliminating others, which fits well with the social element of the ESG agenda. For CRE the significance is simple: new jobs create new demand for space, without destroying jobs and therefore the need for space elsewhere.
+
+### 4.7 Platform and ecosystem strategies
+
+A relatively new feature are Platform and Ecosystem Strategies. The traditional theoretical approach to value creation was through controlling assets and resources. However, for firms such as Amazon and Microsoft, to cite just two examples, value is created through connections. This leads to a more distributed workforce that can operate with hybrid working and potentially make greater use of flex space and therefore have fewer office buildings. Amazon needs to be considered in the broader context of what it does because the physical delivery side does require a large amount of large logistical units, but within other parts of the organisation people can be more geographically spread. It should be remembered that the original model for distribution of software was physical, Microsoft Office would be bought in a bundle of CDs from a retailer and loaded manually in the computer. The limitations of downloading and uploading also meant that development teams had to be in the office to work. That pivot by Microsoft began in 2011 with the first cloud-based subscription and the last physical release in 2010. Microsoft could have then began to change how their people worked and with it the role of the office building.
+
+### 4.8 Summary of strategic approaches
+
+Putting together the different strands Table 2 summarises the core idea, view of change and implication for CRE.
+
+**Table 2: Theories of strategy and their implications for CRE**
+
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+  **Theory**                                              **Core idea**                                                                  **View of change**       **Implication for CRE**
+  ------------------------------------------------------- ------------------------------------------------------------------------------ ------------------------ ----------------------------------------------------------------------------
+  **Sustained competitive advantage (Porter, 1985)**      Manage the value chain better than rivals; three generic strategies            Slow, evolutionary       Secure space; long leases or ownership; change rare
+
+  **Resource-based view (Barney, 1991)**                  Heterogeneous tangible and intangible resources create advantage               Slow, evolutionary       CRE as a resource to be controlled; risk that resources become liabilities
+
+  **Transient competitive advantage (McGrath, 2013)**     Advantage is short-lived; continually move to the next one                     Continual, incremental   Avoid resource build-up; frequent smooth adjustment of the portfolio
+
+  **Blue ocean strategy (Kim and Mauborgne, 2015)**       Create uncontested markets; make competition irrelevant                        Radical, revolutionary   Very little legacy CRE; portfolio must pivot quickly
+
+  **Non-disruptive creation (Kim and Mauborgne, 2023)**   Solve new problems outside existing industries without displacing incumbents   Additive, creative       New demand for space without releasing space elsewhere
+  --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------
+
+*Source: developed from Cooke et al. (2019a) and Cooke and Appel-Meulenbroek (2024).*
+
+Under transient competitive advantage and blue ocean strategy, change is continual. Consequently, the firm should avoid a build-up of resources, including people and space. Some of the largest disruptors operate with remarkably few people and therefore little CRE, as Table 3 shows.
+
+**Table 3: Disruptors and incumbents compared**
+
+  ---------------------------------------------------------------------------------------
+  **Company**              **Employees**   **Revenue**   **Property**       **Type**
+  ------------------------ --------------- ------------- ------------------ -------------
+  **Holiday Inn (2022)**   c\. 350,000     \$8.3bn       1,226 hotels       Existing
+
+  **Airbnb (2022)**        c\. 6,800       \$8.4bn       No hotels          Disruptor
+
+  **Blockbuster (2004)**   c\. 60,000      \$6bn         c\. 9,000 stores   Existing
+
+  **Netflix (2022)**       c\. 12,800      \$32bn        No stores          Disruptor
+  ---------------------------------------------------------------------------------------
+
+*Source: company figures as reported for the years shown; compiled by the author.*
+
+### 4.9 Dynamic capabilities
+
+The ability of an organisation to identify the need for change, what that change will look like and then plan and exploit the opportunities, including the reconfiguration of the necessary resources, is now critical for business. The resources that need to be realigned can be intangible, such as knowledge, or tangible, including people and CRE. This provides a transition from the identification of resource importance (RBV) to the process of how resources are changed (dynamic capability) (Teece et al., 1997; Teece, 2007) to why resources must change (TCA).
+
+CRE is a resource that can be a source of competitive advantage. One of the simplest expressions of this is with retail units and the concept of prime pitch in a high street or shopping centre. Having such a unit confers competitive advantage as the location will be, in simple terms, the point of maximum footfall. However, it is also a fixed cost, and likely to be the highest cost per m^2^ for that centre, and with it the longest lease. The investor will maximise their investment value by seeking a long-term lease at the highest rent, or, if owned, the vendor will have obtained the highest capital value. Consequently, the financial commitment will be greatest. If the business pivots in response to business drivers, then that asset can become a liability.
+
+It is important, therefore, to seek to have flexibility within the CRE portfolio. The different types of flexibility are discussed in Corporate Real Estate Asset Management in Context (Table 4, Section 4.5) and in Achieving Alignment Through Corporate Real Estate Asset Management 1 (Section 2.3). Flexibility has a value and therefore comes at a cost. An occupier will need to make a trade-off at the point of acquisition of space on the value of the flexibility that is being sought. Frequently, that is a trade between lease flexibility (term and/or break clauses) and the annual rent along with incentives offered (rent-free period, contribution to fit-out) (Woollam, 2004). Decision-making (see Chapter 3) is likely to include elements of bias. A decision is required now to forgo financial incentives for a possible benefit in the future, exiting a lease early, when the financial impact is today for company performance and with it an individual's performance measure. How likely is it that the break will be exercised is one question, but also for the decision-makers, how likely will I be in this role at that time. The use of real options and pricing could be beneficial here but they are rarely used.
+
+The message for CRE is that the portfolio needs to be agile, flexible, nimble and adaptable: in short, capable of dynamic alignment (Cooke et al., 2019a). Dynamic alignment means that the portfolio can adjust continually and seamlessly as the business changes, rather than being realigned in an occasional one-off exercise. That is the opposite of what was the norm for decades.
+
+## 5. Why CRE Alignment Is Difficult in Practice
+
+CRE alignment is discussed in considerable detail in later chapters. What should be clear is that organisations require flexibility in their CRE portfolio. Firms need to have a capability to dynamically realign their business and its constituent parts, especially the properties, as it responds to a changing environment. Consequently, it is apposite to ask what evidence is there that business leaders have been building a dynamic alignment capability into their CRE portfolio? The business may change faster than property commitments can be adjusted; responsibility may be divided across business units, finance, HR, procurement and CRE; and decisions may be delayed by uncertain forecasts, capital constraints, transaction costs, regulation, employee expectations or landlord negotiations (Cooke et al., 2021b). These barriers should be treated as part of the strategic problem rather than as purely technical property-management issues.
+
+### 5.1 The question
+
+If the business environment is continually changing, and therefore the business strategy needs to continually evolve then logically CRE should change in step with the business. When turnover, profits or employee numbers fall, the property portfolio should contract; when they grow, it should expand. Research by Cooke et al. (2019a; 2019b) tested this by examining the published annual reports of companies in the FTSE 350, the largest companies listed on the London Stock Exchange, for the eight years from 2007 to 2014: the financial crisis, the recession and the early recovery. Property companies, investment funds, natural resource companies and others atypical in their use of CRE were excluded. The expectation was that any reduction in the portfolio would be proportionate to the decline in revenue, profit or headcount, so a large fall in business metrics would produce a large fall in CRE.
+
+### 5.2 What actually happened
+
+The results were counter-intuitive. Across the 230 companies studied, revenue grew by 45% over the period, but profits remained below their 2007 level. Despite this, and despite the worst recession since the Great Depression, both CRE commitments and ownership increased (Cooke et al., 2019a). The retail sector illustrates the pattern (Figure 2). Profits dropped sharply in 2009, yet operating leases and the total commitment to property continued to grow steadily, while employee numbers were broadly flat.
+
+![](../images/ch7/image3.png){width="6.145833333333333in" height="3.0416666666666665in" fig-alt="Retail sector business and CRE metrics, 2007--2014 (2007 = 100)"}
+
+**Figure 2: Retail sector business and CRE metrics, 2007--2014 (2007 = 100)**
+
+*Source: Cooke et al. (2019a); analysis of FTSE 350 annual reports.*
+
+The most striking line is the surplus property provision (SPP). Under the accounting standard IAS 37, when a leased property becomes surplus and is onerous, the company must make a provision for the cost of the liability through to the first point at which it can exit (Cooke, 2004). The provision reduces profits in the year it is made and whenever it is increased. In retail the SPP doubled in two years and reached 238% of its 2007 level by 2014. Companies were taking on new units and closing others at the same time. Across all sectors the SPP rose by 145%, with increases in every category (Figure 3).
+
+![](../images/ch7/image4.png){width="6.145833333333333in" height="2.8958333333333335in" fig-alt="Surplus property provision by business category, 2007--2014 (2007 = 100)"}
+
+**Figure 3: Surplus property provision by business category, 2007--2014 (2007 = 100)**
+
+*Source: Cooke et al. (2019a); analysis of FTSE 350 annual reports.*
+
+### 5.3 How long does surplus property last?
+
+A follow-up study looked at 170 companies for the same period and how quickly surplus property cleared (Cooke et al., 2019b). If a portfolio is capable of dynamic alignment, surplus space should be a short-term phenomenon, disappearing within two or three years as short leases expire or breaks are exercised. The reality was rather different (Table 4).
+
+**Table 4: Estimated time for the surplus property provision to clear, by sector**
+
+  --------------------------------------------------------------------------------------------------------------------------------
+  **Sector**                                 **Estimated time for SPP to clear**   **Interpretation**
+  ------------------------------------------ ------------------------------------- -----------------------------------------------
+  **TMT (technology, media and telecoms)**   2.5 years                             Short term; some dynamic alignment capability
+
+  **Manufacturing**                          3.8 years                             Short term
+
+  **Retail**                                 7.0 years                             Long term; limited capability
+
+  **Professional services**                  8.6 years                             Long term; limited capability
+
+  **Finance**                                Not clearing; growing c. 14% a year   No evidence of dynamic alignment
+  --------------------------------------------------------------------------------------------------------------------------------
+
+*Source: Cooke et al. (2019b).*
+
+Only TMT behaved as theory predicted. Around 90% of companies with an SPP still had the liability three years later. Some 42% of companies (71 of 170) made no SPP at all, and those companies tended to grow their turnover and their leased space faster than those that did (Cooke et al., 2019b). One interpretation is that firms with shorter, more flexible leases were better able to grow, because they were not weighed down by property they no longer needed.
+
+### 5.4 Why the disconnect?
+
+The research found a relationship between CRE and both turnover and profit, but not when profits declined. Several explanations are possible:
+
+-   **People were retained.** Employee numbers did not fall in line with profits. With turnover holding up, firms held on to their people, regarding them as a resource for the recovery, and the people needed space.
+
+-   **Leases were too inflexible.** The CRE line did not move quickly because firms could not bring leases to an end. Without a capability for dynamic alignment, the rational response to a fixed cost is to keep using the space and discount the goods.
+
+-   **Opportunism.** With both leases and owned property growing, some firms appear to have bought freeholds or switched premises while the market was depressed and forced sellers were present.
+
+-   **CRE was managed at arm's length.** There was no evident focus on improving the efficiency, effectiveness or productivity of the portfolio. Cost reduction did not appear to be the strategy either, otherwise CRE commitments would have fallen.
+
+The conclusion is that whatever the rhetoric about agile CRE, there was little evidence of dynamic alignment in practice (Cooke et al., 2019b). Nor was there evidence of CRE strategies that reflected transient competitive advantage or blue ocean thinking. Many alignment models assume that alignment is a one-off event rather than a continual process (Heywood and Arkesteijn, 2017; Cooke et al., 2019a; Cooke and Appel-Meulenbroek, 2024), and the evidence suggests that practice has followed the same assumption. Why decision-makers behave in this way is explored in the chapter on decision-making and bias.
+
+It is important to distinguish between strategic intent, such as to have a flexible CRE portfolio, and achieving that intent operationally. This demonstrates John Kotter's point on strategy formulation and implementation. Within the implementation phase is decision-making, governance, portfolio data, and negotiating skills to create the portfolio. The process of achieving a dynamically aligned portfolio faces internal and external constraints and this is covered in Corporate Real Estate Asset Management and the Building Owner.
+
+## 6. Current Drivers of Change
+
+### 6.1 ESG
+
+The growth of the ESG agenda is directly influencing business strategy, and therefore environmental and social objectives alongside governance requirements are shaping the strategic direction of firms. This is manifesting itself in the CRE world through topics such as Net Zero, decarbonisation, energy efficiency, reporting performance and decision-making on building obsolescence, retrofits, etc. The focus of the social agenda is on accessibility, inclusion, and employee well-being. Property has been part of the financial reporting for firms for a long time, be that lease costs, ownership costs and employee numbers. CRE is a significant contributor to ESG outcomes.
+
+### 6.2 Resilience v efficiency
+
+There has been considerable emphasis on flexibility for the business and its CRE portfolio. There is the counter pressure arising from the need to build resilience into the portfolio. Part of that is the need for dynamic alignment capability so that the portfolio can be flexed and reduced when downward pressures are placed on the business. The effect of known unknowns (or black swan events) is uncertainty and a shift in focus from efficiency to one of resilience. A simple example of that is for a firm to have more than one supplier for a set of products or services. With CRE that can be more difficult as building in portfolio resilience has previously meant running a 'dark office', especially seen in the financial services from the 1980s. These would be large offices in a secondary city some distance from the main building, possibly Birmingham when the trading operation was in London. The office would have a small FM and IT team ensuring everything was running all the time. In the event of an issue in London staff could be directed to desks in Birmingham and in less than 24 hours they would be fully operational again. This developed from a reliance on fixed line telephones, main frame computers and limited broadband capacity. As technology improved then the alternative was to provide not a separate office but spare seating capacity in the existing portfolio so a problem at one location would mean that staff could be sent to other locations. Such a strategy was then dependent upon staff having mobile phones and laptops with which to travel to desks elsewhere. The latter approach required the IT department to be cognisant of the strategy of the CRE team. As an approach to building resilience, it was relatively robust provided that communication was clear but also crucially that when one building was unusable the others were available. It fails totally when none of the buildings can be occupied because of a pandemic, such as Covid-19. These examples of building resilience add to the CRE footprint and therefore it conflicts with both efficiency and flexibility measures.
+
+## 7. Property Cycles and Strategic Commitment
+
+### 7.1 Do property cycles exist?
+
+Alongside product life cycles and economic cycles, occupiers must contend with the property market itself. Central London office rents provide a clear illustration. Over the forty years from 1980 the market saw sharp booms and busts: a rise of around 150% in the late 1980s followed by a fall of more than half in the early 1990s, further peaks around 2001 and 2007, and falls after each. The West End and the City moved broadly in tandem.
+
+Whether these are genuine 'cycles' is a fundamental question. The patterns look similar, but the underlying causes of each crash have generally been different: overheated development in the late 1980s, too much money chasing property, and in 2007 the financial crisis and recession. What has been consistent is the drive by developers to turn a profit, and each fall has been preceded by a period of significant growth (Harris, 2021). For occupiers the importance of these movements lies not in rental or capital values as such but in their effect on the business.
+
+### 7.2 Timing, leases and the occupier
+
+Figure 4 shows what the market did to an occupier who took a typical West End office lease in 1984: a 25-year term with five-yearly upward-only rent reviews, the norm at the time. The first review fell in 1989, at the very peak of the market. Because reviews could only go up, the rent was then fixed at the 1989 level for the next 25 years, during which the market fell to less than half that level and only briefly exceeded it, around 2007, between reviews. Between 1990 and 2013 the tenant paid on average around 37% more than the market rent, and in the worst year more than double. Had the same lease contained break options in 1994 and 2009, which the tenant was prepared to use, the rent could have been reset to the market and the total rent paid over the period would have been roughly a quarter lower.
+
+![](../images/ch7/image5.png){width="6.145833333333333in" height="3.0416666666666665in" fig-alt="West End office rents compared with rent payable under a 1984 lease, with and without breaks (1980 = 100)"}
+
+**Figure 4: West End office rents compared with rent payable under a 1984 lease, with and without breaks (1980 = 100)**
+
+*Source: MSCI data; author's analysis.*
+
+### 7.3 What property cycles mean for occupiers
+
+Several observations follow:
+
+-   **The market can be volatile**, with marked peaks and troughs. Central London is probably more volatile than most UK markets; elsewhere the range of movement has been narrower.
+
+-   **The market can stay below its peak for a long time.** A short burst of volatility might have a muted effect, but in the City of London, rents had still not regained their 1989 peak thirty years later. This reflects not only the demand for office space in the City but also the terms investors are prepared to compromise on. A prime example is how long it has taken for the 25-year lease to be the exception rather than the rule in the UK.
+
+-   **Lease commitments distort the picture.** Long leases disconnect the occupier from the market. Breaks can restore a connection and can create leverage to negotiate a rent reduction, but only if the tenant is genuinely prepared to exercise them, and break clauses carry their own pitfalls (Cooke and Woodhead, 2008).
+
+-   **Over-paying hits profits.** Paying more than market rent reduces profit, as simply as that, and reduces the firm's ability to pay for other space it needs.
+
+-   **Upward-only reviews prevent market adjustment.** In the UK, reviews remain predominantly upward only. Because reviews look backwards, and nil increases support the status quo, they tend to smooth out market declines. Upward and downward reviews, or turnover rents in retail, would bring rents closer to the market.
+
+-   **Valuations look backwards** and are slow to recognise a declining market or to reflect it fully.
+
+-   **Business models cut across property cycles.** Economic cycles, product life cycles and technological change all interact with the property market. Technology replacing people reduces the space needed and may reduce the need for a central business district location, a trend Covid-19 has accelerated.
+
+## 8. A Practical Framework for Translating Business Strategy into CRE Strategy
+
+CRE alignment strategy is discussed in detail along with the CRE alignment flow chart (see Corporate Real Estate Asset Management in Context, Figure 3, Section 5.4)
+
+Following a review of various alignment theories (e.g. Heywood and Arkesteijn, 2017; Arkesteijn, 2019), Cooke and Appel-Meulenbroek (2024) adapted the building blocks (see Achieving Alignment Through Corporate Real Estate Asset Management 1, Figure 15). The alignment model seeks to avoid a prescriptive approach to the alignment and to avoid being property and business sector specific. It recognises there is not a static property plan but a set of explicit choices, assumptions, risks and review points that take the firm from business strategy → operating model and capabilities → demand for space → CRE strategy → portfolio and asset decisions, with feedback at each stage.
+
+## Summary
+
+This chapter has argued that understanding business is the foundation of good CRE practice, because CRE strategy should flow from business strategy. Strategy sets the direction of travel for the firm, but its success depends overwhelmingly on implementation, and that is where CRE so often becomes an obstacle. The business environment has moved from relative stability before 2000 to continual, often disruptive change, and strategy theory has moved with it: from sustained competitive advantage and the resource-based view, which treat CRE as a resource to be secured, to transient competitive advantage and blue ocean strategy, which require a portfolio capable of dynamic alignment. Research on FTSE 350 companies through the financial crisis and recession shows that, in practice, CRE did not follow the business, and surplus property proved a lasting liability. Property cycles compound the problem, as long leases with upward-only reviews can lock occupiers into rents far above the market for decades.
+
+### Seven things to remember
+
+1.  **For an occupier, the priorities are business, business and business: CRE strategy should flow from business strategy, not the reverse.**
+
+2.  **Strategy is 10% formulation and 90% implementation, and implementation is where CRE most often becomes an obstacle.**
+
+3.  **Sustained competitive advantage and the resource-based view assume stability and treat CRE as a resource to be secured; neither actually mentions CRE.**
+
+4.  **Transient competitive advantage and blue ocean strategy assume continual or radical change and require a portfolio capable of dynamic alignment.**
+
+5.  **Dynamic capabilities, the ability to sense change and reconfigure resources, including CRE, are now critical, but flexibility has a cost and must be traded against resilience and ESG objectives.**
+
+6.  **Research on the FTSE 350 from 2007 to 2014 found that CRE did not contract with profits, and surplus property provisions rose by 145% and were slow to clear.**
+
+7.  **Property cycles matter to occupiers because of their effect on the business: long leases with upward-only reviews can lock in over-payment for decades, while well-structured breaks restore a connection to the market.**
+
+## Bibliography
+
+Arkesteijn, M.H. (2019) *Corporate Real Estate Alignment: A Preference-Based Design and Decision Approach*. PhD thesis. Delft: TU Delft.
+
+Barney, J. (1991) 'Firm Resources and Sustained Competitive Advantage', *Journal of Management*, 17(1): 99--120.
+
+Beer, M., Voelpel, S.C., Leibold, M. and Tekie, E.B. (2005) 'Strategic Management as Organizational Learning: Developing Fit and Alignment Through a Disciplined Process', *Long Range Planning*, 38(5): 445--465.
+
+Christensen, C.M., Raynor, M.E. and McDonald, R. (2015) 'What Is Disruptive Innovation?', *Harvard Business Review*, 93(12): 44--53.
+
+Christensen, C.M., Raynor, M.E. and Verlinden, M. (2001) 'Skate to Where the Money Will Be', *Harvard Business Review*, 79(10): 72--81.
+
+Cooke, H. (2004) 'FRS12: Guidance on Implementation for Corporate Real Estate Managers', *Journal of Corporate Real Estate*, 6(4): 309--324.
+
+Cooke, H. and Appel-Meulenbroek, R. (2024) 'A Multi-Disciplinary View on a Corporate Real Estate Alignment Model', *Journal of Corporate Real Estate*, 26(1): 5--20.
+
+Cooke, H. and Woodhead, S. (2008) 'Break Strategy -- The Key to Breaking Out', *Journal of Corporate Real Estate*, 10(2): 110--120.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019a) 'Adjustment of Corporate Real Estate During a Period of Significant Business Change', *International Journal of Strategic Property Management*, 23(3): 171--186.
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2019b) 'Is the Much-Discussed Agility of Corporate Real Estate Visible in Practice? An Empirical Study of the Relationship Between Business Metrics and Surplus Property', *International Journal of Strategic Property Management*, 23(4): 227--243
+
+Cooke, H., Appel-Meulenbroek, R. and Arentze, T. (2021b) 'Inhibitors and Facilitators of Corporate Real Estate Dynamic Alignment', *Journal of European Real Estate Research*, 14(2): 274--295.
+
+Cooke, H., Fiorentino, S., Harris, R., Livingstone, N. and McAllister, P. (2022) 'Corporate Occupiers' Attitude to Flex Space in the Post-Covid Environment', *Journal of Property Investment & Finance*, 40(5): 493--507.
+
+Fiorentino, S., Livingstone, N., McAllister, P. and Cooke, H. (2022) 'The Future of the Corporate Office? Emerging Trends in the Post-Covid City', *Cambridge Journal of Regions, Economy and Society*, 15(3): 597--614.
+
+Gibler, K.M. and Lindholm, A-L. (2012) 'A Test of Corporate Real Estate Strategies and Operating Decisions in Support of Core Business Strategies', *Journal of Property Research*, 29(1): 25--48.
+
+Gibson, V. (2001) 'In Search of Flexibility in Corporate Real Estate Portfolios', *Journal of Corporate Real Estate*, 3(1): 38--45.
+
+Hamel, G. and Prahalad, C.K. (1989) 'Strategic Intent', *Harvard Business Review*, 67(3): 63--76.
+
+Harris, R. (2021) *London's Global Office Economy: From Clerical Factory to Digital Hub*. Abingdon: Routledge.
+
+Heywood, C. and Arkesteijn, M. (2017) 'Alignment and Theory in Corporate Real Estate Alignment Models', *International Journal of Strategic Property Management*, 21(2): 144--158.
+
+House of Commons Library (2021) *Coronavirus: Economic Impact*. Research Briefing, December 2021. London: House of Commons Library.
+
+Kim, W.C. and Mauborgne, R. (2015) *Blue Ocean Strategy*, expanded edn. Boston: Harvard Business Review Press.
+
+Kim, W.C. and Mauborgne, R. (2023) *Beyond Disruption: Innovate and Achieve Growth Without Displacing Industries, Companies, or Jobs*. Boston: Harvard Business Review Press.
+
+McGrath, R.G. (2013) *The End of Competitive Advantage: How to Keep Your Strategy Moving as Fast as Your Business*. Boston: Harvard Business Review Press.
+
+Mintzberg, H. and Waters, J.A. (1985) 'Of Strategies, Deliberate and Emergent', *Strategic Management Journal*, 6(3): 257--272.
+
+Mintzberg, H., Ahlstrand, B. and Lampel, J. (2009) *Strategy Safari: Your Complete Guide Through the Wilds of Strategic Management*, 2nd edn. Harlow: FT Prentice Hall.
+
+Nourse, H.O. and Roulac, S.E. (1993) 'Linking Real Estate Decisions to Corporate Strategy', *Journal of Real Estate Research*, 8(4): 475--494.
+
+Porter, M.E. (1985) *Competitive Advantage: Creating and Sustaining Superior Performance*. New York: Free Press.
+
+Porter, M.E. (2004) *Competitive Advantage: Creating and Sustaining Superior Performance*, export edn. New York: Free Press.
+
+Ramirez, R. and Wilkinson, A. (2016) *Strategic Reframing: The Oxford Scenario Planning Approach*. Oxford: Oxford University Press.
+
+Rumelt, R. (2012) *Good Strategy/Bad Strategy: The Difference and Why It Matters*. London: Profile Books.
+
+Rumsfeld, D. (2002) *Department of Defense News Briefing*, 12 February. Washington, DC: US Department of Defense.
+
+Taleb, N.N. (2007) *The Black Swan: The Impact of the Highly Improbable*. London: Allen Lane.
+
+Teece, D.J. (2007) 'Explicating Dynamic Capabilities: The Nature and Microfoundations of (Sustainable) Enterprise Performance', *Strategic Management Journal*, 28(13): 1319--1350.
+
+Teece, D.J., Pisano, G. and Shuen, A. (1997) 'Dynamic Capabilities and Strategic Management', *Strategic Management Journal*, 18(7): 509--533.
+
+Tovstiga, G. (2015) *Strategy in Practice: A Practitioner's Guide to Strategic Thinking*, 3rd edn. Chichester: Wiley.
+
+Woollam, C. (2004) 'Flexibility at Any Price? Challenging a Costly Convention on Leases', *Journal of Corporate Real Estate*, 6(1): 73--82.
