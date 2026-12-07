@@ -1,6 +1,6 @@
 # Real Estate Asset Management: A Primer
 
-Pat McAllister and Howard Cooke, Department of Real Estate and Planning, University of Reading.
+Howard Cooke and Pat McAllister, Department of Real Estate and Planning, University of Reading.
 
 A living textbook built with [Quarto](https://quarto.org). The website and a
 downloadable PDF are rebuilt automatically whenever a change is pushed.

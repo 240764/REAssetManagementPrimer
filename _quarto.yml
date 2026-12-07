@@ -8,10 +8,10 @@ project:
 book:
   title: "Real Estate Asset Management: A Primer"
   author:
-    - name: Pat McAllister
+    - name: Howard Cooke
       affiliations:
         - name: "Department of Real Estate and Planning, University of Reading"
-    - name: Howard Cooke
+    - name: Pat McAllister
       affiliations:
         - name: "Department of Real Estate and Planning, University of Reading"
   date: "2027-01-01"
@@ -23,7 +23,7 @@ book:
   search: true
   # Shown at the foot of every page
   page-footer:
-    left: "Pat McAllister and Howard Cooke · Department of Real Estate and Planning, University of Reading"
+    left: "Howard Cooke and Pat McAllister · Department of Real Estate and Planning, University of Reading"
   # Link previews when pages are shared (LinkedIn, Teams, Slack etc.)
   open-graph: true
   twitter-card: true
